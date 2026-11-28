@@ -1,26 +1,27 @@
 # Arclight Painting Site
 
-Implement exactly the screenshot and nothing else
+Source of arclightpainting.com.
 
-This project was built with [Lovable](https://lovable.dev).
+## How a change reaches the live site
 
-**Live app**: https://arclightpainting.lovable.app
+1. A change is made on a working branch (`beth/…`, `cecil/…` or `site/…`) and a pull request is opened against `main`.
+2. `.github/workflows/deploy.yml` builds the site, pre-renders every page and runs the SEO audit on the pull request.
+3. When all three checks pass and a person approves publishing, the pull request is merged.
+4. The merge to `main` runs the same workflow again and deploys to Cloudflare Pages (project `arclightpainting`).
 
-## Build with Lovable
+Agents (Beth, Cecil) make changes through the Arclight Git adapter (build_plan 015c8acd). The adapter never writes to `main` directly and never merges without green checks and a named human's approval.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/234bfa9b-e567-42e4-b3cb-36f1d8f0ee75).
+## History
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+This project started in [Lovable](https://lovable.dev/projects/234bfa9b-e567-42e4-b3cb-36f1d8f0ee75). Lovable is being retired as an editor for this site; Git is the source of truth.
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+You need Node.js (or Bun).
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
+git clone https://github.com/arclight-painting/arclightpainting.git
+cd arclightpainting
 npm i
 npm run dev
 ```
