@@ -15,6 +15,13 @@
       "when": 1796053305930,
       "tag": "0001_restrict_customer_referral_table_access",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796058586732,
+      "tag": "0002_make_referral_service_optional",
+      "breakpoints": true
     }
   ]
 }

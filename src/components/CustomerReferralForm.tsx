@@ -6,14 +6,13 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { supabase } from "@/integrations/supabase/client";
-import { customerReferralSchema, referralServices, type CustomerReferralInput } from "@/lib/customerReferralForm";
+import { customerReferralSchema, type CustomerReferralInput } from "@/lib/customerReferralForm";
 
 export default function CustomerReferralForm() {
   const [saved, setSaved] = useState(false);
   const [submitError, setSubmitError] = useState("");
-  const { register, handleSubmit, setValue, watch, reset, formState: { errors, isSubmitting } } = useForm<CustomerReferralInput>({
+  const { register, handleSubmit, reset, formState: { errors, isSubmitting } } = useForm<CustomerReferralInput>({
     resolver: zodResolver(customerReferralSchema),
     defaultValues: { referrer_name: "", referrer_email: "", referrer_phone: "", project_details: "", website: "" },
   });
@@ -57,14 +56,6 @@ export default function CustomerReferralForm() {
             <Label htmlFor="referrer_phone">Referrer's Contact Number</Label>
             <Input className="mt-2" id="referrer_phone" type="tel" autoComplete="tel" maxLength={30} required aria-invalid={!!errors.referrer_phone} aria-describedby={errors.referrer_phone ? "referrer_phone-error" : undefined} {...register("referrer_phone")} />
             {fieldError("referrer_phone")}
-          </div>
-          <div className="sm:col-span-2">
-            <Label htmlFor="project_service">Nature of Project</Label>
-            <Select value={watch("project_service") ?? ""} onValueChange={value => setValue("project_service", value as CustomerReferralInput["project_service"], { shouldValidate: true })} disabled={isSubmitting}>
-              <SelectTrigger className="mt-2" id="project_service" aria-required="true" aria-invalid={!!errors.project_service} aria-describedby={errors.project_service ? "project_service-error" : undefined}><SelectValue placeholder="Select a service" /></SelectTrigger>
-              <SelectContent>{referralServices.map(service => <SelectItem key={service} value={service}>{service}</SelectItem>)}</SelectContent>
-            </Select>
-            {fieldError("project_service")}
           </div>
           <div className="sm:col-span-2">
             <Label htmlFor="project_details">Project Details</Label>

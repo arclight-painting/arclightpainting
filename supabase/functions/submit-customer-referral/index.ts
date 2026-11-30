@@ -1,7 +1,6 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 import { corsHeaders } from "npm:@supabase/supabase-js@2/cors";
 import { z } from "npm:zod@3";
-import { referralServices } from "../_shared/referralServices.ts";
 
 const schema = z.object({
   referrer_name: z.string().trim().min(1).max(100),
@@ -10,7 +9,6 @@ const schema = z.object({
     const digits = value.replace(/\D/g, "").length;
     return digits >= 10 && digits <= 15;
   }),
-  project_service: z.enum(referralServices),
   project_details: z.string().trim().min(1).max(5000),
   website: z.string().max(0).optional(),
 }).strict();

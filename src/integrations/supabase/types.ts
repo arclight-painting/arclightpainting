@@ -19,7 +19,7 @@ export type Database = {
           created_at: string
           id: string
           project_details: string
-          project_service: string
+          project_service: string | null
           referrer_email: string
           referrer_name: string
           referrer_phone: string
@@ -28,7 +28,7 @@ export type Database = {
           created_at?: string
           id?: string
           project_details: string
-          project_service: string
+          project_service?: string | null
           referrer_email: string
           referrer_name: string
           referrer_phone: string
@@ -37,7 +37,7 @@ export type Database = {
           created_at?: string
           id?: string
           project_details?: string
-          project_service?: string
+          project_service?: string | null
           referrer_email?: string
           referrer_name?: string
           referrer_phone?: string

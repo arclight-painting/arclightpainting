@@ -1,0 +1,1 @@
+ALTER TABLE public.customer_referral_submissions ALTER COLUMN project_service DROP NOT NULL;

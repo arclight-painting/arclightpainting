@@ -1,5 +1,5 @@
 # Project rules
-- Keep the customer referral form validated in the browser and its public submission function, with the nine service choices shared; store leads in a service-only table so visitors cannot read other referrals.
+- Keep the customer referral form validated in the browser and its public submission function with matching fields (no project-type question; the stored column is nullable for older rows); store leads in a service-only table so visitors cannot read other referrals.
 - Keep accredited realtor records in the Realtor Referral data module and resolve hosted logo pointers against the published Lovable origin so logos also load on the custom domain.
 - Gate Trade Alliance through `src/lib/tradeAlliancePreview.ts` and the existing NotFound page so its launch flag and hostname rules stay independently testable without altering SEO discovery.
 - Keep the Trade Alliance company directory in a dedicated data module and renderer; verified official assets and links stay separate from layout, and unverified company details must never be guessed; a website is optional (link hidden), logo (or an approved name-in-place flag) and description are required to show.
