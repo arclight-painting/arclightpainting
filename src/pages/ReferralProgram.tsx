@@ -80,14 +80,6 @@ export default function ReferralProgram() {
         </div>
       </section>
 
-      <section className="py-16">
-        <div className="container mx-auto max-w-3xl px-4 text-center">
-          <h2 className="mb-4 text-3xl md:text-4xl font-bold">Ready to <span className="text-accent">Refer Someone?</span></h2>
-          <p className="mb-8 text-lg leading-relaxed text-muted-foreground">{withTrueQuote(referralProgramCta.text)}</p>
-          <div className="flex justify-center"><CtaButtons /></div>
-        </div>
-      </section>
-
       <CustomerReferralForm />
       <FAQSection faqs={referralProgramFAQ} heading="Referral Program FAQ" />
     </main>
