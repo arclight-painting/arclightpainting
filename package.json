@@ -13,7 +13,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "generate:redirects": "node scripts/generate-redirects.mjs",
-    "prerender": "node scripts/prerender-seo.mjs",
+    "prerender": "node scripts/prerender-seo.mjs && node scripts/prerender-extras.mjs",
     "seo:sitemap": "node scripts/generate-sitemap.mjs",
     "seo:audit": "node scripts/audit-seo.mjs",
     "audit:seo": "node scripts/audit-seo.mjs",
