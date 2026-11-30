@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { getSeoRoutes, SITE_URL } from "./seo-routes.mjs";
+import { getSeoRoutes, getNonIndexedRoutes, SITE_URL } from "./seo-routes.mjs";
 
 const routes = getSeoRoutes();
 const errors = [];
@@ -42,8 +42,8 @@ const canonicalHrefRegex = /<link\b[^>]*rel=["']canonical["'][^>]*href=["']([^"'
 const decodeEntities = (value) => String(value)
   .replace(/&(?:#39|apos|#x27);/gi, "'")
   .replace(/&(?:quot|#34);/gi, '"')
-  .replace(/&(?:#8212|#x2014);/gi, "\u2014")
-  .replace(/&(?:#8211|#x2013);/gi, "\u2013")
+  .replace(/&(?:#8212|#x2014);/gi, "—")
+  .replace(/&(?:#8211|#x2013);/gi, "–")
   .replace(/&(?:nbsp|#160);/gi, " ")
   .replace(/&(?:lt|#60);/gi, "<")
   .replace(/&(?:gt|#62);/gi, ">")
@@ -186,6 +186,55 @@ if (sitemap) {
   }
 }
 
+// --- Real-404 guards -------------------------------------------------------
+// Cloudflare Pages serves the SPA fallback (HTTP 200 + the homepage shell, whose
+// canonical points at the apex) for any unmatched path unless BOTH of these hold:
+// a top-level 404.html exists, and _redirects carries no "/*" catch-all. When the
+// fallback is active every unknown URL is a soft 404 that Google files under
+// "Alternate page with proper canonical tag". These checks fail the build rather
+// than let that return silently.
+const catchAllRegex = /^\/\*\s/m;
+if (catchAllRegex.test(generatedRedirects)) {
+  errors.push("public/_redirects must not contain a /* catch-all: it makes every unknown URL return HTTP 200 with the homepage shell");
+}
+if (fs.existsSync(distDir) && catchAllRegex.test(deployedRedirects)) {
+  errors.push("dist/_redirects must not contain a /* catch-all: it makes every unknown URL return HTTP 200 with the homepage shell");
+}
+
+if (fs.existsSync(distDir)) {
+  const notFoundHtml = readIfExists(path.join(distDir, "404.html"));
+  if (!notFoundHtml.trim()) {
+    errors.push("dist/404.html is missing or empty: without it Cloudflare Pages falls back to SPA mode and answers HTTP 200 for unknown URLs");
+  } else {
+    if (!/<meta[^>]+name=["']robots["'][^>]+noindex/i.test(notFoundHtml)) {
+      errors.push("dist/404.html must carry a noindex robots meta");
+    }
+    if (/rel=["']canonical["']/i.test(notFoundHtml)) {
+      errors.push("dist/404.html must not contain a canonical link");
+    }
+  }
+}
+
+for (const route of getNonIndexedRoutes()) {
+  if (routePaths.has(route.path)) {
+    errors.push(`${route.path}: route is listed as both an indexable SEO route and a non-indexed route`);
+  }
+  if (sitemap && sitemap.includes(`<loc>${SITE_URL}${route.path}</loc>`)) {
+    errors.push(`${route.path}: non-indexed route must not appear in the sitemap`);
+  }
+  if (fs.existsSync(distDir)) {
+    const dirPath = htmlPathForRoute(route.path);
+    const flatPath = flatHtmlPathForRoute(route.path);
+    if (!fs.existsSync(dirPath)) {
+      errors.push(`${route.path}: non-indexed route missing prerendered HTML at ${path.relative(process.cwd(), dirPath)}; without the SPA fallback it would be a hard 404`);
+    }
+    if (!fs.existsSync(flatPath)) {
+      errors.push(`${route.path}: non-indexed route missing flat HTML fallback at ${path.relative(process.cwd(), flatPath)}`);
+    }
+  }
+}
+// --- end real-404 guards ---------------------------------------------------
+
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
@@ -220,4 +269,4 @@ if (fs.existsSync(distDir)) {
 }
 
 const buildOutputNote = fs.existsSync(distDir) ? " Generated HTML output was audited." : " Route metadata audited; dist/ not present, so generated HTML checks were skipped.";
-console.log(`SEO audit passed for ${routes.length} routes: unique titles, unique descriptions, canonicals, canonical hostname, sitemap coverage, CTA paths, and crawler-ready output.${buildOutputNote}`);
+console.log(`SEO audit passed for ${routes.length} routes: unique titles, unique descriptions, canonicals, canonical hostname, sitemap coverage, CTA paths, real-404 setup, and crawler-ready output.${buildOutputNote}`);
