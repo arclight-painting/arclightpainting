@@ -60,6 +60,13 @@ const coreRoutes = [
     changefreq: "monthly",
   },
   {
+    path: "/referral-program",
+    title: "Referral Program | Refer a Friend | Arclight Painting",
+    description: "Refer a friend, family member or neighbor to Arclight Painting. When they get a quote from us, we send you a special thank-you gift. Anyone can refer.",
+    priority: "0.6",
+    changefreq: "monthly",
+  },
+  {
     path: "/realtor-referral",
     title: "Realtor Referral Program | Arclight Painting",
     description: "Real estate agents: refer your buyers, sellers and landlords to Arclight Painting and give them a FREE Painter-For-A-Day. Submit a referral in under 2 minutes.",
