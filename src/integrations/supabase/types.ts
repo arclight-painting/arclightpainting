@@ -14,7 +14,36 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      customer_referral_submissions: {
+        Row: {
+          created_at: string
+          id: string
+          project_details: string
+          project_service: string
+          referrer_email: string
+          referrer_name: string
+          referrer_phone: string
+        }
+        Insert: {
+          created_at?: string
+          id?: string
+          project_details: string
+          project_service: string
+          referrer_email: string
+          referrer_name: string
+          referrer_phone: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          project_details?: string
+          project_service?: string
+          referrer_email?: string
+          referrer_name?: string
+          referrer_phone?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never

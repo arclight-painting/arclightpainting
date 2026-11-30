@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SEOHead, { faqPageSchema } from "@/components/SEOHead";
 import FAQSection from "@/components/FAQSection";
+import CustomerReferralForm from "@/components/CustomerReferralForm";
 import { Button } from "@/components/ui/button";
 import heroPhoto from "@/assets/interior-painting-entryway-staircase-bothell.webp";
 import { friendExpectations, referralProgramCta, referralProgramFAQ, referralProgramHero, referralProgramSeo, referralProgramSteps, thankYouBand, whoCanReferCards } from "@/data/referralProgram";
@@ -87,6 +88,7 @@ export default function ReferralProgram() {
         </div>
       </section>
 
+      <CustomerReferralForm />
       <FAQSection faqs={referralProgramFAQ} heading="Referral Program FAQ" />
     </main>
     <Footer />
