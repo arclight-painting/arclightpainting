@@ -8,6 +8,13 @@
       "when": 1796053124837,
       "tag": "0000_create_customer_referral_submissions",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796053305930,
+      "tag": "0001_restrict_customer_referral_table_access",
+      "breakpoints": true
     }
   ]
 }
