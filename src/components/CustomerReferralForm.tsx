@@ -9,7 +9,7 @@ export default function CustomerReferralForm() {
     return () => { script.remove(); };
   }, []);
 
-  return <section className="bg-secondary py-16" aria-labelledby="referral-form-heading">
+  return <section id="referral-form" className="scroll-mt-24 bg-secondary py-16" aria-labelledby="referral-form-heading">
     <div className="container mx-auto max-w-3xl px-4">
       <h2 id="referral-form-heading" className="mb-10 text-center text-3xl md:text-4xl font-bold">Submit a <span className="text-accent">Referral</span></h2>
       <iframe

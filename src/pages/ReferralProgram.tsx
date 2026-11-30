@@ -18,9 +18,9 @@ function withTrueQuote(text: string) {
   return parts.map((part, i) => <Fragment key={i}>{part}{i < parts.length - 1 && <>True<span className="text-accent">Quote</span>™</>}</Fragment>);
 }
 
-function CtaButtons() {
+function CtaButtons({ banner = false }: { banner?: boolean }) {
   return <div className="flex flex-wrap gap-3">
-    <Button size="lg" className="gap-2 bg-accent text-accent-foreground hover:bg-accent/90" asChild><Link to="/schedule">{referralProgramCta.quoteLabel} <ArrowRight className="h-4 w-4" /></Link></Button>
+    <Button size="lg" className="gap-2 bg-accent text-accent-foreground hover:bg-accent/90" asChild>{banner ? <a href="#referral-form">Refer a Friend <ArrowRight className="h-4 w-4" /></a> : <Link to="/schedule">{referralProgramCta.quoteLabel} <ArrowRight className="h-4 w-4" /></Link>}</Button>
     <Button size="lg" variant="outline" className="gap-2 bg-background/90" asChild><a href={referralProgramCta.phoneHref}><Phone className="h-4 w-4" /> {referralProgramCta.callLabel}</a></Button>
   </div>;
 }
@@ -38,7 +38,7 @@ export default function ReferralProgram() {
             <p className="mb-4 text-sm font-bold uppercase text-accent">{referralProgramHero.eyebrow}</p>
             <h1 className="mb-6 text-4xl md:text-5xl lg:text-6xl font-bold uppercase leading-[1.08]">Know Someone Who Needs a Painter? <span className="text-accent">Send Them Our Way.</span></h1>
             <p className="max-w-2xl text-lg md:text-xl leading-relaxed">{referralProgramHero.sub}</p>
-            <div className="mt-8"><CtaButtons /></div>
+            <div className="mt-8"><CtaButtons banner /></div>
           </div>
         </div>
       </section>
