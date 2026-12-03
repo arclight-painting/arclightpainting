@@ -211,10 +211,15 @@ async function prerenderRoute(browser, route) {
       ensure('meta[property="og:title"]', "meta", { property: "og:title", content: expected.title });
       ensure('meta[property="og:description"]', "meta", { property: "og:description", content: expected.description });
       ensure('meta[property="og:url"]', "meta", { property: "og:url", content: expected.canonical });
+      ensure('meta[property="og:type"]', "meta", { property: "og:type", content: expected.type });
+      ensure('meta[property="og:image"]', "meta", { property: "og:image", content: expected.image });
+      ensure('meta[name="twitter:image"]', "meta", { name: "twitter:image", content: expected.image });
     }, {
       title: route.title,
       description: route.description,
       canonical: route.canonical,
+      image: route.image,
+      type: route.type === "article" ? "article" : "website",
     });
 
     // Deduplicate meta/canonical in the DOM before capturing
@@ -233,6 +238,9 @@ async function prerenderRoute(browser, route) {
       dedup('meta[property="og:url"]');
       dedup('meta[property="og:type"]');
       dedup('meta[property="og:image"]');
+      dedup('meta[property="og:image:width"]');
+      dedup('meta[property="og:image:height"]');
+      dedup('meta[property="og:image:alt"]');
       dedup('meta[name="twitter:title"]');
       dedup('meta[name="twitter:description"]');
       dedup('meta[name="twitter:image"]');
@@ -258,7 +266,8 @@ function writeRouteHtml(routePath, html) {
 }
 
 recordLog("Starting Playwright prerender run");
-const routes = getSeoRoutes().map((route) => ({ ...route, path: normalizeRoutePath(route.path) }));
+// Hidden posts are baked too (they keep their noindex tag) so their shared links show their own image.
+const routes = getSeoRoutes({ includeHidden: true }).map((route) => ({ ...route, path: normalizeRoutePath(route.path) }));
 const spaHtml = injectRuntimeSeo(baseHtml, routes);
 fs.writeFileSync(templatePath, spaHtml);
 

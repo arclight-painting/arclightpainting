@@ -15,12 +15,17 @@ const BlogPostDetail = () => {
 
   if (!post || !post.content) return <Navigate to="/blog" replace />;
 
+  const absoluteImage = post.image.startsWith("http") ? post.image : `https://arclightpainting.com${post.image}`;
+
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
         title={post.seoTitle || post.title}
         description={post.excerpt}
         canonical={`/${post.slug}`}
+        ogImage={absoluteImage}
+        ogType="article"
+        ogImageAlt={post.title}
         noIndex={post.hidden}
         jsonLd={[
           articleSchema(
@@ -28,7 +33,7 @@ const BlogPostDetail = () => {
             post.excerpt,
             post.slug,
             post.date,
-            post.image.startsWith("http") ? post.image : `https://arclightpainting.com${post.image}`,
+            absoluteImage,
           ),
           breadcrumbSchema([
             { name: "Home", url: "/" },

@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const SITE_URL = "https://arclightpainting.com";
-export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`;
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image-2026.jpg`;
 
 const root = process.cwd();
 const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
@@ -148,25 +148,30 @@ function parseServiceAreas() {
 function parseBlogPosts() {
   const text = read("src/data/blogPosts.ts");
   const routes = [];
-  const regex = /\{\s*slug:\s*"([^"]+)",\s*title:\s*"([^"]+)",(?:\s*seoTitle:\s*"[^"]+",)?\s*excerpt:\s*"([^"]+)",\s*image:\s*"([^"]+)",\s*date:\s*"([^"]+)",\s*content:/g;
+  const regex = /\{\s*slug:\s*"([^"]+)",\s*title:\s*"([^"]+)",(?:\s*seoTitle:\s*"([^"]+)",)?\s*excerpt:\s*"([^"]+)",\s*image:\s*"([^"]+)",\s*date:\s*"([^"]+)",((?:\s*[A-Za-z]+:\s*(?:"[^"]*"|true|false),)*)\s*content:/g;
   for (const match of text.matchAll(regex)) {
-    const [, slug, title, description, image, date] = match;
+    const [, slug, title, seoTitle, description, image, date, extraFields] = match;
     routes.push({
       path: `/${slug}`,
-      title: withBrand(title),
+      // Same title the article page shows: the shorter search title when the post has one.
+      title: withBrand(seoTitle || title),
       description,
       image,
       lastmod: date,
       priority: "0.6",
       changefreq: "monthly",
       type: "article",
+      // Hidden posts stay out of the sitemap and listings; they are only baked so shared links show their own image.
+      hidden: /hidden:\s*true/.test(extraFields),
     });
   }
   return routes;
 }
 
-export function getSeoRoutes() {
-  return [...coreRoutes, ...serviceRoutes, ...parseServiceAreas(), ...parseBlogPosts()].map((route) => ({
+export function getSeoRoutes({ includeHidden = false } = {}) {
+  return [...coreRoutes, ...serviceRoutes, ...parseServiceAreas(), ...parseBlogPosts()]
+    .filter((route) => includeHidden || !route.hidden)
+    .map((route) => ({
     ...route,
     title: withBrand(route.title),
     canonical: `${SITE_URL}${route.path === "/" ? "" : route.path}`,

@@ -7,17 +7,21 @@ interface SEOHeadProps {
   canonical?: string;
   ogImage?: string;
   ogType?: string;
+  ogImageAlt?: string;
   jsonLd?: object | object[];
   noIndex?: boolean;
 }
 
 const SITE_URL = "https://arclightpainting.com";
-const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`;
+const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image-2026.jpg`;
+const DEFAULT_OG_IMAGE_ALT = "Arclight Painting logo";
 
-const SEOHead = ({ title, description, canonical, ogImage, ogType = "website", jsonLd, noIndex }: SEOHeadProps) => {
+const SEOHead = ({ title, description, canonical, ogImage, ogType = "website", ogImageAlt, jsonLd, noIndex }: SEOHeadProps) => {
   const fullTitle = title.includes("Arclight") ? title : `${title} | Arclight Painting`;
   const canonicalUrl = canonical ? `${SITE_URL}${canonical === "/" ? "" : canonical}` : undefined;
   const image = ogImage || DEFAULT_OG_IMAGE;
+  const isDefaultImage = image === DEFAULT_OG_IMAGE;
+  const imageAlt = ogImageAlt || (isDefaultImage ? DEFAULT_OG_IMAGE_ALT : undefined);
 
   const jsonLdArray = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
@@ -39,11 +43,19 @@ const SEOHead = ({ title, description, canonical, ogImage, ogType = "website", j
     upsert('meta[property="og:description"]', "meta", { property: "og:description", content: description });
     upsert('meta[property="og:type"]', "meta", { property: "og:type", content: ogType });
     upsert('meta[property="og:image"]', "meta", { property: "og:image", content: image });
+    const upsertOrRemove = (property: string, content?: string) => {
+      const selector = `meta[property="${property}"]`;
+      if (content) upsert(selector, "meta", { property, content });
+      else document.head.querySelectorAll(selector).forEach((el) => el.remove());
+    };
+    upsertOrRemove("og:image:width", isDefaultImage ? "1200" : undefined);
+    upsertOrRemove("og:image:height", isDefaultImage ? "630" : undefined);
+    upsertOrRemove("og:image:alt", imageAlt);
     if (canonicalUrl) upsert('meta[property="og:url"]', "meta", { property: "og:url", content: canonicalUrl });
     upsert('meta[name="twitter:title"]', "meta", { name: "twitter:title", content: fullTitle });
     upsert('meta[name="twitter:description"]', "meta", { name: "twitter:description", content: description });
     upsert('meta[name="twitter:image"]', "meta", { name: "twitter:image", content: image });
-  }, [canonicalUrl, description, fullTitle, image, ogType, noIndex]);
+  }, [canonicalUrl, description, fullTitle, image, imageAlt, isDefaultImage, ogType, noIndex]);
 
   return (
     <Helmet>
@@ -57,6 +69,9 @@ const SEOHead = ({ title, description, canonical, ogImage, ogType = "website", j
       <meta property="og:description" content={description} data-rh="true" />
       <meta property="og:type" content={ogType} data-rh="true" />
       <meta property="og:image" content={image} data-rh="true" />
+      {isDefaultImage && <meta property="og:image:width" content="1200" data-rh="true" />}
+      {isDefaultImage && <meta property="og:image:height" content="630" data-rh="true" />}
+      {imageAlt && <meta property="og:image:alt" content={imageAlt} data-rh="true" />}
       {canonicalUrl && <meta property="og:url" content={canonicalUrl} data-rh="true" />}
       <meta property="og:site_name" content="Arclight Painting" data-rh="true" />
       <meta property="og:locale" content="en_US" data-rh="true" />
@@ -89,7 +104,7 @@ export const localBusinessSchema = {
   "@type": "HousePainter",
   "@id": "https://arclightpainting.com/#business",
   name: "Arclight Painting",
-  image: "https://arclightpainting.com/assets/arclight-logo-BYOfkAMk.png",
+  image: "https://arclightpainting.com/images/arclight-logo-long-2026.png",
   url: "https://arclightpainting.com",
   telephone: "+14257571199",
   email: "info@arclightpainting.com",
@@ -261,7 +276,7 @@ export const organizationSchema = {
   "@type": "Organization",
   name: "Arclight Painting",
   url: "https://arclightpainting.com",
-  logo: "https://arclightpainting.com/assets/arclight-logo-BYOfkAMk.png",
+  logo: "https://arclightpainting.com/images/arclight-logo-long-2026.png",
   contactPoint: {
     "@type": "ContactPoint",
     telephone: "+1-425-757-1199",
@@ -359,7 +374,7 @@ export const articleSchema = (title: string, description: string, slug: string, 
     name: "Arclight Painting",
     logo: {
       "@type": "ImageObject",
-      url: "https://arclightpainting.com/images/wp-content/2020/09/ARCLIGHT-LOGO-long-version.png",
+      url: "https://arclightpainting.com/images/arclight-logo-long-2026.png",
     },
   },
   mainEntityOfPage: {
