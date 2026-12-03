@@ -17,6 +17,7 @@ import BlueprintSection from "@/components/BlueprintSection";
 import GallerySection from "@/components/GallerySection";
 import FAQSection from "@/components/FAQSection";
 import CTASection from "@/components/CTASection";
+import ServiceAreaLinks from "@/components/ServiceAreaLinks";
 import ObjectionsSection, { type Objection } from "@/components/ObjectionsSection";
 import SEOHead, { serviceSchema, breadcrumbSchema, faqPageSchema } from "@/components/SEOHead";
 import { serviceFAQs } from "@/data/faqData";
@@ -564,7 +565,7 @@ const ServiceDetail = () => {
       )}
 
       {/* 10. CTA */}
-      <CTASection serviceName={service.title} />
+      <CTASection serviceName={service.title} footnote={<ServiceAreaLinks />} />
 
       <Footer />
     </div>

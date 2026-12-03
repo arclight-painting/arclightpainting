@@ -18,7 +18,7 @@ const CANONICAL_HOSTNAME = "arclightpainting.com";
 const CANONICAL_PROTOCOL = "https:";
 
 const expectedBodyText = new Map([
-  ["/", ["Professional House Painters", "Bothell", "Get a TrueQuote"]],
+  ["/", ["House Painters", "Bothell", "Get a TrueQuote"]],
   ["/blog", ["Painting", "Blog"]],
   ["/services/interior-painting", ["Interior", "Painting", "Bothell"]],
   ["/services/exterior-painting", ["Exterior", "Painting", "Bothell"]],

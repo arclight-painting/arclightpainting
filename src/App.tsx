@@ -110,6 +110,19 @@ const App = () => (
             <Route path="/drywall-repair-new" element={<Navigate to="/services/drywall-repairs" replace />} />
             <Route path="/cabinet-refinishing-new" element={<Navigate to="/services/cabinet-refinishing" replace />} />
             <Route path="/gallery-new" element={<Navigate to="/about" replace />} />
+            <Route path="/gallery-new/" element={<Navigate to="/about" replace />} />
+            <Route path="/interior-painting-cost-" element={<Navigate to="/interior-painting-cost-bothell-wa" replace />} />
+            <Route path="/interior-painting-cost-/" element={<Navigate to="/interior-painting-cost-bothell-wa" replace />} />
+            <Route path="/services/drywall-repair" element={<Navigate to="/services/drywall-repairs" replace />} />
+            <Route path="/services/drywall-repair/" element={<Navigate to="/services/drywall-repairs" replace />} />
+            <Route path="/5-reasons-to-paint-your-homes-exterior" element={<Navigate to="/services/exterior-painting" replace />} />
+            <Route path="/5-reasons-to-paint-your-homes-exterior/" element={<Navigate to="/services/exterior-painting" replace />} />
+            <Route path="/why-are-kitchen-cabinet-painting-quotes-so-different" element={<Navigate to="/cabinet-refinishing-cost-kirkland-wa" replace />} />
+            <Route path="/why-are-kitchen-cabinet-painting-quotes-so-different/" element={<Navigate to="/cabinet-refinishing-cost-kirkland-wa" replace />} />
+            <Route path="/top-10-home-renovation-trends-for-2024-according-to-opendoor" element={<Navigate to="/blog" replace />} />
+            <Route path="/top-10-home-renovation-trends-for-2024-according-to-opendoor/" element={<Navigate to="/blog" replace />} />
+            <Route path="/the-best-smoked-turkey" element={<Navigate to="/blog" replace />} />
+            <Route path="/the-best-smoked-turkey/" element={<Navigate to="/blog" replace />} />
             <Route path="/service-area-new" element={<Navigate to="/" replace />} />
             <Route path="/referral-rewards-new" element={<Navigate to="/" replace />} />
             {/* Legacy staging location "-new" duplicates */}

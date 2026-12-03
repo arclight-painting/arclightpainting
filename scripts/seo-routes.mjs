@@ -12,8 +12,8 @@ const withBrand = (title) => (title.includes("Arclight") ? title : `${title} | A
 const coreRoutes = [
   {
     path: "/",
-    title: "Professional House Painters in Bothell, WA | Arclight Painting",
-    description: "Bothell's highest-rated, veteran-owned house painters. Interior, exterior, and cabinet painting. 4.9★ from 269 reviews. Get a TrueQuote today!",
+    title: "House Painters in Bothell, WA | 4.9★ Rated | Arclight Painting",
+    description: "Veteran-owned house painters in Bothell, WA. 4.9★ from 190+ Google reviews. Interior, exterior and cabinet painting with a clear, itemized TrueQuote™.",
     priority: "1.0",
     changefreq: "weekly",
   },
@@ -34,7 +34,7 @@ const coreRoutes = [
   {
     path: "/reviews",
     title: "Exceptional Results - 4.9★ Google Rating | Arclight Painting Bothell, WA",
-    description: "Read 269+ five-star Google reviews from Arclight Painting customers in Bothell, WA. See why homeowners trust us for interior and exterior painting services.",
+    description: "Read 190+ Google reviews (4.9★) from Arclight Painting customers in Bothell, Kenmore, Kirkland, and across the Eastside.",
     priority: "0.8",
     changefreq: "weekly",
   },
@@ -136,7 +136,7 @@ function parseServiceAreas() {
     if (slug === "bothell") continue;
     routes.push({
       path: `/${slug}`,
-      title: `Professional House Painters in ${name} | Arclight Painting`,
+      title: `House Painters in ${name}, WA | Arclight Painting`,
       description,
       priority: "0.7",
       changefreq: "monthly",

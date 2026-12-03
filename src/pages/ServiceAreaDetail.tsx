@@ -11,6 +11,7 @@ import BlueprintSection from "@/components/BlueprintSection";
 import GallerySection from "@/components/GallerySection";
 import FAQSection from "@/components/FAQSection";
 import CTASection from "@/components/CTASection";
+import LocalGuidesSection from "@/components/LocalGuidesSection";
 import { serviceAreas } from "@/data/serviceAreas";
 import { Heart, MapPin, Paintbrush } from "lucide-react";
 import { motion } from "framer-motion";
@@ -26,7 +27,7 @@ const ServiceAreaDetail = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
-        title={`Professional House Painters in ${area.name} | Arclight Painting`}
+        title={`House Painters in ${area.name}, WA | Arclight Painting`}
         description={area.metaDescription}
         canonical={`/${area.slug}`}
         jsonLd={[
@@ -97,6 +98,9 @@ const ServiceAreaDetail = () => {
           </div>
         </section>
       )}
+
+      {/* Local painting guides (hidden when the city has none) */}
+      <LocalGuidesSection cityName={area.name} slugs={area.localGuides ?? []} />
 
       {/* 3. Owners */}
       <OwnersSection cityName={area.name} />

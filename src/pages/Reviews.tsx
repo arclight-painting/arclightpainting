@@ -7,7 +7,7 @@ import BlueprintSection from "@/components/BlueprintSection";
 import CTASection from "@/components/CTASection";
 
 const overallRating = 4.9;
-const totalReviews = 269;
+const totalReviews = 190;
 
 const Reviews = () => {
 
@@ -15,7 +15,7 @@ const Reviews = () => {
     <div className="min-h-screen bg-background">
       <SEOHead
         title="Exceptional Results - 4.9★ Google Rating | Arclight Painting Bothell, WA"
-        description="Read 269+ five-star Google reviews from Arclight Painting customers in Bothell, WA. See why homeowners trust us for interior and exterior painting services."
+        description="Read 190+ Google reviews (4.9★) from Arclight Painting customers in Bothell, Kenmore, Kirkland, and across the Eastside."
         canonical="/reviews"
         jsonLd={[
           localBusinessSchema,

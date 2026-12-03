@@ -321,6 +321,8 @@ Often, yes. The Washington State Office of the Insurance Commissioner says homeo
 Yes, for inside work. Interior touch-ups, ceiling stain repairs and small rooms are good pre-Christmas jobs, and a Painter for a Day visit can cover a whole list. Book early, because December schedules fill up.
 
 The best Christmas gift for your home is a dry, solid shell. Take a walk around, deal with anything that lets water in, get the inside touch-ups done before guests arrive, and plan the rest for spring. When you are ready, [schedule your TrueQuote™](/schedule) and we will help you get your Redmond home ready for the holidays and the next storm.
+
+Planning a project in Redmond? See our [Redmond house painting services](/redmond).
 `,
   },
   {
@@ -501,6 +503,8 @@ Yes. Interior painting happens inside your heated home, so rain does not stop it
 If your home was built before 1978, it may have lead-based paint. The EPA warns that sanding and cutting can release lead dust. Avoid dry-sanding old paint, and the EPA recommends hiring a lead-safe certified contractor for this kind of work.
 
 Holiday guests leave memories, and sometimes a few marks on the walls. Clean what you can, patch what you need, and let us handle the rest. When you are ready, [schedule your TrueQuote™](/schedule) and we will get your Kirkland home looking fresh before the next round of holiday visitors.
+
+Planning a project in Kirkland? See our [Kirkland house painting services](/kirkland).
 `,
   },
   {
@@ -654,6 +658,8 @@ Yes. Mention the Arclight Trade Alliance when you hire an Alliance partner to sa
 Water. Common sources include overflowing gutters, splash-back from the ground, and leaks around windows and doors. Fixing the water source keeps the new siding and paint from failing again.
 
 If your siding is showing soft spots or peeling paint this season, start with a call to [Perdue Builders](https://www.perduebuilders.net/), then [schedule your TrueQuote™](/schedule) with Arclight. Fixing it in the right order means you only pay for paint once.
+
+Planning a project in Bellevue? See our [Bellevue house painting services](/bellevue).
 `,
   },
   {
@@ -808,6 +814,8 @@ Yes. Mention the Arclight Trade Alliance when you hire an Alliance partner to sa
 No. Paint will not fix rotted wood, and it will fail fast. The soft wood has to be repaired or replaced first. We will point out any rot we find during your estimate.
 
 If you see peeling paint under your gutters this rainy season, start with a call to [Sound Gutters & Roofing Co.](https://www.soundguttersandroofing.com/), then [schedule your TrueQuote™](/schedule) with Arclight. Fixing it in the right order means you only pay for paint once.
+
+Planning a project in Kenmore? See our [Kenmore house painting services](/kenmore).
 `,
   },
   {
@@ -977,6 +985,7 @@ L&I says both the contractor and the property owner may be cited, and it lists f
 
 An older home can still get a fresh, smooth, modern finish. It just needs the right team in the right order. Start with [Asbestos Removal of Puget Sound](https://asbestosremovalofpugetsound.com/) for testing and removal, then [schedule your TrueQuote™](/schedule) and we will take it from there.
 
+Planning a project in Seattle? See our [Seattle house painting services](/seattle).
 `,
   },
   {
@@ -1167,6 +1176,7 @@ Yes. Ceiling painting is indoor work, so the rain does not slow it down, and it 
 
 A clean, bright ceiling can change how a whole room feels, especially during Everett's gray months. If your ceiling has stains, patches or just years of wear, we can help you plan it from repair to final coat. [Schedule your TrueQuote™](/schedule) and we will take a look.
 
+Planning a project in Everett? See our [Everett house painting services](/everett).
 `,
   },
   {
@@ -1605,6 +1615,8 @@ It's better not to if the garage gets cold. Paint makers say to protect paint fr
 Test large samples at different times of day under your normal lights. Short winter days mean you'll often see the color under lamps, and warm and cool bulbs can make the same paint look different.
 
 Ready to plan a winter refresh for your Lake Forest Park home? [Schedule your TrueQuote™](/schedule) and we'll help you pick the rooms, the colors, and the timing.
+
+Planning a project in Lake Forest Park? See our [Lake Forest Park house painting services](/lake-forest-park).
 `,
   },
   {
@@ -1771,6 +1783,8 @@ Yes. The EPA recommends running the bathroom fan or opening a window when shower
 Yes. Interior painting doesn't depend on outdoor weather. Keep the room within the paint's listed temperature range and follow its dry and recoat times.
 
 Mildew and peeling paint are frustrating, but they're fixable when you deal with the moisture first and the paint second. If a bathroom, window wall or ceiling in your Bellevue home needs a fresh start this season, [schedule your TrueQuote™](/schedule) and we'll help you get it right.
+
+Planning a project in Bellevue? See our [Bellevue house painting services](/bellevue).
 `,
   },
   {
@@ -1911,7 +1925,10 @@ You lose the protection of a contractor bond, because bond protections only appl
 
 If your home was built before 1978, the painter should be lead-safe certified under Washington's Renovation, Repair and Painting program. Ask before you sign, especially if the job includes sanding or scraping old paint.
 
-A few minutes of checking can save you months of trouble. When you are ready for a painter you can verify, [schedule your TrueQuote™](/schedule) and we will walk you through our credentials and your project.`,
+A few minutes of checking can save you months of trouble. When you are ready for a painter you can verify, [schedule your TrueQuote™](/schedule) and we will walk you through our credentials and your project.
+
+Planning a project in Kenmore? See our [Kenmore house painting services](/kenmore).
+`,
   },
   {
     slug: "fall-in-bothell-coming-home",
@@ -2268,7 +2285,10 @@ For a full exterior repaint, spring or summer usually offers more reliable weath
 
 Many exterior sealants can be applied in cool weather, as long as the joint is clean and dry and the temperature is within the range listed on the product label. Check how long the product needs before it can handle rain.
 
-A little attention this month can keep a small problem from turning into a big repair. If you want a professional opinion on your Mill Creek home before winter, [schedule your TrueQuote™](/schedule) and we will help you decide what to do now and what can wait for spring.`,
+A little attention this month can keep a small problem from turning into a big repair. If you want a professional opinion on your Mill Creek home before winter, [schedule your TrueQuote™](/schedule) and we will help you decide what to do now and what can wait for spring.
+
+Planning a project in Mill Creek? See our [Mill Creek house painting services](/mill-creek).
+`,
   },
   {
     slug: "holiday-interior-painting-woodinville-wa",
@@ -2409,7 +2429,10 @@ The EPA recommends keeping windows open, as weather permits, for about two to th
 
 It is best to wait until the paint has had time to cure, typically two to three weeks for latex paint. Adhesive hooks and tape can pull off or mark paint that has not fully hardened.
 
-A fresh coat of paint can make your home feel ready for the season. If you want your Woodinville home painted before the holidays, [schedule your TrueQuote™](/schedule) and we will help you build a timeline that works.`,
+A fresh coat of paint can make your home feel ready for the season. If you want your Woodinville home painted before the holidays, [schedule your TrueQuote™](/schedule) and we will help you build a timeline that works.
+
+Planning a project in Woodinville? See our [Woodinville house painting services](/woodinville).
+`,
   },
   {
     slug: "exterior-painting-fall-winter-bothell-wa",
@@ -2519,7 +2542,7 @@ That last point is the most important. The right painter will tell you honestly 
 
 ## Why Bothell Homeowners Choose Arclight
 
-Arclight Painting is a veteran-owned painting company headquartered in Bothell and serving Kenmore, Woodinville, Kirkland, Mill Creek, Redmond, Bellevue, and nearby Eastside and north Seattle communities. The company is licensed, bonded, and insured, with a 4.9-star rating from 269 Google reviews.
+Arclight Painting is a veteran-owned painting company headquartered in Bothell and serving Kenmore, Woodinville, Kirkland, Mill Creek, Redmond, Bellevue, and nearby Eastside and north Seattle communities. The company is licensed, bonded, and insured, with a 4.9-star rating from 190+ Google reviews.
 
 Every project starts with a TrueQuote™ evaluation. The team looks at the actual condition of your siding and trim, explains what should be handled now and what can wait, and builds a fixed-price proposal with the scope clearly laid out. Work is checked through a PCA™ Quality Inspection and backed by a 100% Satisfaction Guarantee and the 5-Year FreshStart™ Touch-Up Plan.
 
@@ -2686,7 +2709,7 @@ If you are planning cabinet refinishing in [Kirkland](/kirkland), start with a c
 
 ## Why Bothell and Kirkland Homeowners Choose Arclight
 
-Arclight Painting is a veteran-owned painting company headquartered in Bothell and serving Kirkland, Redmond, Kenmore, Woodinville, and the greater Seattle Eastside. The company is licensed, bonded, and insured, with a 4.9-star rating and 269+ verified Google reviews.
+Arclight Painting is a veteran-owned painting company headquartered in Bothell and serving Kirkland, Redmond, Kenmore, Woodinville, and the greater Seattle Eastside. The company is licensed, bonded, and insured, with a 4.9-star rating and 190+ verified Google reviews.
 
 Cabinet refinishing takes patience and process. Our team does not treat it like a quick wall-painting job. Cabinets need careful prep, the right coating system, controlled application, and honest expectations about drying and curing.
 
@@ -2726,7 +2749,10 @@ Yes, it can. Going from dark cabinets to a light color often requires added prep
 
 In most cases, yes. Refinishing usually keeps the existing cabinet boxes and layout in place, while replacement can involve demolition, ordering, installation, and other trades. The right choice depends on cabinet condition, layout, budget, and goals.
 
-A well-planned cabinet refinishing project gives your Kirkland kitchen a fresh look without turning your home into a long remodel. If your cabinet boxes are solid and your layout still works, [Get a TrueQuote](/schedule) and we will help you plan the right timeline.`,
+A well-planned cabinet refinishing project gives your Kirkland kitchen a fresh look without turning your home into a long remodel. If your cabinet boxes are solid and your layout still works, [Get a TrueQuote](/schedule) and we will help you plan the right timeline.
+
+Planning a project in Kirkland? See our [Kirkland house painting services](/kirkland).
+`,
   },
   {
     slug: "prepare-for-painter-for-a-day-bothell-wa",
@@ -2937,7 +2963,7 @@ Arclight Painting is a veteran-owned painting company headquartered in Bothell a
 
 For Painter for a Day, that means one skilled, background-checked painter for a focused 8-hour visit. The work still includes the important steps: surface protection, prep, clean application, and an end-of-day walkthrough.
 
-Arclight is licensed, bonded, and insured in Washington State, with a 4.9-star rating and 269+ verified Google reviews. The same Above & Beyond Blueprint behind larger projects guides smaller appointments too.
+Arclight is licensed, bonded, and insured in Washington State, with a 4.9-star rating and 190+ verified Google reviews. The same Above & Beyond Blueprint behind larger projects guides smaller appointments too.
 
 Ready to turn your small painting list into a finished project? [Schedule your Painter for a Day visit](/schedule).
 
@@ -3504,7 +3530,7 @@ Arclight Painting is a veteran-owned painting company headquartered in Bothell. 
 
 Homeowners choose Arclight because the team treats drywall repair as part of the full finish, not as an isolated patch. That means careful surface prep, clean protection, clear communication, and paint systems selected for the surface.
 
-Arclight is licensed, bonded, and insured in Washington State. The company is also BBB A+ rated, a PCA Legacy Member, OMWBE certified, and backed by a 4.9-star rating with 269+ verified Google reviews.
+Arclight is licensed, bonded, and insured in Washington State. The company is also BBB A+ rated, a PCA Legacy Member, OMWBE certified, and backed by a 4.9-star rating with 190+ verified Google reviews.
 
 Every project follows the Above & Beyond Blueprint, including TrueQuote™ pricing, PowerFlex™ scheduling, JobTrack™ project management, surface preparation and protection, and a PCA™ Quality Inspection before the job is closed.
 
@@ -3691,7 +3717,7 @@ Arclight Painting is a veteran-owned, locally operated painting company based in
 
 The company was founded by U.S. Army veterans Shawn Nagano and Jennifer Pattison. That background shows up in the process: clear communication, detailed prep, job tracking, clean worksites, and accountability from estimate to final walkthrough.
 
-Arclight is licensed, bonded, and insured, with a 4.9-star rating and 269+ verified Google reviews. Every project follows the Above & Beyond Blueprint™, including TrueQuote™ pricing, PowerFlex™ Scheduling, JobTrack™ project management, surface preparation, top-quality paint application, and PCA™ Quality Inspection.
+Arclight is licensed, bonded, and insured, with a 4.9-star rating and 190+ verified Google reviews. Every project follows the Above & Beyond Blueprint™, including TrueQuote™ pricing, PowerFlex™ Scheduling, JobTrack™ project management, surface preparation, top-quality paint application, and PCA™ Quality Inspection.
 
 Ready to price your Redmond exterior repaint? [Schedule your free TrueQuote™](/schedule). No pressure, no vague ballpark, just a clear scope for your home.
 
@@ -3725,7 +3751,10 @@ Yes, getting more than one estimate can help you understand the market. Just mak
 
 Yes. Arclight Painting serves Redmond and nearby Eastside communities, including Bothell, Kirkland, Kenmore, and Woodinville. The team handles exterior painting, interior painting, cabinet refinishing, drywall repair, pressure washing, and other residential painting services.
 
-A good exterior painting quote should make the project clearer, not more confusing. If you want a fixed-price scope built around your Redmond home, [schedule your free TrueQuote™](/schedule) today.`,
+A good exterior painting quote should make the project clearer, not more confusing. If you want a fixed-price scope built around your Redmond home, [schedule your free TrueQuote™](/schedule) today.
+
+Planning a project in Redmond? See our [Redmond house painting services](/redmond).
+`,
   },
   {
     slug: "the-family-we-choose",
@@ -4111,7 +4140,7 @@ Arclight Painting is a veteran-owned painting company headquartered in Bothell a
 
 For Painter for a Day, that means you get a skilled, background-checked painter for a focused 8-hour visit. Arclight helps right-size the scope so your list gets handled with care, not rushed shortcuts.
 
-The company is licensed, bonded, and insured in Washington State, with a 4.9-star rating and 269+ verified Google reviews. Every project reflects the same standard behind the Above & Beyond Blueprint: protect the home, prep the surface, apply the right product, and clean up well.
+The company is licensed, bonded, and insured in Washington State, with a 4.9-star rating and 190+ verified Google reviews. Every project reflects the same standard behind the Above & Beyond Blueprint: protect the home, prep the surface, apply the right product, and clean up well.
 
 Ready to knock out your small-project checklist? [Schedule your Painter for a Day visit](/schedule).
 
@@ -4164,7 +4193,7 @@ If you are pricing interior painting in Bothell, the most helpful question is no
 
 A basic wall-only repaint is very different from a full interior project with ceilings, trim, doors, closets, drywall touch-ups, furniture protection, and a clean final walkthrough. That is why two estimates for the same Bothell home can look very different.
 
-At Arclight Painting, we build interior painting estimates around the actual work your home needs. Our TrueQuote™ process looks at room count, paintable surfaces, prep, protection, materials, and schedule so you know what you are paying for before the project starts. Arclight is a veteran-owned painting company headquartered in Bothell, with a 4.9-star rating and 269+ verified Google reviews.
+At Arclight Painting, we build interior painting estimates around the actual work your home needs. Our TrueQuote™ process looks at room count, paintable surfaces, prep, protection, materials, and schedule so you know what you are paying for before the project starts. Arclight is a veteran-owned painting company headquartered in Bothell, with a 4.9-star rating and 190+ verified Google reviews.
 
 ## Interior Painting Cost Bothell WA: The Main Price Factors
 
@@ -4276,7 +4305,7 @@ The best timeline is the one that matches the work. Rushing paint rarely helps t
 
 ## Why Bothell & Kirkland Homeowners Choose Arclight
 
-Arclight Painting is veteran-owned, locally operated, and headquartered in Bothell. The company serves Bothell, Kirkland, Redmond, Kenmore, Woodinville, and the greater Seattle area. Our team is licensed, bonded, and insured, with a 4.9-star rating and 269+ verified Google reviews.
+Arclight Painting is veteran-owned, locally operated, and headquartered in Bothell. The company serves Bothell, Kirkland, Redmond, Kenmore, Woodinville, and the greater Seattle area. Our team is licensed, bonded, and insured, with a 4.9-star rating and 190+ verified Google reviews.
 
 Our Above & Beyond Blueprint brings structure to every project. That includes TrueQuote™ Pricing, PowerFlex™ Scheduling, ColorConfidence™ Consultation, JobTrack™ Project Management, surface preparation and protection, top-quality paint application, and a PCA™ Quality Inspection before the job is complete.
 
@@ -4450,7 +4479,7 @@ Arclight Painting is a veteran-owned painting company based in Bothell. We serve
 
 Our team brings the same approach to ceiling work that we bring to painting: clear pricing, careful prep, clean job sites, and no shortcuts. Every project starts with a detailed TrueQuote so you understand the scope before work begins.
 
-We are licensed, bonded, and insured in Washington State. Arclight is also backed by a 4.9-star rating with 269+ verified Google reviews, a 100% Satisfaction Guarantee, and a 5-Year FreshStart Touch-Up Plan.
+We are licensed, bonded, and insured in Washington State. Arclight is also backed by a 4.9-star rating with 190+ verified Google reviews, a 100% Satisfaction Guarantee, and a 5-Year FreshStart Touch-Up Plan.
 
 If you want a smoother ceiling without guesswork, [Get a TrueQuote](/schedule). We will look at the rooms, explain what needs to happen, and give you a clear plan.
 
@@ -4806,7 +4835,7 @@ Arclight Painting is a veteran-owned painting company headquartered in Bothell. 
 
 Homeowners choose Arclight because the process is clear. The Above & Beyond Blueprint includes TrueQuote™ Pricing, PowerFlex™ Scheduling, ColorConfidence™ Consultation, JobTrack™ Project Management, detailed prep and protection, top-quality paint application, and a PCA™ Quality Inspection.
 
-Arclight is licensed, bonded, and insured, with a 4.9-star rating and 269+ verified Google reviews. The company is also BBB A+ rated, a PCA Legacy Member, and veteran-owned.
+Arclight is licensed, bonded, and insured, with a 4.9-star rating and 190+ verified Google reviews. The company is also BBB A+ rated, a PCA Legacy Member, and veteran-owned.
 
 Ready to protect your home before the rest of summer gets away from you? [Schedule your free TrueQuote™](/schedule) with Arclight Painting.
 
@@ -5009,6 +5038,8 @@ Cabinet refinishing can be dusty and disruptive if it is not managed well. A pro
 Cabinet refinishing can be a smart pre-sale update when the kitchen feels dated but the cabinets are still solid. A clean, current cabinet color can help the kitchen photograph better and feel more move-in ready.
 
 Cabinet refinishing is worth it when your cabinets are structurally sound and your main goal is a cleaner, updated kitchen without the cost of replacement. For a clear cabinet refinishing cost in Kirkland WA, [Get a TrueQuote](/schedule) with Arclight Painting.
+
+Planning a project in Kirkland? See our [Kirkland house painting services](/kirkland).
 `,
   },
   {
@@ -5249,7 +5280,7 @@ Take photos of anything that looks worn. This helps your estimator understand yo
 
 ## Why Bothell & Kirkland Homeowners Choose Arclight Painting
 
-Arclight Painting is a veteran-owned painting company headquartered in Bothell and serving [Bothell](/bothell), [Kirkland](/kirkland), [Redmond](/redmond), [Kenmore](/kenmore), [Woodinville](/woodinville), and the greater Seattle area. The team is licensed, bonded, and insured, with a 4.9-star rating and 269+ verified Google reviews.
+Arclight Painting is a veteran-owned painting company headquartered in Bothell and serving [Bothell](/bothell), [Kirkland](/kirkland), [Redmond](/redmond), [Kenmore](/kenmore), [Woodinville](/woodinville), and the greater Seattle area. The team is licensed, bonded, and insured, with a 4.9-star rating and 190+ verified Google reviews.
 
 For [exterior painting](/services/exterior-painting), Arclight focuses on careful prep, clear communication, and the right paint system for each surface. That includes power washing, scraping, sanding, caulking, priming, and coating based on the needs of your siding, trim, fascia, and other exterior surfaces.
 
@@ -5542,7 +5573,7 @@ Bothell homes face real painting challenges. Older split-levels and ramblers may
 
 That is why the lowest bid is not always the best bid. A good painting company should explain what they will wash, scrape, sand, caulk, prime, paint, protect, and inspect before the job is complete.
 
-Arclight Painting is headquartered in Bothell and serves neighborhoods like Canyon Park, North Creek, Queensgate, Bothell Landing, Brickyard, and Maltby. The company is veteran-owned, licensed, bonded, insured, BBB A+ rated, a PCA Legacy Member, and backed by a 4.9-star rating with 269+ Google reviews.
+Arclight Painting is headquartered in Bothell and serves neighborhoods like Canyon Park, North Creek, Queensgate, Bothell Landing, Brickyard, and Maltby. The company is veteran-owned, licensed, bonded, insured, BBB A+ rated, a PCA Legacy Member, and backed by a 4.9-star rating with 190+ Google reviews.
 
 ## What Should House Painters in Bothell WA Include?
 
@@ -5666,7 +5697,7 @@ Finding the right house painters in Bothell WA is not just about who can start s
 
 That matters in Bothell. Homes here deal with rain, damp siding, shaded elevations, mildew, wood movement, and HOA color rules in neighborhoods like Canyon Park, North Creek, and Queensgate. A painter who treats Bothell like any other city may miss the details that affect how long the paint lasts.
 
-Arclight Painting is headquartered in Bothell and serves the greater Seattle Eastside, Snohomish County, and North King County. The company is veteran-owned, locally operated, 4.9-star rated with 269+ verified Google reviews, BBB A+ rated, a PCA Legacy Member, and licensed, bonded, and insured in Washington State.
+Arclight Painting is headquartered in Bothell and serves the greater Seattle Eastside, Snohomish County, and North King County. The company is veteran-owned, locally operated, 4.9-star rated with 190+ verified Google reviews, BBB A+ rated, a PCA Legacy Member, and licensed, bonded, and insured in Washington State.
 
 ## What Should House Painters in Bothell WA Include?
 
@@ -5818,7 +5849,7 @@ National cost guides show broad ranges because every home is different. [HomeGui
 
 That lines up with what we see locally. Bothell homes often need extra washing, scraping, caulking, and moisture-aware scheduling because exterior paint has to handle rain, shaded siding, and long wet seasons.
 
-At Arclight Painting, every exterior project starts with a TrueQuote™ estimate. That means we inspect the home, measure the scope, explain the prep, and build a fixed-price proposal with no hidden fees. Arclight is veteran-owned, locally operated, headquartered in Bothell, and backed by a 4.9-star rating with 269+ verified Google reviews.
+At Arclight Painting, every exterior project starts with a TrueQuote™ estimate. That means we inspect the home, measure the scope, explain the prep, and build a fixed-price proposal with no hidden fees. Arclight is veteran-owned, locally operated, headquartered in Bothell, and backed by a 4.9-star rating with 190+ verified Google reviews.
 
 ## 1. Home Size and Paintable Surface Area
 

@@ -13,6 +13,8 @@ import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
 import SEOHead, { localBusinessSchema, websiteSchema, organizationSchema, faqPageSchema } from "@/components/SEOHead";
 import { generalFAQ } from "@/data/faqData";
+import LocalGuidesSection from "@/components/LocalGuidesSection";
+import { serviceAreas } from "@/data/serviceAreas";
 import { Heart, MapPin } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -40,14 +42,16 @@ const bothellFaqs = [
   },
 ];
 
+const bothellLocalGuides = serviceAreas.find((area) => area.slug === "bothell")?.localGuides ?? [];
+
 const homepageFaqs = [...generalFAQ, ...bothellFaqs];
 
 const Index = () => {
   return (
     <div className="min-h-screen">
       <SEOHead
-        title="Professional House Painters in Bothell, WA | Arclight Painting"
-        description="Bothell's highest-rated, veteran-owned house painters. Interior, exterior, and cabinet painting. 4.9★ from 269 reviews. Get a TrueQuote today!"
+        title="House Painters in Bothell, WA | 4.9★ Rated | Arclight Painting"
+        description="Veteran-owned house painters in Bothell, WA. 4.9★ from 190+ Google reviews. Interior, exterior and cabinet painting with a clear, itemized TrueQuote™."
         canonical="/"
         jsonLd={[localBusinessSchema, faqPageSchema(homepageFaqs), websiteSchema, organizationSchema]}
       />
@@ -81,6 +85,7 @@ const Index = () => {
       </section>
 
       <TestimonialsSection />
+      <LocalGuidesSection cityName="Bothell" slugs={bothellLocalGuides} />
       <OwnersSection />
       <ValuesSection />
       <GuaranteeSection />

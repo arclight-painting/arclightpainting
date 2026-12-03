@@ -17,7 +17,7 @@ interface HeroSectionProps {
 
 const HeroSection = ({ cityName = "Bothell", heroImage, heroTitle, heroTitleNode, heroDescription, heroTagline, backgroundPosition, backgroundSize }: HeroSectionProps) => {
   const bgImage = heroImage || "/images/hiyuse-bothell-wa-landmark.webp";
-  const displayTitle = heroTitle || "Professional House Painters";
+  const displayTitle = heroTitle || "House Painters";
 
   return (
     <section className="relative min-h-[400px] md:min-h-[450px] overflow-hidden">
@@ -52,7 +52,7 @@ const HeroSection = ({ cityName = "Bothell", heroImage, heroTitle, heroTitleNode
                   ) : (
                     <span className="text-accent">{displayTitle}</span>
                   )}
-                  {" "}in {cityName}
+                  {" "}in {cityName}{heroTitle ? "" : ", WA"}
                 </>
               )}
             </h1>

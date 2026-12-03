@@ -4,9 +4,10 @@ import { Button } from "@/components/ui/button";
 interface CTASectionProps {
   cityName?: string;
   serviceName?: string;
+  footnote?: React.ReactNode;
 }
 
-const CTASection = ({ cityName = "Bothell", serviceName = "Home Painting" }: CTASectionProps) => {
+const CTASection = ({ cityName = "Bothell", serviceName = "Home Painting", footnote }: CTASectionProps) => {
   const isPFAD = serviceName === "One-Day Painting Service";
   const buttonText = isPFAD ? "Book Now →" : "Get a TrueQuote →";
   const buttonLink = isPFAD
@@ -35,6 +36,7 @@ const CTASection = ({ cityName = "Bothell", serviceName = "Home Painting" }: CTA
         ) : (
           <Link to={buttonLink}>{buttonEl}</Link>
         )}
+        {footnote}
       </div>
     </section>
   );

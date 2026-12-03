@@ -27,6 +27,8 @@ export interface ServiceArea {
   neighborhoods: string[];
   cityFaqs: FAQItem[];
   cityServiceHighlights?: string[];
+  /** Blog slugs shown as "Painting Guides for {City} Homeowners"; the section hides when empty. */
+  localGuides?: string[];
 }
 
 export const serviceAreas: ServiceArea[] = [
@@ -47,6 +49,7 @@ export const serviceAreas: ServiceArea[] = [
       "Professional painting services in Bothell, WA. Interior, exterior, cabinet refinishing & more. Arclight Painting delivers quality craftsmanship with our Above & Beyond Blueprint™.",
     heroImage: bothellHero,
     heroDescription: "Bothell's hometown painting company — delivering meticulous craftsmanship to our own neighbors since day one.",
+    localGuides: ["christmas-in-bothell-family-and-community", "fall-in-bothell-coming-home", "interior-painting-cost-bothell-wa", "exterior-painting-cost-bothell-wa"],
     cityServiceHighlights: [
       "Bothell homes range from 1970s cedar-sided split-levels in established neighborhoods to modern fiber-cement builds in Canyon Park. Each siding type demands different prep — cedar needs careful scraping and mildew treatment, while newer Hardie board needs proper primer adhesion. Our crew knows these homes because we live here and have painted hundreds of them.",
       "The Pacific Northwest climate hits Bothell hard — north-facing walls stay damp well into spring, and moss can take hold on trim and soffits within a single wet season. We use moisture-resistant primers and mildew-inhibiting topcoats specifically formulated for prolonged rain exposure, which is why our exterior work lasts longer than the industry average.",
@@ -94,9 +97,10 @@ export const serviceAreas: ServiceArea[] = [
       "Quick, professional service for Kenmore's growing community",
     ],
     metaDescription:
-      "Kenmore, WA painting company. Arclight Painting provides expert interior and exterior painting, drywall repair, and cabinet refinishing. Schedule your estimate today.",
+      "Kenmore, WA house painters for lakeside and Northshore homes. Interior, exterior and cabinet painting, 4.9★ on Google, 5-year FreshStart™ touch-ups. Free TrueQuote™.",
     heroImage: kenmoreHero,
-    heroDescription: "Just minutes from our Bothell headquarters — trusted by Kenmore homeowners for lakeside-tough painting that lasts.",
+    heroDescription: "Looking for house painters in Kenmore, WA? Arclight is just minutes from our Bothell headquarters, and Kenmore homeowners trust us for lakeside-tough painting that lasts.",
+    localGuides: ["clogged-gutters-peeling-paint-kenmore-wa", "check-painting-contractor-license-insurance-kenmore-wa"],
     cityServiceHighlights: [
       "Kenmore's position at the north tip of Lake Washington creates a unique microclimate for exterior painting. Homes in Northshore and along the Burke-Gilman Trail face constant moisture from the lake, which accelerates mildew growth and paint adhesion failure on untreated surfaces. We use marine-grade primers and mildew-inhibiting topcoats designed for lakeside conditions.",
       "Many Kenmore homes are mid-century ramblers and split-levels built in the 1960s and 1970s with original cedar siding. These homes require careful scraping, wood repair, and proper priming before repainting. We inspect every surface for rot and moisture damage during the estimate so there are no surprises once the project starts.",
@@ -144,9 +148,10 @@ export const serviceAreas: ServiceArea[] = [
       "Cabinet and interior painting to refresh Woodinville kitchens and living spaces",
     ],
     metaDescription:
-      "Woodinville, WA painting services. Arclight Painting delivers quality interior and exterior painting, cabinet refinishing, and more. Get a fast, free estimate.",
+      "Woodinville, WA house painters serving Hollywood Hill, Wellington and Bear Creek. Interior, exterior and cabinet painting. 4.9★ on Google. Free TrueQuote™.",
     heroImage: woodinvilleHero,
-    heroDescription: "Wine country homes deserve refined craftsmanship — Woodinville's trusted painters for estates, horse properties, and modern builds alike.",
+    heroDescription: "Wine country homes deserve refined craftsmanship from trusted house painters in Woodinville, WA — for estates, horse properties, and modern builds alike.",
+    localGuides: ["holiday-interior-painting-woodinville-wa"],
     cityServiceHighlights: [
       "Woodinville's estate-style properties on Hollywood Hill and surrounding areas feature large exterior surfaces — often 4,000 to 6,000+ square feet of paintable area. These homes demand crews sized for scale, careful staging on sloped lots, and premium coatings that protect the investment. We handle full estate exteriors efficiently without cutting corners on prep.",
       "The wine country aesthetic in Woodinville means homeowners often choose rich, earthy color palettes that complement the natural landscape. Our ColorConfidence™ consultation is especially popular here, helping homeowners select colors that work with stone accents, wood beams, and the surrounding evergreen and vineyard scenery.",
@@ -194,9 +199,10 @@ export const serviceAreas: ServiceArea[] = [
       "Cabinet refinishing that refreshes Kirkland kitchens beautifully",
     ],
     metaDescription:
-      "Top-rated painting company in Kirkland, WA. Interior and exterior painting, cabinet refinishing, drywall repair. Get a fast quote from Arclight Painting today.",
+      "Kirkland, WA house painters serving Juanita, Totem Lake, Houghton and Norkirk. Interior, exterior and cabinet painting. 4.9★ on Google. Free TrueQuote™.",
     heroImage: kirklandHero,
-    heroDescription: "Waterfront-grade craftsmanship for Kirkland's craftsman homes, hillside properties, and modern builds.",
+    heroDescription: "Waterfront-grade craftsmanship from house painters in Kirkland, WA — for craftsman homes, hillside properties, and modern builds.",
+    localGuides: ["post-thanksgiving-wall-touch-ups-kirkland-wa", "cabinet-refinishing-timeline-kirkland-wa", "cabinet-refinishing-cost-kirkland-wa"],
     cityServiceHighlights: [
       "Kirkland's housing stock is one of the most architecturally diverse on the Eastside — from early-1900s Craftsman bungalows in Norkirk and Houghton to modern luxury builds in Bridle Trails. Craftsman homes feature exposed rafters, detailed trim, and multiple paint surfaces that require precise masking and careful color transitions. We have deep experience with these homes and understand what makes them special.",
       "Homes near Lake Washington in Juanita and Moss Bay face elevated humidity and salt-air exposure that accelerates paint breakdown. We specify marine-grade primers and mildew-resistant exterior coatings for lakeside properties, and we pay particular attention to south- and west-facing walls that take the most UV and weather impact.",
@@ -246,7 +252,8 @@ export const serviceAreas: ServiceArea[] = [
     metaDescription:
       "Mill Creek, WA painting experts. Arclight Painting offers residential painting, cabinet refinishing, and more. Quality craftsmanship backed by our guarantee.",
     heroImage: millCreekHero,
-    heroDescription: "Painting that meets Mill Creek's elevated community standards — HOA-savvy, detail-focused, and built to last.",
+    heroDescription: "House painters in Mill Creek, WA who meet the community's elevated standards — HOA-savvy, detail-focused, and built to last.",
+    localGuides: ["fall-exterior-checklist-mill-creek-wa"],
     cityServiceHighlights: [
       "Mill Creek is a master-planned community with some of the most detailed HOA architectural guidelines in the region. Exterior color changes require committee approval, and the palette options are specific to each neighborhood. We have navigated this process many times, helping homeowners select colors that satisfy HOA requirements while still reflecting personal taste.",
       "The homes in Mill Creek — particularly in Country Club, Heatherwood, and The Farm — are well-maintained two-story structures with complex rooflines, multiple gables, and detailed trim. These architectural features require precise masking, careful brush work on trim transitions, and consistent coverage across varied angles. Our crew excels at this level of detail.",
@@ -294,9 +301,10 @@ export const serviceAreas: ServiceArea[] = [
       "Commercial painting available for Everett businesses",
     ],
     metaDescription:
-      "Everett, WA painting company. Arclight Painting provides residential and commercial painting, drywall repair, and cabinet refinishing in Everett. Free estimates.",
+      "Everett, WA house painters for Rucker Hill, Bayside, Lowell and beyond. Residential and commercial painting, 4.9★ on Google. Get a free, itemized TrueQuote™.",
     heroImage: everettHero,
-    heroDescription: "From Rucker Hill Victorians to waterfront condos — Everett's go-to painters for every style of home.",
+    heroDescription: "From Rucker Hill Victorians to waterfront condos — the go-to house painters in Everett, WA for every style of home.",
+    localGuides: ["ceiling-painting-everett-wa"],
     cityServiceHighlights: [
       "Everett's Rucker Hill neighborhood is home to some of the finest Victorian and Craftsman homes in Snohomish County, many dating to the early 1900s. These historic homes feature intricate millwork, decorative brackets, and multiple paint surfaces that require period-appropriate color palettes and meticulous hand-brushing on detailed trim. We have the patience and skill these homes demand.",
       "The Port of Everett marina area and Millwright District bring salt air, wind-driven rain, and coastal humidity that break down exterior coatings faster than inland locations. We specify marine-grade primers and elastomeric coatings for waterfront properties that flex with temperature changes and resist salt corrosion — a critical difference for long-lasting exterior paint in coastal Everett.",
@@ -346,7 +354,7 @@ export const serviceAreas: ServiceArea[] = [
     metaDescription:
       "Painting services in Cottage Lake, WA. Arclight Painting offers interior, exterior, and cabinet refinishing for homes in the Cottage Lake area. Get a fast quote.",
     heroImage: cottageLakeHero,
-    heroDescription: "Rural properties and wooded lots need paint that can handle the shade and moisture — that's our specialty.",
+    heroDescription: "Rural properties and wooded lots need paint that can handle the shade and moisture — that's the specialty of our house painters in Cottage Lake, WA.",
     cityServiceHighlights: [
       "Cottage Lake properties sit under heavy evergreen canopy that keeps exterior surfaces shaded and damp for much of the year. This persistent moisture creates ideal conditions for mildew, moss, and accelerated paint breakdown — especially on north-facing walls and lower siding courses. We prep these surfaces aggressively with mildew treatment, pressure washing, and thorough drying before any coating goes on.",
       "Homes in the Cottage Lake area tend to be larger than typical suburban properties, often sitting on half-acre to multi-acre lots with outbuildings, detached garages, and extensive deck and fence surfaces. We crew-size these projects appropriately and use PowerFlex™ scheduling to keep larger rural projects on track without sacrificing the detail work.",
@@ -394,9 +402,10 @@ export const serviceAreas: ServiceArea[] = [
       "High-end cabinet refinishing and specialty finishes available",
     ],
     metaDescription:
-      "Bellevue, WA painting services. Arclight Painting delivers premium interior and exterior painting for homes and businesses. Get your fast, free quote today.",
+      "Bellevue, WA house painters for West Bellevue, Bridle Trails and Crossroads homes. Interior, exterior and cabinet painting. 4.9★ on Google. Free TrueQuote™.",
     heroImage: bellevueHero,
-    heroDescription: "Premium painting for Bellevue's luxury homes and high-end properties — craftsmanship that matches the Eastside's highest standards.",
+    heroDescription: "House painters in Bellevue, WA for luxury homes and high-end properties — craftsmanship that matches the Eastside's highest standards.",
+    localGuides: ["rotted-siding-before-painting-bellevue-wa", "prevent-mildew-interior-walls-bellevue-wa"],
     cityServiceHighlights: [
       "Bellevue has the highest concentration of custom-built luxury homes on the Eastside. Properties in West Bellevue, Meydenbauer, and Bridle Trails feature complex trim profiles, 20-foot ceilings, specialty finishes, and premium materials that demand a painter with the skills to match. We bring precision taping, custom color matching, and premium products to every Bellevue project.",
       "The Bel-Red corridor and downtown Bellevue are home to a growing commercial market — offices, retail, and mixed-use buildings that need painting on tight schedules with minimal disruption. We offer after-hours and phased commercial painting, working around tenants and business operations so your space looks sharp without losing a day of revenue.",
@@ -446,7 +455,7 @@ export const serviceAreas: ServiceArea[] = [
     metaDescription:
       "Painting services in Union Hill-Novelty Hill, WA. Arclight Painting provides expert residential painting, cabinet refinishing, and drywall repair.",
     heroImage: unionHillHero,
-    heroDescription: "Spacious homes and tall ceilings deserve a crew built for scale — Union Hill and Novelty Hill's trusted painting team.",
+    heroDescription: "Spacious homes and tall ceilings deserve a crew built for scale — trusted house painters in Union Hill-Novelty Hill, WA.",
     cityServiceHighlights: [
       "Union Hill and Novelty Hill homes are among the largest in our service area — many range from 3,000 to 5,000+ square feet with open floor plans, vaulted ceilings, and two-story great rooms. Interior painting in these homes requires specialized equipment for high walls, careful color planning across connected open spaces, and crews experienced with the scale of these projects.",
       "Most homes in Redmond Ridge and Trilogy were built in the 2000s and 2010s with builder-grade paint that is thinner and less durable than premium coatings. After 10-15 years, this paint shows wear — scuffs, fading, and uneven sheen. A professional repaint with premium products makes a dramatic difference in both appearance and longevity, and we see this transformation regularly in these communities.",
@@ -496,7 +505,8 @@ export const serviceAreas: ServiceArea[] = [
     metaDescription:
       "Professional painting services in Redmond, WA. Trusted by homeowners for interior painting, exterior painting, and cabinet refinishing. Get your free quote.",
     heroImage: redmondHero,
-    heroDescription: "Efficient, premium painting for Redmond's busy professionals — flexible scheduling, clean work, lasting results.",
+    heroDescription: "Efficient, premium house painters in Redmond, WA for busy professionals — flexible scheduling, clean work, lasting results.",
+    localGuides: ["winter-storm-paint-damage-redmond-wa", "exterior-painting-cost-redmond-wa"],
     cityServiceHighlights: [
       "Redmond's established neighborhoods like Education Hill and Grass Lawn feature homes from the 1970s through 1990s with a mix of cedar siding, T1-11 panels, and early composite materials. Each siding type has different prep requirements — cedar needs mildew treatment and careful scraping, while T1-11 requires seam sealing and targeted repair at the base where moisture damage is most common.",
       "The tech-driven workforce in Redmond means many homeowners have demanding schedules and limited availability for project coordination. We designed PowerFlex™ scheduling specifically for this — flexible estimate times, clear daily updates via JobTrack™, and the ability to complete projects efficiently while homeowners are at work. You get premium results without rearranging your life.",
@@ -546,7 +556,7 @@ export const serviceAreas: ServiceArea[] = [
     metaDescription:
       "Clearview, WA house painters. Arclight Painting offers professional interior and exterior painting, pressure washing, and cabinet refinishing near Clearview.",
     heroImage: clearviewHero,
-    heroDescription: "Country properties, big lots, and rural charm — Clearview's trusted painters who treat your home like our own.",
+    heroDescription: "Country properties, big lots, and rural charm — trusted house painters in Clearview, WA who treat your home like our own.",
     cityServiceHighlights: [
       "Clearview's unincorporated setting means larger lots, longer driveways, and properties that sit further from the road — often surrounded by mature trees and natural vegetation. These rural properties require extra care in staging, equipment positioning, and landscape protection. We treat every Clearview property with the same respect we would give our own home.",
       "The Highway 9 corridor and surrounding Clearview area include homes with outbuildings, barns, fences, and detached workshops that need painting or staining alongside the main residence. We can bundle these structures into a single project for better pricing and consistent color coordination across the entire property.",
@@ -596,7 +606,8 @@ export const serviceAreas: ServiceArea[] = [
     metaDescription:
       "Lake Forest Park, WA painters. Arclight Painting offers expert interior and exterior painting for this unique, tree-lined community. Schedule your quote today.",
     heroImage: lakeForestParkHero,
-    heroDescription: "Mid-century charm under towering evergreens — painting that protects and preserves Lake Forest Park's unique character.",
+    heroDescription: "Mid-century charm under towering evergreens — house painters in Lake Forest Park, WA who protect and preserve the community's unique character.",
+    localGuides: ["winter-interior-painting-lake-forest-park-wa"],
     cityServiceHighlights: [
       "Lake Forest Park's defining characteristic is its towering evergreen canopy. Homes here sit under 80- to 100-foot Douglas firs and western red cedars that keep surfaces shaded and damp year-round. This environment creates the most aggressive mildew and moss conditions in our service area. We use the strongest mildew-resistant primers and coatings available, and we prep these surfaces more thoroughly than typical suburban homes require.",
       "The mid-century homes that define Lake Forest Park — built primarily in the 1950s through 1970s — have unique architectural details that newer homes lack: original wood siding, large picture windows, low-slope rooflines, and integrated planters. Painting these homes requires understanding mid-century proportions and color sensibilities, not just slapping on a modern palette. We help homeowners choose colors that honor their home's era while protecting it for decades.",
@@ -646,7 +657,8 @@ export const serviceAreas: ServiceArea[] = [
     metaDescription:
       "Professional house painters in Seattle, WA. Arclight Painting offers interior and exterior painting, cabinet refinishing, and drywall repair. Get a fast, free quote.",
     heroImage: seattleHero,
-    heroDescription: "From Ballard Craftsman bungalows to Capitol Hill Victorians — Seattle's go-to painters for every neighborhood and style.",
+    heroDescription: "From Ballard Craftsman bungalows to Capitol Hill Victorians — the go-to house painters in Seattle, WA for every neighborhood and style.",
+    localGuides: ["asbestos-abatement-before-painting-seattle-wa"],
     cityServiceHighlights: [
       "Seattle's architectural diversity is unmatched — Craftsman bungalows in Wallingford, Queen Anne Victorians on Capitol Hill, Tudor-style homes in Montlake, and modern infill construction in Ballard and Fremont. Each style has different prep demands, color traditions, and material considerations. Our crew has painted them all and understands what makes each neighborhood's homes unique.",
       "Seattle's maritime climate delivers 150+ days of measurable rain per year, plus persistent overcast that limits UV curing of paint films. This means exterior coatings must be formulated for slow-cure conditions and high humidity resistance. We schedule Seattle exterior projects during optimal weather windows and use coatings specifically engineered for the Pacific Northwest's wet climate — not generic national-brand formulations.",

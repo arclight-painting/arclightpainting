@@ -22,6 +22,25 @@ const navItems = [
     ],
   },
   {
+    label: "SERVICE AREAS",
+    href: "",
+    children: [
+      { label: "Bothell", href: "/" },
+      { label: "Kenmore", href: "/kenmore" },
+      { label: "Woodinville", href: "/woodinville" },
+      { label: "Kirkland", href: "/kirkland" },
+      { label: "Bellevue", href: "/bellevue" },
+      { label: "Redmond", href: "/redmond" },
+      { label: "Everett", href: "/everett" },
+      { label: "Mill Creek", href: "/mill-creek" },
+      { label: "Lake Forest Park", href: "/lake-forest-park" },
+      { label: "Seattle", href: "/seattle" },
+      { label: "Cottage Lake", href: "/cottage-lake" },
+      { label: "Clearview", href: "/clearview" },
+      { label: "Union Hill-Novelty Hill", href: "/union-hill-novelty-hill" },
+    ],
+  },
+  {
     label: "ABOUT",
     href: "",
     children: [

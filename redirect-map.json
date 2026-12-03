@@ -150,6 +150,11 @@
     "status": 301
   },
   {
+    "source": "/gallery-new/",
+    "destination": "/about",
+    "status": 301
+  },
+  {
     "source": "/service-area-new",
     "destination": "/",
     "status": 301
@@ -357,6 +362,66 @@
   {
     "source": "/contact/",
     "destination": "/",
+    "status": 301
+  },
+  {
+    "source": "/interior-painting-cost-",
+    "destination": "/interior-painting-cost-bothell-wa",
+    "status": 301
+  },
+  {
+    "source": "/interior-painting-cost-/",
+    "destination": "/interior-painting-cost-bothell-wa",
+    "status": 301
+  },
+  {
+    "source": "/services/drywall-repair",
+    "destination": "/services/drywall-repairs",
+    "status": 301
+  },
+  {
+    "source": "/services/drywall-repair/",
+    "destination": "/services/drywall-repairs",
+    "status": 301
+  },
+  {
+    "source": "/5-reasons-to-paint-your-homes-exterior",
+    "destination": "/services/exterior-painting",
+    "status": 301
+  },
+  {
+    "source": "/5-reasons-to-paint-your-homes-exterior/",
+    "destination": "/services/exterior-painting",
+    "status": 301
+  },
+  {
+    "source": "/why-are-kitchen-cabinet-painting-quotes-so-different",
+    "destination": "/cabinet-refinishing-cost-kirkland-wa",
+    "status": 301
+  },
+  {
+    "source": "/why-are-kitchen-cabinet-painting-quotes-so-different/",
+    "destination": "/cabinet-refinishing-cost-kirkland-wa",
+    "status": 301
+  },
+  {
+    "source": "/top-10-home-renovation-trends-for-2024-according-to-opendoor",
+    "destination": "/blog",
+    "status": 301
+  },
+  {
+    "source": "/top-10-home-renovation-trends-for-2024-according-to-opendoor/",
+    "destination": "/blog",
+    "status": 301
+  },
+  {
+    "source": "/the-best-smoked-turkey",
+    "destination": "/blog",
+    "status": 301
+  },
+  {
+    "source": "/the-best-smoked-turkey/",
+    "destination": "/blog",
     "status": 301
   }
 ]

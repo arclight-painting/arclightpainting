@@ -8,6 +8,7 @@ import GuaranteeSection from "@/components/GuaranteeSection";
 import GallerySection from "@/components/GallerySection";
 import FAQSection from "@/components/FAQSection";
 import CTASection from "@/components/CTASection";
+import ServiceAreaLinks from "@/components/ServiceAreaLinks";
 import ObjectionsSection, { type Objection } from "@/components/ObjectionsSection";
 import SEOHead, { serviceSchema, breadcrumbSchema, faqPageSchema } from "@/components/SEOHead";
 import { colorConsultationFAQ } from "@/data/faqData";
@@ -161,7 +162,7 @@ const ColorConsultation = () => {
       <FAQSection faqs={colorConsultationFAQ} />
 
       {/* CTA */}
-      <CTASection serviceName="Color Consultation" />
+      <CTASection serviceName="Color Consultation" footnote={<ServiceAreaLinks />} />
 
       <Footer />
     </div>
