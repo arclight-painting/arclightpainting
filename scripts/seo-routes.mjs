@@ -178,3 +178,31 @@ export function getSeoRoutes({ includeHidden = false } = {}) {
     image: route.image?.startsWith("http") ? route.image : route.image ? `${SITE_URL}${route.image}` : DEFAULT_OG_IMAGE,
   }));
 }
+
+// Routes that are REAL pages in src/App.tsx and must be prerendered as real files,
+// but that are deliberately NOT indexable: they stay out of the sitemap and out of
+// the strict SEO audit in scripts/audit-seo.mjs.
+//
+// Why this list has to exist: Cloudflare Pages serves the SPA fallback (HTTP 200 +
+// the homepage shell) for any path with no matching file. Removing that fallback is
+// what gives unknown URLs a real 404 — but it also means any route without a
+// prerendered file becomes a hard 404. Every route here is prerendered by
+// scripts/prerender-extras.mjs so that cannot happen.
+//
+// Title and description are copied from the SEOHead each page already renders.
+const nonIndexedRoutes = [
+  {
+    path: "/eula",
+    title: "End User License Agreement (EULA) | Arclight Painting",
+    description: "End User License Agreement for ADOS (Arclight Operating System), the internal application used by Arclight Painting for bookkeeping and QuickBooks Online integration.",
+  },
+];
+
+export function getNonIndexedRoutes() {
+  return nonIndexedRoutes.map((route) => ({
+    ...route,
+    title: withBrand(route.title),
+    canonical: `${SITE_URL}${route.path === "/" ? "" : route.path}`,
+    image: route.image?.startsWith("http") ? route.image : route.image ? `${SITE_URL}${route.image}` : DEFAULT_OG_IMAGE,
+  }));
+}
