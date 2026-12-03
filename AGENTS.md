@@ -8,3 +8,7 @@
 - Extend the service FAQ component through optional careers-only grouped/rich-answer inputs to preserve existing service-page presentation.
 - Keep Team Leader opening content in its own data module and reuse the subcontractor content renderer so both careers dropdowns stay visually aligned without mixing their terms.
 - Keep Team Member opening content and terms in its own data module, using the existing careers content renderer and Team Leader assessment links to maintain alignment without mixing role details.- Keep Realtor Referral copy and FAQ in `src/data/realtorReferral.ts`; render its inline GHL form with the provider embed script so validation and delivery remain with the configured CRM form.
+- Change any page title or description in both its `<SEOHead>` and `scripts/seo-routes.mjs` (city pages: the template in `ServiceAreaDetail.tsx` and `parseServiceAreas()`), because the CI audit compares baked and rendered metadata.
+- Track phone calls through the single delegated listener in `src/lib/phoneClickTracking.ts` (started in `main.tsx`); never add per-link handlers, so new `tel:` links are covered automatically.
+- City blog links come from `localGuides` slugs in `src/data/serviceAreas.ts` rendered by `LocalGuidesSection`, which hides itself when empty and skips hidden posts, so the homepage and city pages share one source.
+- Add each legacy redirect to `redirect-map.json` (both slash variants) and regenerate `public/_redirects`; mirror it as a `Navigate` route in `App.tsx` so the Lovable-hosted copy behaves the same.
