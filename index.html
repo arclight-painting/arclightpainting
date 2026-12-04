@@ -23,9 +23,12 @@
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-B983SXFQQT"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-B983SXFQQT');
+      window.gtag = function gtag(){window.dataLayer.push(arguments);};
+      window.gtag('js', new Date());
+      // Only the live site reports to GA4; previews and badge-hidden test views stay silent.
+      if (window.location.hostname === 'arclightpainting.com' && window.location.href.indexOf('forceHideBadge') === -1) {
+        window.gtag('config', 'G-B983SXFQQT');
+      }
     </script>
   </head>
   <body>

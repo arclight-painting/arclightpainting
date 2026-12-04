@@ -423,5 +423,105 @@
     "source": "/the-best-smoked-turkey/",
     "destination": "/blog",
     "status": 301
+  },
+  {
+    "source": "/quote",
+    "destination": "/schedule",
+    "status": 301
+  },
+  {
+    "source": "/quote/",
+    "destination": "/schedule",
+    "status": 301
+  },
+  {
+    "source": "/get-a-quote",
+    "destination": "/schedule",
+    "status": 301
+  },
+  {
+    "source": "/get-a-quote/",
+    "destination": "/schedule",
+    "status": 301
+  },
+  {
+    "source": "/free-estimate",
+    "destination": "/schedule",
+    "status": 301
+  },
+  {
+    "source": "/free-estimate/",
+    "destination": "/schedule",
+    "status": 301
+  },
+  {
+    "source": "/estimate",
+    "destination": "/schedule",
+    "status": 301
+  },
+  {
+    "source": "/estimate/",
+    "destination": "/schedule",
+    "status": 301
+  },
+  {
+    "source": "/contact-us",
+    "destination": "/schedule",
+    "status": 301
+  },
+  {
+    "source": "/contact-us/",
+    "destination": "/schedule",
+    "status": 301
+  },
+  {
+    "source": "/about-us",
+    "destination": "/about",
+    "status": 301
+  },
+  {
+    "source": "/about-us/",
+    "destination": "/about",
+    "status": 301
+  },
+  {
+    "source": "/careers",
+    "destination": "/join-our-team",
+    "status": 301
+  },
+  {
+    "source": "/careers/",
+    "destination": "/join-our-team",
+    "status": 301
+  },
+  {
+    "source": "/testimonials",
+    "destination": "/reviews",
+    "status": 301
+  },
+  {
+    "source": "/testimonials/",
+    "destination": "/reviews",
+    "status": 301
+  },
+  {
+    "source": "/painter-for-a-day",
+    "destination": "/services/painter-for-a-day",
+    "status": 301
+  },
+  {
+    "source": "/painter-for-a-day/",
+    "destination": "/services/painter-for-a-day",
+    "status": 301
+  },
+  {
+    "source": "/our-work",
+    "destination": "/about",
+    "status": 301
+  },
+  {
+    "source": "/our-work/",
+    "destination": "/about",
+    "status": 301
   }
 ]

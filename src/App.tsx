@@ -167,6 +167,27 @@ const App = () => (
             <Route path="/thank-you" element={<Navigate to="/" replace />} />
             <Route path="/contact" element={<Navigate to="/" replace />} />
             <Route path="/contact/" element={<Navigate to="/" replace />} />
+            {/* Common guessed addresses (SEO Batch 2a) */}
+            <Route path="/quote" element={<Navigate to="/schedule" replace />} />
+            <Route path="/quote/" element={<Navigate to="/schedule" replace />} />
+            <Route path="/get-a-quote" element={<Navigate to="/schedule" replace />} />
+            <Route path="/get-a-quote/" element={<Navigate to="/schedule" replace />} />
+            <Route path="/free-estimate" element={<Navigate to="/schedule" replace />} />
+            <Route path="/free-estimate/" element={<Navigate to="/schedule" replace />} />
+            <Route path="/estimate" element={<Navigate to="/schedule" replace />} />
+            <Route path="/estimate/" element={<Navigate to="/schedule" replace />} />
+            <Route path="/contact-us" element={<Navigate to="/schedule" replace />} />
+            <Route path="/contact-us/" element={<Navigate to="/schedule" replace />} />
+            <Route path="/about-us" element={<Navigate to="/about" replace />} />
+            <Route path="/about-us/" element={<Navigate to="/about" replace />} />
+            <Route path="/careers" element={<Navigate to="/join-our-team" replace />} />
+            <Route path="/careers/" element={<Navigate to="/join-our-team" replace />} />
+            <Route path="/testimonials" element={<Navigate to="/reviews" replace />} />
+            <Route path="/testimonials/" element={<Navigate to="/reviews" replace />} />
+            <Route path="/painter-for-a-day" element={<Navigate to="/services/painter-for-a-day" replace />} />
+            <Route path="/painter-for-a-day/" element={<Navigate to="/services/painter-for-a-day" replace />} />
+            <Route path="/our-work" element={<Navigate to="/about" replace />} />
+            <Route path="/our-work/" element={<Navigate to="/about" replace />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>

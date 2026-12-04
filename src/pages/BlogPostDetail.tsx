@@ -80,7 +80,7 @@ const BlogPostDetail = () => {
       {/* Content */}
       <article className="py-12 md:py-16">
         <div className="container mx-auto px-4 max-w-3xl">
-          <div className="prose prose-lg max-w-none prose-headings:text-foreground prose-p:text-muted-foreground prose-a:text-accent hover:prose-a:text-accent/80 prose-strong:text-foreground prose-li:text-muted-foreground prose-img:rounded-xl prose-img:shadow-lg">
+          <div className="prose prose-lg max-w-none prose-headings:text-foreground prose-p:text-muted-foreground prose-a:text-accent hover:prose-a:text-accent/80 prose-strong:text-foreground prose-li:text-muted-foreground prose-img:rounded-xl prose-img:shadow-lg prose-blockquote:not-italic prose-blockquote:font-normal prose-blockquote:border-l-4 prose-blockquote:border-accent prose-blockquote:bg-accent/5 prose-blockquote:rounded-r-lg prose-blockquote:py-4 prose-blockquote:pr-5 prose-blockquote:[quotes:none] [&_blockquote_p]:my-0">
             <ReactMarkdown remarkPlugins={[remarkGfm]}>
               {post.content}
             </ReactMarkdown>
