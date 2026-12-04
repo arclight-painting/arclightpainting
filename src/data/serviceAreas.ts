@@ -13,6 +13,24 @@ import redmondHero from "@/assets/redmond-wa-hero.webp";
 import clearviewHero from "@/assets/clearview-wa-hero.webp";
 import lakeForestParkHero from "@/assets/lake-forest-park-wa-hero.webp";
 import seattleHero from "@/assets/seattle-wa-hero.webp";
+import kenmoreExterior from "@/assets/kenmore-exterior-house-painting.webp.asset.json";
+import kenmoreTrim from "@/assets/kenmore-peeling-trim-before-repair.webp.asset.json";
+import kenmoreDoor from "@/assets/kenmore-red-front-door-painting.webp.asset.json";
+import kenmoreSign from "@/assets/kenmore-arclight-yard-sign-exterior.webp.asset.json";
+import kenmoreAccentWall from "@/assets/kenmore-navy-accent-wall-interior-painting.webp.asset.json";
+import kenmoreStairwell from "@/assets/kenmore-stairwell-interior-painting.webp.asset.json";
+import kenmoreHallway from "@/assets/kenmore-hallway-interior-painting.webp.asset.json";
+
+const hostedProjectImage = (url: string) => new URL(url, "https://arclightpainting.lovable.app").href;
+
+export interface LocalProject {
+  image: string;
+  caption: string;
+  alt: string;
+  featured?: boolean;
+  width: number;
+  height: number;
+}
 
 export interface ServiceArea {
   name: string;
@@ -29,6 +47,7 @@ export interface ServiceArea {
   cityServiceHighlights?: string[];
   /** Blog slugs shown as "Painting Guides for {City} Homeowners"; the section hides when empty. */
   localGuides?: string[];
+  localProjects?: LocalProject[];
 }
 
 export const serviceAreas: ServiceArea[] = [
@@ -101,6 +120,51 @@ export const serviceAreas: ServiceArea[] = [
     heroImage: kenmoreHero,
     heroDescription: "Looking for house painters in Kenmore, WA? Arclight is just minutes from our Bothell headquarters, and Kenmore homeowners trust us for lakeside-tough painting that lasts.",
     localGuides: ["clogged-gutters-peeling-paint-kenmore-wa", "check-painting-contractor-license-insurance-kenmore-wa"],
+    localProjects: [
+      {
+        image: hostedProjectImage(kenmoreExterior.url),
+        caption: "Exterior house painting in Kenmore: fresh siding, trim and a bold front door",
+        alt: "Two-story Kenmore WA home after exterior house painting by Arclight Painting",
+        featured: true,
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(kenmoreTrim.url),
+        caption: "Before: peeling trim, scraped, repaired and primed before new paint",
+        alt: "Peeling exterior trim on a Kenmore WA home before repair and repainting",
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(kenmoreDoor.url),
+        caption: "Front door and trim painted in a rich red",
+        alt: "Red front door and trim painted on a Kenmore WA house",
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(kenmoreSign.url),
+        caption: "Another Kenmore exterior finished by the Arclight crew",
+        alt: "Arclight Painting yard sign and van outside a freshly painted home in Kenmore WA",
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(kenmoreAccentWall.url),
+        caption: "Interior painting in Kenmore: a navy accent wall with crisp white doors and trim",
+        alt: "Navy blue accent wall with white doors and trim, interior painting in Kenmore WA",
+        width: 1600, height: 1200,
+      },
+      {
+        image: hostedProjectImage(kenmoreStairwell.url),
+        caption: "Stairwell walls and trim painted, with clean lines all the way up",
+        alt: "Freshly painted stairwell walls and trim in a Kenmore WA home",
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(kenmoreHallway.url),
+        caption: "Warm, even color through the downstairs hallway",
+        alt: "Painted hallway walls and white trim, interior painting project in Kenmore WA",
+        width: 1600, height: 1200,
+      },
+    ],
     cityServiceHighlights: [
       "Kenmore's position at the north tip of Lake Washington creates a unique microclimate for exterior painting. Homes in Northshore and along the Burke-Gilman Trail face constant moisture from the lake, which accelerates mildew growth and paint adhesion failure on untreated surfaces. We use marine-grade primers and mildew-inhibiting topcoats designed for lakeside conditions.",
       "Many Kenmore homes are mid-century ramblers and split-levels built in the 1960s and 1970s with original cedar siding. These homes require careful scraping, wood repair, and proper priming before repainting. We inspect every surface for rot and moisture damage during the estimate so there are no surprises once the project starts.",

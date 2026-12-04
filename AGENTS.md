@@ -1,4 +1,5 @@
 # Project rules
+- Keep city project photos, captions, alt text and intrinsic dimensions in optional `serviceAreas.localProjects`, rendered by `LocalProjectsSection` after the hero; resolve hosted pointers against the published asset origin so photos work on Cloudflare and cities without projects remain unchanged.
 - Render the customer Referral Program form as the configured inline GHL iframe with the provider embed script so validation and delivery remain with that CRM form; retain the legacy submission function and service-only table without exposing existing referrals.
 - Keep accredited realtor records in the Realtor Referral data module and resolve hosted logo pointers against the published Lovable origin so logos also load on the custom domain.
 - Gate Trade Alliance through `src/lib/tradeAlliancePreview.ts` and the existing NotFound page so its launch flag and hostname rules stay independently testable without altering SEO discovery.

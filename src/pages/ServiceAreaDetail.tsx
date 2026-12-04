@@ -12,6 +12,7 @@ import GallerySection from "@/components/GallerySection";
 import FAQSection from "@/components/FAQSection";
 import CTASection from "@/components/CTASection";
 import LocalGuidesSection from "@/components/LocalGuidesSection";
+import LocalProjectsSection from "@/components/LocalProjectsSection";
 import { serviceAreas } from "@/data/serviceAreas";
 import { Heart, MapPin, Paintbrush } from "lucide-react";
 import { motion } from "framer-motion";
@@ -43,6 +44,8 @@ const ServiceAreaDetail = () => {
 
       {/* 1. Hero */}
       <HeroSection cityName={area.name} heroImage={area.heroImage} heroDescription={area.heroDescription} />
+
+      <LocalProjectsSection cityName={area.name} projects={area.localProjects} />
 
       {/* Why We Love This Area */}
       <section className="py-16 bg-background">

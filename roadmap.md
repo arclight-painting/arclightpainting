@@ -1,4 +1,5 @@
 # Tasks
+- [x] Add the seven optimized Kenmore job photos in a reusable city section; 76 tests and desktop/tablet/mobile checks pass, preview-backed prerender capture contains all images/captions, SEO/sitemap unchanged (production build verification awaits CI).
 - [x] Add the five-field customer referral form, verify all nine services and a real saved submission, and leave unpublished.
 - [x] Add Uisce Plumbing using its official logo and services; verify the directory without publishing.
 - [x] Remove the five partners listed under Painting; retain PNW Drywall under Drywall and verify 14 remaining directory entries without publishing.
