@@ -6,9 +6,9 @@ const fileNames = (slug: string) => projectsFor(slug).map((project) => new URL(p
 const sizes = (slug: string) => projectsFor(slug).map(({ width, height }) => [width, height]);
 
 describe("local city projects", () => {
-  it("adds projects only to Bellevue, Everett, Kenmore and Kirkland", () => {
+  it("adds projects only to Bellevue, Everett, Kenmore, Kirkland and Woodinville", () => {
     expect(serviceAreas.filter((area) => area.localProjects?.length).map((area) => area.slug).sort()).toEqual([
-      "bellevue", "everett", "kenmore", "kirkland",
+      "bellevue", "everett", "kenmore", "kirkland", "woodinville",
     ]);
   });
 
@@ -53,7 +53,7 @@ describe("local city projects", () => {
   });
 
   it("features only the first photo of each city", () => {
-    for (const slug of ["kenmore", "kirkland", "everett", "bellevue"]) {
+    for (const slug of ["kenmore", "kirkland", "everett", "bellevue", "woodinville"]) {
       const projects = projectsFor(slug);
       expect(projects.filter((project) => project.featured)).toEqual([projects[0]]);
     }
@@ -67,10 +67,24 @@ describe("local city projects", () => {
     expect(sizes("kirkland")).toEqual([[1200, 1600], [1200, 1600], [1200, 1600], [1600, 1200]]);
     expect(sizes("everett")).toEqual(Array(6).fill([1200, 1600]));
     expect(sizes("bellevue")).toEqual(Array(3).fill([1200, 1600]));
+    expect(sizes("woodinville")).toEqual([
+      [1200, 1600], [758, 605], [1200, 1600], [1200, 1600], [1200, 1600], [1200, 1376],
+    ]);
+  });
+
+  it("keeps the supplied Woodinville photo order", () => {
+    expect(fileNames("woodinville")).toEqual([
+      "woodinville-window-trim-exterior-painting.webp",
+      "woodinville-bay-window-gable-trim.webp",
+      "woodinville-window-trim-siding.webp",
+      "woodinville-window-trim-brick.webp",
+      "woodinville-commercial-office-painting.webp",
+      "woodinville-office-wall-painting.webp",
+    ]);
   });
 
   it("serves every photo from the published asset origin", () => {
-    for (const slug of ["kenmore", "kirkland", "everett", "bellevue"]) {
+    for (const slug of ["kenmore", "kirkland", "everett", "bellevue", "woodinville"]) {
       for (const project of projectsFor(slug)) {
         expect(new URL(project.image).origin).toBe("https://arclightpainting.lovable.app");
       }

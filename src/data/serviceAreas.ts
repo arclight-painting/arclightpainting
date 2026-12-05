@@ -33,6 +33,12 @@ import everettBathroom from "@/assets/everett-bathroom-painting.webp.asset.json"
 import bellevuePatioCover from "@/assets/bellevue-patio-cover-painting.webp.asset.json";
 import bellevueCoveredPatio from "@/assets/bellevue-covered-patio-yard.webp.asset.json";
 import bellevuePatioProgress from "@/assets/bellevue-patio-cover-in-progress.webp.asset.json";
+import woodinvilleWindowTrim from "@/assets/woodinville-window-trim-exterior-painting.webp.asset.json";
+import woodinvilleBayWindow from "@/assets/woodinville-bay-window-gable-trim.webp.asset.json";
+import woodinvilleTrimSiding from "@/assets/woodinville-window-trim-siding.webp.asset.json";
+import woodinvilleTrimBrick from "@/assets/woodinville-window-trim-brick.webp.asset.json";
+import woodinvilleCommercialOffice from "@/assets/woodinville-commercial-office-painting.webp.asset.json";
+import woodinvilleOfficeWall from "@/assets/woodinville-office-wall-painting.webp.asset.json";
 
 const hostedProjectImage = (url: string) => new URL(url, "https://arclightpainting.lovable.app").href;
 
@@ -229,6 +235,51 @@ export const serviceAreas: ServiceArea[] = [
     heroImage: woodinvilleHero,
     heroDescription: "Wine country homes deserve refined craftsmanship from trusted house painters in Woodinville, WA — for estates, horse properties, and modern builds alike.",
     localGuides: ["holiday-interior-painting-woodinville-wa"],
+    localProjects: [
+      {
+        image: hostedProjectImage(woodinvilleWindowTrim.url),
+        caption: "Exterior trim painting in Woodinville: window trim and siding refreshed",
+        alt: "Painted window trim and siding on a Woodinville WA home",
+        featured: true,
+        width: 1200,
+        height: 1600,
+      },
+      {
+        image: hostedProjectImage(woodinvilleBayWindow.url),
+        caption: "Bay window and gable trim, painted to match",
+        alt: "Bay window and gable trim after exterior painting in Woodinville WA",
+        width: 758,
+        height: 605,
+      },
+      {
+        image: hostedProjectImage(woodinvilleTrimSiding.url),
+        caption: "Clean trim lines around every window",
+        alt: "Freshly painted window trim on board-and-batten siding in Woodinville WA",
+        width: 1200,
+        height: 1600,
+      },
+      {
+        image: hostedProjectImage(woodinvilleTrimBrick.url),
+        caption: "Window trim painted crisp against the brick",
+        alt: "Painted window trim above brick on a Woodinville WA home",
+        width: 1200,
+        height: 1600,
+      },
+      {
+        image: hostedProjectImage(woodinvilleCommercialOffice.url),
+        caption: "Commercial painting in Woodinville: an office refreshed in a modern gray",
+        alt: "Office walls painted gray, commercial painting in Woodinville WA",
+        width: 1200,
+        height: 1600,
+      },
+      {
+        image: hostedProjectImage(woodinvilleOfficeWall.url),
+        caption: "Smooth, even walls and clean baseboard lines",
+        alt: "Painted office wall and window trim, commercial painting project in Woodinville WA",
+        width: 1200,
+        height: 1376,
+      },
+    ],
     cityServiceHighlights: [
       "Woodinville's estate-style properties on Hollywood Hill and surrounding areas feature large exterior surfaces — often 4,000 to 6,000+ square feet of paintable area. These homes demand crews sized for scale, careful staging on sloped lots, and premium coatings that protect the investment. We handle full estate exteriors efficiently without cutting corners on prep.",
       "The wine country aesthetic in Woodinville means homeowners often choose rich, earthy color palettes that complement the natural landscape. Our ColorConfidence™ consultation is especially popular here, helping homeowners select colors that work with stone accents, wood beams, and the surrounding evergreen and vineyard scenery.",

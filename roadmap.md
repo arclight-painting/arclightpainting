@@ -1,4 +1,5 @@
 # Tasks
+- [x] Add six Woodinville job photos with actual dimensions; 82 tests and desktop/mobile checks pass, other city data unchanged.
 - [x] Add the three Bellevue job photos to the reusable city section.
 - [x] Add Kirkland (4) and Everett (6) job photos to the reusable city section; 80 tests and desktop/mobile checks pass.
 - [x] ReputationHub review-widget.js is kept in index.html (decided Dec 5): the script sizes the review iframes (Reviews page list collapses from ~1357px to 150px without it).
