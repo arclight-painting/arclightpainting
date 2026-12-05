@@ -12,6 +12,173 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "plan-spring-exterior-painting-woodinville-wa",
+    title: "Planning a Spring Exterior Paint Job in Woodinville, WA: What Should You Do This Winter?",
+    seoTitle: "Spring Exterior Painting Woodinville WA: Plan This Winter",
+    excerpt: "Planning to paint your Woodinville home's exterior this spring? Here is what to do this winter: inspect, pick colors, check HOA rules, and book early.",
+    image: "/images/blog/plan-spring-exterior-painting-woodinville-wa.webp",
+    date: "2026-12-05",
+    content: `If you want your Woodinville home's exterior painted this spring, winter is the time to plan it. You can't count on dry, mild weather for exterior paint in December or January, but you can walk the house, list the repairs, test colors, clear HOA approval and get on a painter's calendar. Doing that work now means the crew can start as soon as the weather allows, instead of you starting from scratch on the first sunny week.
+
+![Gray-blue two-story Woodinville home with white trim under a soft, overcast winter sky, wet lawn and evergreen trees behind it](/images/blog/plan-spring-exterior-painting-woodinville-wa.webp)
+
+This guide walks you through a simple winter-to-spring plan. It covers what to look for on your siding and trim, why the weather rules matter, how to test colors the right way, and what to ask before you sign. When you're ready, our [exterior painting](/services/exterior-painting) team can walk the house with you and give you a fixed-price proposal.
+
+## Why Plan in Winter for a Spring Paint Job?
+
+Exterior paint needs the right conditions to form a strong film, and western Washington winters rarely give you a long enough dry, mild stretch. Planning, though, has no weather limit. Here is what winter planning gets you:
+
+- **A first spot on the calendar.** If you wait until the first warm week to call, you may be competing with everyone else who had the same idea.
+- **Time to fix problems first.** Rot, failing caulk and gutter leaks should be handled before paint goes on. Finding them now gives you time to schedule repairs.
+- **Better color decisions.** You can test colors over several weeks instead of rushing a choice in one afternoon.
+- **Time for approvals.** Many HOAs review exterior color changes before work starts. That review takes time.
+- **Easier budgeting.** A written proposal in hand lets you plan the cost months ahead.
+
+### What the Paint Makers Say About Weather
+
+It helps to know why painters watch the forecast so closely. One major paint maker's exterior application guidance says that, ideally, the temperature should stay in the suggested range and above the dew point for at least 48 hours after you paint. The same guidance warns that dew forms on almost everything once the sun goes down, and that most products need at least 4 hours of dry time before moisture settles on the surface. After a heavy rain, it suggests waiting at least one day, and the surface must be dry before painting.
+
+Some modern exterior paints are made for cooler days. Two major paint makers list premium exterior paints that can be applied at temperatures as low as 35°F. Those low-temperature ratings help in spring and fall, but rain, wet siding and evening dew still decide whether a day is a painting day.
+
+| Condition | Why it matters | Source |
+|---|---|---|
+| Temperature in the product's range | Paint that gets too cold too soon may not form a proper film | Paint maker guidance |
+| Above the dew point for about 48 hours | Moisture on uncured paint can cause staining and adhesion problems | Paint maker guidance |
+| At least 4 hours of dry time before moisture | Gives the surface time to set before dew or rain | Paint maker guidance |
+| At least one day after heavy rain, and a dry surface | Wet siding and trim hurt adhesion | Paint maker guidance |
+| Low-temperature paint rated to 35°F | Widens the window on cool spring days | Paint maker product pages |
+
+For a deeper look at timing, read our guide to the [best season for exterior painting in the Pacific Northwest](/best-season-for-exterior-painting-pnw) and our post on [painting a house exterior in fall or winter](/exterior-painting-fall-winter-bothell-wa).
+
+## Step 1: Walk Around Your House This Winter
+
+Winter is a good time to inspect: rain shows you where water goes. Pick a dry afternoon, grab your phone, and walk the whole house.
+
+### What to Look For
+
+- **Peeling, cracking or flaking paint:** Note which sides of the house have it. Peeling in one area often points to a moisture source nearby.
+- **Soft or dark wood:** Press gently on window sills, trim corners, fascia boards and the bottom edge of siding. Soft spots can mean rot. Our post on [rotted siding before painting](/rotted-siding-before-painting-bellevue-wa) explains why rot has to be fixed first.
+- **Gaps in caulk:** Look where trim meets siding and around windows and doors.
+- **Green or black growth:** Moss, algae and mildew are common on shaded north walls. They need to be cleaned off before painting.
+- **Gutter overflow:** Watch your gutters during a rainstorm. Water spilling over the edge can soak siding and cause paint to fail. See our post on [clogged gutters and peeling paint](/clogged-gutters-peeling-paint-kenmore-wa).
+- **Storm damage:** Check for dents, scrapes and loose boards from wind and falling branches. Our [winter storm paint damage checklist](/winter-storm-paint-damage-redmond-wa) can help.
+
+Take photos of anything you find. They make it much easier for a painter to give you an accurate proposal.
+
+### Make a Simple Priority List
+
+Sort what you found into three groups:
+
+1. **Fix before painting:** rot, loose boards, leaks, failed caulk.
+2. **Clean before painting:** moss, mildew, dirt and chalky residue. Our [pressure washing](/services/pressure-washing) service handles this, and our guide to [pressure washing before exterior painting](/pressure-washing-before-exterior-painting) explains why it matters.
+3. **Nice to have:** a new front door color, refreshed shutters, a painted garage door.
+
+## Step 2: Find Out If Your Home Was Built Before 1978
+
+This step is about safety, and it takes two minutes. Check your home's build year on your purchase papers or county property records.
+
+If your home was built before 1978, older paint layers may contain lead. The U.S. Environmental Protection Agency (EPA) says any renovation, repair or painting project in a pre-1978 home can easily create dangerous lead dust. Under EPA's Renovation, Repair and Painting (RRP) Rule, anyone paid to do work that disturbs painted surfaces in these homes must be certified. EPA also requires firms to give occupants its lead hazard pamphlet, called Renovate Right, before the work begins.
+
+Lead-safe work practices EPA lists include:
+
+- **Containment:** keeping dust and debris inside the work area.
+- **Restricted methods:** no open-flame burning, and power tools must have HEPA exhaust control.
+- **Cleanup and checking:** a thorough cleanup, then a set procedure to confirm the area is clean.
+
+If your home is older than 1978, ask every painter you talk to about their EPA lead-safe certification and how they will handle prep.
+
+## Step 3: Test Your Colors the Right Way
+
+Winter light in the Northwest is soft and gray, and colors can look very different under it than in summer sun. That's a good reason to start testing now.
+
+### Use Sample Boards, Not Your Siding
+
+One major paint maker notes that its brush-on color samples are made for interior use, so it doesn't recommend brushing them straight onto your exterior. Instead, it suggests painting a white foam board and moving it around. That works well outside too:
+
+- **Paint large boards.** A tiny chip is hard to judge from the street.
+- **Look at them at different times of day.** Morning, midday and late afternoon light all change how a color looks.
+- **Check sunny and shaded sides.** A north wall and a south wall can make one color look like two.
+- **Look from the street.** Your neighbors and visitors see the house from the sidewalk, not from a foot away.
+- **Test trim and body colors together.** Hold the trim sample against the body sample to see the pair.
+
+Our post on [how natural light affects paint color](/how-natural-light-affects-paint-color) explains why colors shift. If you'd like help choosing, our [color consultation](/services/color-consultation) service can narrow your choices.
+
+## Step 4: Check HOA Rules Early
+
+If your Woodinville neighborhood has a homeowners association, read its rules on exterior colors before you fall in love with one. Some HOAs keep an approved color list, and many ask you to submit a request before work begins.
+
+Start early, because the review can take time. Our guide to [HOA exterior paint approval](/hoa-exterior-paint-approval) walks through what to submit and how to avoid delays.
+
+## Step 5: Get Proposals and Check the Contractor
+
+Winter is a great time to collect proposals because you aren't in a rush.
+
+### Check Registration, Bond and Insurance
+
+Washington requires construction contractors to register with the Department of Labor & Industries (L&I), and state law requires them to be bonded and insured. L&I's free Verify a Contractor tool lets you confirm a company is registered and has a valid bond and insurance. Our guide on [checking a painting contractor's license, bond and insurance](/check-painting-contractor-license-insurance-kenmore-wa) shows how to use it step by step.
+
+### Questions to Ask
+
+- What prep is included: washing, scraping, sanding, caulking, priming?
+- Who fixes rot or damaged boards, and how is that priced?
+- Which paint product will be used, and what is its temperature range?
+- How do you decide whether a day is dry enough to paint?
+- What is the warranty or follow-up plan?
+
+You'll find more ideas in our list of [questions to ask before a paint estimate](/questions-to-ask-before-paint-estimate). For a sense of what drives price, see our [exterior painting cost guide](/exterior-painting-cost-redmond-wa).
+
+## A Simple Winter-to-Spring Timeline
+
+| When | What to do |
+|---|---|
+| December | Walk the house, take photos, list repairs |
+| January | Check your home's build year, start color testing, read HOA rules |
+| February | Get proposals, verify contractors, submit HOA request |
+| March | Finish repairs, confirm colors, lock in a start window |
+| Spring | Paint when the forecast gives a dry, mild stretch |
+
+This is a guide, not a rule. Your painter will pick the actual start days based on the weather.
+
+## Why Woodinville Homeowners Choose Arclight
+
+Arclight Painting is veteran-owned and headquartered in Bothell, serving Woodinville, Kenmore, Kirkland, Mill Creek, Redmond, Bellevue and nearby Eastside and north Seattle communities. We are licensed, bonded and insured.
+
+Every project starts with a TrueQuote™ fixed-price proposal, so you know the cost up front. Our PCA™ Quality Inspection checks the work before we call it done, and our 100% Satisfaction Guarantee and 5-Year FreshStart™ Touch-Up Plan stand behind it. Learn more about our work on our [Woodinville painting page](/woodinville), or [schedule a visit](/schedule) and we'll walk the house with you.
+
+## External Resources
+
+The weather guidance in this post comes from a major paint maker's published exterior application FAQs. The low-temperature ratings come from paint makers' product pages, and the advice on sampling exterior colors on foam board comes from a paint maker's color sampling tips. Lead-safety information comes from the U.S. EPA's Lead Renovation, Repair and Painting Program pages. Contractor registration, bond and insurance information comes from the Washington State Department of Labor & Industries, including its Verify a Contractor, Tradesperson or Business tool.
+
+## FAQ: Planning Spring Exterior Painting in Woodinville
+
+### Can you paint a house exterior in winter in Woodinville?
+
+It's possible on rare dry, mild days with low-temperature paint, but it's risky. One major paint maker advises keeping paint above the dew point for about 48 hours after application, and winter rain and dew make that hard. Most homeowners are better off planning in winter and painting when spring weather settles.
+
+### How early should I contact a painter for a spring job?
+
+Winter is a good time. It gives you room to get proposals, fix repairs and clear HOA approval before the weather turns.
+
+### What repairs should be done before exterior painting?
+
+Fix rot, loose or damaged boards, failed caulk and gutter leaks first. Then clean off moss, mildew and dirt. Paint over damaged or dirty surfaces won't last.
+
+### How do I test exterior paint colors?
+
+Paint large sample boards instead of brushing samples on your siding. One major paint maker notes its brush-on samples are made for interior use. Look at the boards at different times of day, on sunny and shaded sides, and from the street.
+
+### Does my older home need special care?
+
+If it was built before 1978, yes. EPA requires paid contractors who disturb paint in these homes to be lead-safe certified and to follow lead-safe work practices. Ask any painter about their certification.
+
+### How do I check that a painting contractor is legitimate in Washington?
+
+Use L&I's free Verify a Contractor tool. It shows whether a company is registered and has a current bond and insurance.
+
+Ready to get your spring exterior project on the calendar? [Schedule your TrueQuote™](/schedule) this winter and we'll help you plan every step, from repairs to the final coat.
+`,
+  },
+  {
     slug: "mint-chocolate-truffles-christmas-recipe",
     title: "How to Make No-Bake Mint Chocolate Truffles for Christmas",
     seoTitle: "Easy No-Bake Mint Chocolate Truffles | Arclight Painting",
