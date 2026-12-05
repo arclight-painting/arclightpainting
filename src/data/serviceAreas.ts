@@ -30,6 +30,9 @@ import everettDeckFull from "@/assets/everett-stained-deck-full.webp.asset.json"
 import everettDeckRailing from "@/assets/everett-stained-deck-railing.webp.asset.json";
 import everettVanity from "@/assets/everett-bathroom-vanity-painting.webp.asset.json";
 import everettBathroom from "@/assets/everett-bathroom-painting.webp.asset.json";
+import bellevuePatioCover from "@/assets/bellevue-patio-cover-painting.webp.asset.json";
+import bellevueCoveredPatio from "@/assets/bellevue-covered-patio-yard.webp.asset.json";
+import bellevuePatioProgress from "@/assets/bellevue-patio-cover-in-progress.webp.asset.json";
 
 const hostedProjectImage = (url: string) => new URL(url, "https://arclightpainting.lovable.app").href;
 
@@ -546,6 +549,27 @@ export const serviceAreas: ServiceArea[] = [
     heroImage: bellevueHero,
     heroDescription: "House painters in Bellevue, WA for luxury homes and high-end properties — craftsmanship that matches the Eastside's highest standards.",
     localGuides: ["rotted-siding-before-painting-bellevue-wa", "prevent-mildew-interior-walls-bellevue-wa"],
+    localProjects: [
+      {
+        image: hostedProjectImage(bellevuePatioCover.url),
+        caption: "Patio cover painting in Bellevue: beams and posts refreshed",
+        alt: "Painted patio cover beams and posts at a Bellevue WA home",
+        featured: true,
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(bellevueCoveredPatio.url),
+        caption: "A covered outdoor space, ready for year-round use",
+        alt: "Covered patio with freshly painted wood frame in Bellevue WA",
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(bellevuePatioProgress.url),
+        caption: "Patio cover painted with furniture and plants protected",
+        alt: "Patio cover painting project in progress in Bellevue WA, outdoor furniture protected",
+        width: 1200, height: 1600,
+      },
+    ],
     cityServiceHighlights: [
       "Bellevue has the highest concentration of custom-built luxury homes on the Eastside. Properties in West Bellevue, Meydenbauer, and Bridle Trails feature complex trim profiles, 20-foot ceilings, specialty finishes, and premium materials that demand a painter with the skills to match. We bring precision taping, custom color matching, and premium products to every Bellevue project.",
       "The Bel-Red corridor and downtown Bellevue are home to a growing commercial market — offices, retail, and mixed-use buildings that need painting on tight schedules with minimal disruption. We offer after-hours and phased commercial painting, working around tenants and business operations so your space looks sharp without losing a day of revenue.",

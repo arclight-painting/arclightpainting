@@ -6,9 +6,9 @@ const fileNames = (slug: string) => projectsFor(slug).map((project) => new URL(p
 const sizes = (slug: string) => projectsFor(slug).map(({ width, height }) => [width, height]);
 
 describe("local city projects", () => {
-  it("adds projects only to Kenmore, Kirkland and Everett", () => {
+  it("adds projects only to Bellevue, Everett, Kenmore and Kirkland", () => {
     expect(serviceAreas.filter((area) => area.localProjects?.length).map((area) => area.slug).sort()).toEqual([
-      "everett", "kenmore", "kirkland",
+      "bellevue", "everett", "kenmore", "kirkland",
     ]);
   });
 
@@ -33,6 +33,14 @@ describe("local city projects", () => {
     ]);
   });
 
+  it("keeps the supplied Bellevue photo order", () => {
+    expect(fileNames("bellevue")).toEqual([
+      "bellevue-patio-cover-painting.webp",
+      "bellevue-covered-patio-yard.webp",
+      "bellevue-patio-cover-in-progress.webp",
+    ]);
+  });
+
   it("keeps the supplied Everett photo order", () => {
     expect(fileNames("everett")).toEqual([
       "everett-arclight-yard-sign-home.webp",
@@ -45,7 +53,7 @@ describe("local city projects", () => {
   });
 
   it("features only the first photo of each city", () => {
-    for (const slug of ["kenmore", "kirkland", "everett"]) {
+    for (const slug of ["kenmore", "kirkland", "everett", "bellevue"]) {
       const projects = projectsFor(slug);
       expect(projects.filter((project) => project.featured)).toEqual([projects[0]]);
     }
@@ -58,10 +66,11 @@ describe("local city projects", () => {
     ]);
     expect(sizes("kirkland")).toEqual([[1200, 1600], [1200, 1600], [1200, 1600], [1600, 1200]]);
     expect(sizes("everett")).toEqual(Array(6).fill([1200, 1600]));
+    expect(sizes("bellevue")).toEqual(Array(3).fill([1200, 1600]));
   });
 
   it("serves every photo from the published asset origin", () => {
-    for (const slug of ["kenmore", "kirkland", "everett"]) {
+    for (const slug of ["kenmore", "kirkland", "everett", "bellevue"]) {
       for (const project of projectsFor(slug)) {
         expect(new URL(project.image).origin).toBe("https://arclightpainting.lovable.app");
       }
