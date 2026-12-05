@@ -1,16 +1,19 @@
 import { describe, expect, it } from "vitest";
 import { serviceAreas } from "@/data/serviceAreas";
 
-describe("local city projects", () => {
-  const projects = serviceAreas.find((area) => area.slug === "kenmore")?.localProjects ?? [];
+const projectsFor = (slug: string) => serviceAreas.find((area) => area.slug === slug)?.localProjects ?? [];
+const fileNames = (slug: string) => projectsFor(slug).map((project) => new URL(project.image).pathname.split("/").pop());
+const sizes = (slug: string) => projectsFor(slug).map(({ width, height }) => [width, height]);
 
-  it("adds projects only to Kenmore", () => {
-    expect(serviceAreas.filter((area) => area.localProjects?.length).map((area) => area.slug)).toEqual(["kenmore"]);
-    expect(projects).toHaveLength(7);
+describe("local city projects", () => {
+  it("adds projects only to Kenmore, Kirkland and Everett", () => {
+    expect(serviceAreas.filter((area) => area.localProjects?.length).map((area) => area.slug).sort()).toEqual([
+      "everett", "kenmore", "kirkland",
+    ]);
   });
 
-  it("keeps the supplied photo order with only the exterior house featured", () => {
-    expect(projects.map((project) => new URL(project.image).pathname.split("/").pop())).toEqual([
+  it("keeps the supplied Kenmore photo order", () => {
+    expect(fileNames("kenmore")).toEqual([
       "kenmore-exterior-house-painting.webp",
       "kenmore-peeling-trim-before-repair.webp",
       "kenmore-red-front-door-painting.webp",
@@ -19,16 +22,49 @@ describe("local city projects", () => {
       "kenmore-stairwell-interior-painting.webp",
       "kenmore-hallway-interior-painting.webp",
     ]);
-    expect(projects.filter((project) => project.featured)).toEqual([projects[0]]);
+  });
+
+  it("keeps the supplied Kirkland photo order", () => {
+    expect(fileNames("kirkland")).toEqual([
+      "kirkland-deck-stairs-railing-painting.webp",
+      "kirkland-white-deck-railings-painting.webp",
+      "kirkland-finished-deck-painting.webp",
+      "kirkland-deck-railings-from-below.webp",
+    ]);
+  });
+
+  it("keeps the supplied Everett photo order", () => {
+    expect(fileNames("everett")).toEqual([
+      "everett-arclight-yard-sign-home.webp",
+      "everett-red-deck-staining.webp",
+      "everett-stained-deck-full.webp",
+      "everett-stained-deck-railing.webp",
+      "everett-bathroom-vanity-painting.webp",
+      "everett-bathroom-painting.webp",
+    ]);
+  });
+
+  it("features only the first photo of each city", () => {
+    for (const slug of ["kenmore", "kirkland", "everett"]) {
+      const projects = projectsFor(slug);
+      expect(projects.filter((project) => project.featured)).toEqual([projects[0]]);
+    }
   });
 
   it("records intrinsic dimensions within the 1600px long-side limit", () => {
-    expect(projects.map(({ width, height }) => [width, height])).toEqual([
+    expect(sizes("kenmore")).toEqual([
       [1200, 1600], [1200, 1600], [1200, 1600], [1200, 1600],
       [1600, 1200], [1200, 1600], [1600, 1200],
     ]);
-    for (const project of projects) {
-      expect(new URL(project.image).origin).toBe("https://arclightpainting.lovable.app");
+    expect(sizes("kirkland")).toEqual([[1200, 1600], [1200, 1600], [1200, 1600], [1600, 1200]]);
+    expect(sizes("everett")).toEqual(Array(6).fill([1200, 1600]));
+  });
+
+  it("serves every photo from the published asset origin", () => {
+    for (const slug of ["kenmore", "kirkland", "everett"]) {
+      for (const project of projectsFor(slug)) {
+        expect(new URL(project.image).origin).toBe("https://arclightpainting.lovable.app");
+      }
     }
   });
 });

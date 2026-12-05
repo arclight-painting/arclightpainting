@@ -1,4 +1,6 @@
 # Tasks
+- [x] Add Kirkland (4) and Everett (6) job photos to the reusable city section; 80 tests and desktop/mobile checks pass.
+- [ ] ReputationHub review-widget.js removal is on hold: the script sizes the review iframes (Reviews page list collapses from ~1357px to 150px without it); waits on Venz's decision.
 - [x] Add the seven optimized Kenmore job photos in a reusable city section; 76 tests and desktop/tablet/mobile checks pass, preview-backed prerender capture contains all images/captions, SEO/sitemap unchanged (production build verification awaits CI).
 - [x] Add the five-field customer referral form, verify all nine services and a real saved submission, and leave unpublished.
 - [x] Add Uisce Plumbing using its official logo and services; verify the directory without publishing.

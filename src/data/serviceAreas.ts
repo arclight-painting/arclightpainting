@@ -20,6 +20,16 @@ import kenmoreSign from "@/assets/kenmore-arclight-yard-sign-exterior.webp.asset
 import kenmoreAccentWall from "@/assets/kenmore-navy-accent-wall-interior-painting.webp.asset.json";
 import kenmoreStairwell from "@/assets/kenmore-stairwell-interior-painting.webp.asset.json";
 import kenmoreHallway from "@/assets/kenmore-hallway-interior-painting.webp.asset.json";
+import kirklandDeckStairs from "@/assets/kirkland-deck-stairs-railing-painting.webp.asset.json";
+import kirklandWhiteRailings from "@/assets/kirkland-white-deck-railings-painting.webp.asset.json";
+import kirklandFinishedDeck from "@/assets/kirkland-finished-deck-painting.webp.asset.json";
+import kirklandRailingsBelow from "@/assets/kirkland-deck-railings-from-below.webp.asset.json";
+import everettSign from "@/assets/everett-arclight-yard-sign-home.webp.asset.json";
+import everettRedDeck from "@/assets/everett-red-deck-staining.webp.asset.json";
+import everettDeckFull from "@/assets/everett-stained-deck-full.webp.asset.json";
+import everettDeckRailing from "@/assets/everett-stained-deck-railing.webp.asset.json";
+import everettVanity from "@/assets/everett-bathroom-vanity-painting.webp.asset.json";
+import everettBathroom from "@/assets/everett-bathroom-painting.webp.asset.json";
 
 const hostedProjectImage = (url: string) => new URL(url, "https://arclightpainting.lovable.app").href;
 
@@ -267,6 +277,33 @@ export const serviceAreas: ServiceArea[] = [
     heroImage: kirklandHero,
     heroDescription: "Waterfront-grade craftsmanship from house painters in Kirkland, WA — for craftsman homes, hillside properties, and modern builds.",
     localGuides: ["post-thanksgiving-wall-touch-ups-kirkland-wa", "cabinet-refinishing-timeline-kirkland-wa", "cabinet-refinishing-cost-kirkland-wa"],
+    localProjects: [
+      {
+        image: hostedProjectImage(kirklandDeckStairs.url),
+        caption: "Deck and stair painting in Kirkland: red steps and bright white railings",
+        alt: "Red painted steps and white railings after deck painting in Kirkland WA",
+        featured: true,
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(kirklandWhiteRailings.url),
+        caption: "White railings repainted to stand up to Northwest rain",
+        alt: "White deck railings freshly painted on a Kirkland WA home",
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(kirklandFinishedDeck.url),
+        caption: "A finished Kirkland deck, ready for summer",
+        alt: "Finished deck with white railings, deck painting project in Kirkland WA",
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(kirklandRailingsBelow.url),
+        caption: "Deck railings and trim painted from top to bottom",
+        alt: "Elevated deck with painted railings and trim on a Kirkland WA house",
+        width: 1600, height: 1200,
+      },
+    ],
     cityServiceHighlights: [
       "Kirkland's housing stock is one of the most architecturally diverse on the Eastside — from early-1900s Craftsman bungalows in Norkirk and Houghton to modern luxury builds in Bridle Trails. Craftsman homes feature exposed rafters, detailed trim, and multiple paint surfaces that require precise masking and careful color transitions. We have deep experience with these homes and understand what makes them special.",
       "Homes near Lake Washington in Juanita and Moss Bay face elevated humidity and salt-air exposure that accelerates paint breakdown. We specify marine-grade primers and mildew-resistant exterior coatings for lakeside properties, and we pay particular attention to south- and west-facing walls that take the most UV and weather impact.",
@@ -369,6 +406,45 @@ export const serviceAreas: ServiceArea[] = [
     heroImage: everettHero,
     heroDescription: "From Rucker Hill Victorians to waterfront condos — the go-to house painters in Everett, WA for every style of home.",
     localGuides: ["ceiling-painting-everett-wa"],
+    localProjects: [
+      {
+        image: hostedProjectImage(everettSign.url),
+        caption: "Arclight on the job in Everett",
+        alt: "Arclight Painting yard sign and van outside a home in Everett WA",
+        featured: true,
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(everettRedDeck.url),
+        caption: "Deck staining in Everett: rich red stain on boards and railings",
+        alt: "Red stained deck boards and railings after deck staining in Everett WA",
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(everettDeckFull.url),
+        caption: "Every board stained evenly, built for wet winters",
+        alt: "Full view of a freshly stained red deck at an Everett WA home",
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(everettDeckRailing.url),
+        caption: "Railings stained to match the deck",
+        alt: "Red stained deck railing, deck refinishing in Everett WA",
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(everettVanity.url),
+        caption: "Bathroom painting in Everett: clean walls and trim around a gray vanity",
+        alt: "Freshly painted bathroom with gray vanity in Everett WA",
+        width: 1200, height: 1600,
+      },
+      {
+        image: hostedProjectImage(everettBathroom.url),
+        caption: "A bright, clean bathroom finish with sharp edges",
+        alt: "Painted bathroom walls and trim, interior painting in Everett WA",
+        width: 1200, height: 1600,
+      },
+    ],
     cityServiceHighlights: [
       "Everett's Rucker Hill neighborhood is home to some of the finest Victorian and Craftsman homes in Snohomish County, many dating to the early 1900s. These historic homes feature intricate millwork, decorative brackets, and multiple paint surfaces that require period-appropriate color palettes and meticulous hand-brushing on detailed trim. We have the patience and skill these homes demand.",
       "The Port of Everett marina area and Millwright District bring salt air, wind-driven rain, and coastal humidity that break down exterior coatings faster than inland locations. We specify marine-grade primers and elastomeric coatings for waterfront properties that flex with temperature changes and resist salt corrosion — a critical difference for long-lasting exterior paint in coastal Everett.",
