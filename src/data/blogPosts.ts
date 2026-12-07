@@ -239,7 +239,7 @@ From all of us at Arclight Painting, thank you for being part of our community. 
     title: "Christmas in Bothell: Leaning on Family and Community This Year",
     seoTitle: "Christmas in Bothell: Family and Community | Arclight Painting",
     excerpt: "A personal Bothell Christmas: checking on neighbors, an open door, kids who give, a thank-you list, and why no one should carry the season alone.",
-    image: "https://arclightpainting.lovable.app/__l5e/assets-v1/20431749-9fb1-441a-a99a-fd09482b354c/christmas-in-bothell-family-photo.webp",
+    image: "/images/blog/christmas-in-bothell-family-photo.webp",
     date: "2026-11-25",
     content: `Christmas has a way of showing you who your people are.
 
