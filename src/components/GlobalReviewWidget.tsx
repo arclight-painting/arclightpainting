@@ -23,7 +23,7 @@ const GlobalReviewWidget = () => {
   }, []);
 
   return (
-    <div ref={containerRef} style={{ minHeight: "200px" }}>
+    <div ref={containerRef} style={{ height: "1px", overflow: "visible" }}>
       {isVisible && (
         <iframe
           className="lc_reviews_widget"
