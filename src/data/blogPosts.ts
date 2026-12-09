@@ -12,6 +12,154 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "paint-colors-of-the-year-2027-mill-creek-wa",
+    title: "Will the 2027 Trending Green Paint Colors Work in Your Mill Creek, WA Home?",
+    seoTitle: "2027 Paint Color Trends for Mill Creek, WA Homes",
+    excerpt: "See how 2027's trending greens, one soft and light, one deep and dark, look in Mill Creek winter light, which rooms suit each, and how to test them.",
+    image: "/images/blog/paint-colors-of-the-year-2027-mill-creek-wa.webp",
+    date: "2026-12-09",
+    content: `Yes, the big 2027 paint color trend can work in a Mill Creek home, but it comes in two very different forms. Two of the largest paint makers each named a green as their 2027 color of the year. One is a soft, light herbal green. The other is a deep, rich forest green. The light green is bright enough to lift a dim room on a gray January day. The dark green works best as an accent, on cabinets or in a room you want to feel cozy. The key is matching the color to the light your room actually gets, and testing a sample on your own wall before you commit.
+
+![Living room in a Pacific Northwest home with a soft light green wall and a deep green bookshelf, lit by soft winter daylight through large windows](/images/blog/paint-colors-of-the-year-2027-mill-creek-wa.webp)
+
+Winter is a good time to plan a color change. You can see how a color behaves in the flattest, grayest light of the year, and our [interior painting](/services/interior-painting) crews can work inside while the weather keeps exterior work on hold. Here is what each 2027 green is like, where it fits, and how to try it before you paint a whole room.
+
+## Meet the Two 2027 Greens
+
+For 2027, two major paint makers both picked green, but at opposite ends of the light-to-dark scale.
+
+| | The light green | The deep green |
+|---|---|---|
+| How light or dark | Light (LRV about 71) | Dark (LRV about 20) |
+| Undertone | Subtle yellow | Deep, true green |
+| Maker-suggested uses | Living rooms, dining rooms, bedrooms, bathrooms | Accents, living rooms, studies, kitchen cabinets, front doors |
+| Best for | Brightening a room | Adding depth and coziness |
+
+**What is LRV?** LRV stands for light reflectance value. It is a number from 0 to 100 that tells you how much light a paint color bounces back into the room. A low number means the color soaks up light and looks darker. A high number means it reflects light and looks brighter. It is one of the most useful numbers on a paint chip, especially in the Pacific Northwest.
+
+### The Light Herbal Green
+
+This color is a soft, muted green with a subtle yellow undertone. It sits somewhere between a pastel and an earthy herb color. Its LRV is about 71, so it is a light color that reflects plenty of daylight.
+
+Its maker suggests it for living rooms, dining rooms, bedrooms and bathrooms. Their photos also show it on the walls and ceiling of a small reading nook and on interior doors.
+
+### The Deep Forest Green
+
+This color comes from a long-running collection of classic, historic colors. Its LRV is about 20, which makes it a dark color. Its maker calls it a classic green that can move between traditional, contemporary and transitional styles.
+
+Its maker suggests using it as an accent, in a living room or study, on kitchen cabinets, or on a front door.
+
+## Why Winter Light in Mill Creek Changes Everything
+
+A paint chip under the bright lights of a paint store can look completely different on your wall at home. In our area, the gap is even bigger in winter, when days are short and skies are often gray.
+
+Paint makers' own color guides explain that north-facing rooms get the least light during the day, and that light leans cool. In those rooms, cool colors can look colder, so the guides suggest warmer undertones and lighter colors. For north-facing rooms, one major maker points homeowners toward colors with an LRV of 60 or higher.
+
+Here is how that plays out with the 2027 greens:
+
+- **The light green in a north-facing room:** With an LRV of about 71 and a warm yellow undertone, it meets that guideline for darker rooms. It should help a dim room feel brighter. Still, test it, because green can shift toward gray in cool light.
+- **The light green in a south-facing room:** Warm, steady light will bring out its yellow side. It may read more lively here than on the chip.
+- **The deep green in a dim room:** At an LRV of about 20, it absorbs most of the light that hits it, so a small north-facing room will feel darker. That can suit a den you use at night, but not a kitchen you need bright in the morning.
+- **The deep green in a bright room:** With big windows, it has enough light to show its full color and feels rich instead of heavy.
+
+For a deeper look at this topic, read our guide on [how natural light affects paint color](/how-natural-light-affects-paint-color).
+
+## Where Each Green Works Best in Your Home
+
+### Living Rooms and Family Rooms
+
+The light green is the easier choice for a main living space, especially one with only one or two windows. It gives the room a fresh look without the starkness of plain white. If your living room has lots of glass, the deep green on one wall or on built-in shelves can give the room a strong focal point. Our [accent wall ideas that age well](/accent-wall-ideas-that-age-well) can help you decide which wall to choose.
+
+### Bedrooms
+
+The light green suits a calm, restful bedroom. If you want a cocooning feel instead, the deep green can work in a bedroom you mostly use at night. Pair it with a light ceiling so the room does not feel closed in. Not sure if your ceiling should match? See [should ceilings match walls](/should-ceilings-match-walls).
+
+### Kitchens and Cabinets
+
+Kitchen cabinets are one of the suggested uses for the deep green. Dark green lower cabinets with light walls is a look that can feel both classic and current. Painting cabinets is a different job from painting walls, with more prep and a harder-wearing finish. Learn more about our [cabinet refinishing](/services/cabinet-refinishing) service, or browse [kitchen cabinet color ideas](/kitchen-cabinet-color-ideas).
+
+### Bathrooms
+
+Bathrooms are on the suggested list for the light green. In a steamy room, the sheen matters as much as the color. Our [interior paint sheen guide](/interior-paint-sheen-guide) explains which finishes hold up best.
+
+### Front Doors
+
+Front doors are another suggested use for the deep green. A deep green door can look sharp against many siding colors. Since exterior painting depends on dry weather, a front door project is usually best saved for late spring or summer. See our [front door paint and curb appeal guide](/front-door-paint-curb-appeal) for more ideas.
+
+## Colors That Pair Well With Each
+
+Both makers released companion colors to go with their picks. The suggestions fall into a few easy groups:
+
+- **With the light green:** a soft warm white, a woven-basket tan, earthy olive and moss greens, a deep plum brown, and for bolder rooms, a cherry red or a muted purple.
+- **With the deep green:** a cozy off-white, a pale watery blue, a golden tan, a warm copper brown, a pale grayed pink, a deep olive neutral and a classic burgundy.
+
+A simple formula: one main wall color, one light trim or ceiling color, and one darker accent. If choosing feels overwhelming, our [color consultation](/services/color-consultation) service can help you narrow it down.
+
+## How to Test a Color Before You Commit
+
+Never pick a color from a screen alone. Paint makers themselves warn that on-screen color may not match the real paint, and suggest checking a physical sample first.
+
+### Get a Real Sample
+
+Most paint makers offer free color chips, and many also sell peel-and-stick samples or small sample pots. Peel-and-stick samples or a painted sample board are better than a small chip, because you can see a larger area of color.
+
+### Test It the Right Way
+
+- **Use a big sample.** Aim for at least a sheet-of-paper size.
+- **Test on more than one wall.** A wall next to a window and a wall across from it can look very different.
+- **Look at it all day.** Check it in the morning, on a cloudy afternoon and at night under your own lights, for a few days.
+
+### Plan Around Winter Ventilation
+
+Painting indoors in winter is common, but fresh air still matters. The U.S. Environmental Protection Agency and the Consumer Product Safety Commission recommend keeping windows open as weather allows for about 2 to 3 days after painting, and using a window box fan to push paint vapors outside. In a cold, wet month, that takes some planning. Our post on [how long after painting you can sleep in the room](/how-long-after-painting-can-i-sleep-in-the-room) covers this in more detail.
+
+If your home was built before 1978, the EPA requires firms that disturb paint in homes from that era to be certified and to follow lead-safe work practices. Ask any painter you hire about this before work starts.
+
+## Why Mill Creek Homeowners Choose Arclight
+
+Arclight Painting is a veteran-owned painting company headquartered in Bothell, serving Mill Creek, Woodinville, Kenmore, Kirkland, Redmond, Bellevue and nearby Eastside and north Seattle communities. We are licensed, bonded and insured.
+
+Every project starts with a TrueQuote™ fixed-price proposal, so you know the cost before work begins. When we finish, our PCA™ Quality Inspection checks the details, and your project is backed by our 100% Satisfaction Guarantee and our 5-Year FreshStart™ Touch-Up Plan.
+
+Learn more about our work in [Mill Creek](/mill-creek), read our [fall exterior checklist for Mill Creek homes](/fall-exterior-checklist-mill-creek-wa), or [schedule your TrueQuote™](/schedule).
+
+## External Resources
+
+- The paint makers' own 2027 color of the year pages and color data pages describe each green, its LRV, its suggested rooms and its companion colors.
+- Paint makers' guides to choosing color by room direction explain how north- and south-facing light changes paint color, including the LRV 60 guideline for north-facing rooms.
+- The EPA and Consumer Product Safety Commission brochure Healthy Indoor Painting Practices covers ventilation during and after indoor painting.
+- The EPA's guide to indoor air quality when remodeling explains certification rules for work that disturbs paint in pre-1978 homes.
+
+## FAQ: 2027 Paint Color Trends in Mill Creek
+
+### What are the big paint colors for 2027?
+
+Two of the largest paint makers both chose green. One picked a soft, light herbal green with a subtle yellow undertone. The other picked a deep, classic forest green.
+
+### How light or dark are the two 2027 greens?
+
+The light green has an LRV of about 71, so it reflects a good amount of light. The deep green has an LRV of about 20, which makes it a dark color best suited to accents, cabinets, studies and front doors.
+
+### Which 2027 green is better for a dark, north-facing room?
+
+The light green is usually the better fit. Color guides suggest an LRV of 60 or higher for north-facing rooms, and the light green is about 71. The deep green, at about 20, can make a dim room feel darker unless that cozy look is what you want.
+
+### Can I paint inside my Mill Creek home in winter?
+
+Yes. Interior painting is not limited by outdoor weather the way exterior work is. Just plan for fresh air. The EPA and CPSC recommend keeping windows open as weather allows for about 2 to 3 days after painting, and using a box fan to move vapors outside.
+
+### Can I use the deep green on my front door?
+
+Front doors are one of its suggested uses. Exterior paint needs dry weather to go on and cure well, so in our area a front door project is usually best planned for late spring or summer.
+
+### How do I know if a trend color will suit my home?
+
+Test a large sample on more than one wall for a few days, and compare it with your floors, counters and furniture. If you are still unsure, start with a small room or one accent wall.
+
+Thinking about bringing one of the 2027 greens into your home this winter? Our team can help you test colors, choose finishes and plan the work around the weather. [Schedule your TrueQuote™](/schedule) and we will walk you through the options.
+`,
+  },
+  {
     slug: "plan-spring-exterior-painting-woodinville-wa",
     title: "Planning a Spring Exterior Paint Job in Woodinville, WA: What Should You Do This Winter?",
     seoTitle: "Spring Exterior Painting Woodinville WA: Plan This Winter",
