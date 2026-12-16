@@ -12,6 +12,152 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "new-year-in-bothell-what-we-carry-into-2027",
+    title: "New Year in Bothell: What We Are Carrying Into 2027",
+    seoTitle: "New Year in Bothell: A Note From Shawn | Arclight Painting",
+    excerpt: "A personal New Year note from Shawn and the Arclight family: a few simple goals for 2027, a thank-you to our neighbors, and what we want to keep doing.",
+    image: "/images/blog/new-year-in-bothell-what-we-carry-into-2027.webp",
+    date: "2026-12-16",
+    content: `The first morning of a new year is quiet in a way no other morning is.
+
+The decorations are still up. The house is a little messy. Someone is still asleep. And for a few minutes, before the year gets busy, there is room to think about what we want to carry forward and what we are ready to put down.
+
+![A quiet Pacific Northwest kitchen table on a gray January morning, with a steaming mug, an open notebook and a pen, and rain on the window looking out at evergreen trees](/images/blog/new-year-in-bothell-what-we-carry-into-2027.webp)
+
+This fall and winter, we wrote about [doing Thanksgiving a little differently](/thanksgiving-in-bothell-doing-it-differently) and about [leaning on family and community at Christmas](/christmas-in-bothell-family-and-community). The big idea in both was simple: nobody should have to carry the season alone.
+
+We do not want that idea to end when the tree comes down. So here is what we are carrying into 2027.
+
+## Fewer Resolutions, Better Habits
+
+We have made plenty of big resolutions over the years. Most of them were gone by February.
+
+This year, we are trying something smaller. Instead of a long list, we are picking a few habits that are easy to keep and that make the people around us better off. If a goal needs a spreadsheet to track, it is probably too big.
+
+## Keep Checking on the Neighbors
+
+The winter storms taught us how much we need the people on our street.
+
+That does not stop in January. The days are still short, the power can still go out, and some of our neighbors are still on their own. So we are keeping the group text going. We are keeping the extra flashlight by the door. And we are going to keep knocking on a few doors, even when there is no holiday to give us a reason.
+
+## Keep the Door Open
+
+Over the holidays, we tried to make a little more room at our table. We want to keep doing that.
+
+It does not have to be a big dinner. It can be soup on a Sunday, a pot of coffee on a Saturday morning, or an invite to someone who is new to the area. Some of the best people in our lives started as someone we simply invited in. That is how [the family we choose](/the-family-we-choose) grows.
+
+## Let the Kids Lead a Little
+
+Our boys surprised us this year. When we gave them a real job, like owning a dish at Thanksgiving or picking a gift for someone in the community, they took it seriously.
+
+So in 2027, we want to give them more of those jobs. Not chores. Jobs that matter to someone else. We think that is how kids learn that they belong to a community, and that the community belongs to them, too.
+
+## What This Means for Arclight
+
+Arclight Painting was founded by two U.S. Army veterans, Shawn Nagano and Jennifer Pattison. We built it around honesty, ownership, friendship and family. Those words are easy to put on a website. They are harder to live every day, on every job.
+
+Here is what we want to keep working on this year:
+
+- **Showing up the way we say we will.** On time, with a clear plan, and with no surprises on the price.
+- **Treating every home like it belongs to someone we know.** Because in a town like Bothell, it often does.
+- **Taking care of our crew.** The people who do this work are the heart of the company, and they have families too.
+- **Giving back where we live.** The Eastside and north Seattle have been good to us. We want to keep earning that.
+
+None of this is new. But a new year is a good time to say it out loud again.
+
+## A Thank-You to Our Community
+
+To every family who let us into your home this year: thank you. You trusted us with the place where you raise your kids, host your friends and spend your quiet mornings. We do not take that lightly.
+
+To our neighbors in Bothell and all the towns around it: thank you for checking in during the storms, for waving from the porch, and for making this a place where people still look out for each other.
+
+And to our crew: thank you for the early mornings, the rainy drives and the care you put into every room.
+
+## Starting the Year Together
+
+The year ahead will have hard days. The rain will keep coming. The to-do lists will grow. Something will break at the worst possible time.
+
+But if we keep checking on each other, keep the door open and keep showing up for the people around us, we think it will be a good year.
+
+From our family, and from all of us at Arclight Painting, happy New Year.
+
+*Shawn and the Arclight Painting family*
+`,
+  },
+  {
+    slug: "slow-cooker-lentil-soup-new-year-recipe",
+    title: "How to Make Slow Cooker Lentil Soup for a Cozy New Year",
+    seoTitle: "Easy Slow Cooker Lentil Soup | Arclight Painting",
+    excerpt: "A hearty slow cooker lentil soup for cold January nights. Get the ingredient list, easy steps, topping ideas and make-ahead tips from the Arclight team.",
+    image: "/images/blog/slow-cooker-lentil-soup-new-year-recipe.webp",
+    date: "2026-12-16",
+    content: `Looking for an easy dinner to start the new year? This slow cooker lentil soup is warm, filling and full of vegetables. You do about 20 minutes of work in the morning, and the slow cooker does the rest while you get back into your January routine. It is just right for a rainy Pacific Northwest evening.
+
+![A bowl of hearty lentil soup with carrots, celery and sausage, topped with fresh herbs, on a wooden table next to a window on a rainy winter evening](/images/blog/slow-cooker-lentil-soup-new-year-recipe.webp)
+
+Here is how to make it at home.
+
+## At a Glance
+
+| | |
+|---|---|
+| **Serves** | About 6 to 8 |
+| **Hands-on time** | About 20 minutes |
+| **Cook time** | About 6 hours on low or 4 hours on high |
+| **Keeps** | 3 to 4 days in the fridge, or 3 to 4 months in the freezer |
+
+## Ingredients
+
+- 1 lb mild Italian sausage (or use plant-based sausage, or skip it)
+- 1 tsp ground cumin, plus a pinch for the sausage
+- 1 tsp ground coriander, plus a pinch for the sausage
+- ½ tsp paprika, plus a pinch for the sausage
+- 3 to 4 large carrots, chopped
+- 1 large yellow onion, diced
+- 5 to 6 celery stalks, chopped
+- 4 to 5 garlic cloves, minced
+- 16 oz green lentils, rinsed
+- 32 oz vegetable broth, plus more as needed
+- 2 tbsp tomato paste
+- Salt and pepper, to taste
+
+## How to Make It
+
+1. **Brown.** Cook the sausage in a large skillet over medium heat, breaking it into small pieces. Season it with a pinch of cumin, coriander and paprika. Move the cooked sausage to the slow cooker and leave the drippings in the pan.
+2. **Soften.** Add the carrots, onion and celery to the same pan. Cook until they soften and start to turn golden, about 8 to 10 minutes. Stir in the garlic for the last minute, then season with salt and pepper.
+3. **Load.** Add the vegetables, rinsed lentils, cumin, coriander, paprika and tomato paste to the slow cooker. Pour in the broth until everything is almost covered.
+4. **Cook.** Cover and cook on low for about 6 hours or on high for about 4 hours, until the lentils are tender.
+5. **Adjust.** Lentils soak up a lot of liquid. If the soup is thicker than you like, stir in more broth or water. Taste and add salt and pepper.
+
+## Topping Ideas
+
+A good topping turns a simple bowl of soup into something special. Try one or two:
+
+- **A squeeze of lemon** to brighten the flavor.
+- **A spoonful of plain yogurt or sour cream** for creaminess.
+- **Chopped parsley or cilantro** for color.
+- **Grated Parmesan** for a salty finish.
+- **Crusty bread** for dipping.
+
+## Tips for a Fresh Start
+
+- **Make it meatless.** Skip the sausage and cook the vegetables in 2 tablespoons of olive oil instead. Add an extra pinch of paprika for a smoky flavor.
+- **Cook once, eat twice.** This makes a big batch. Pack a few bowls for lunch during the first busy week back at work or school.
+- **Cool it safely.** The USDA says to refrigerate leftovers within 2 hours. Split a big pot into smaller, shallow containers so it cools faster.
+- **Freeze for later.** Freeze single portions so you have a warm meal ready on a cold night.
+
+## Share the Warmth
+
+A pot of soup goes a long way. Drop off a container for a neighbor who lives alone, a friend with a new baby, or someone who is getting over the flu. It is an easy way to start the year by looking out for the people around you.
+
+## Happy New Year from Arclight
+
+From all of us at Arclight Painting, thank you for being part of our community. We hope your January is full of warm meals, cozy homes and good company.
+
+*Recipe adapted from Reese Witherspoon's slow cooker lentil soup, as written up by [PureWow](https://www.purewow.com/food/reese-witherspoon-lentil-soup).*
+`,
+  },
+  {
     slug: "paint-colors-of-the-year-2027-mill-creek-wa",
     title: "Will the 2027 Trending Green Paint Colors Work in Your Mill Creek, WA Home?",
     seoTitle: "2027 Paint Color Trends for Mill Creek, WA Homes",
