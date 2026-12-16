@@ -12,6 +12,167 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "home-office-painting-new-year-seattle-wa",
+    title: "How Should You Paint Your Home Office for a Fresh Start in the New Year in Seattle, WA?",
+    seoTitle: "Home Office Painting for the New Year | Seattle, WA",
+    excerpt: "Start the new year with a home office you like working in. Seattle tips on color, sheen, gray winter light, fresh air and planning a January repaint.",
+    image: "/images/blog/home-office-painting-new-year-seattle-wa.webp",
+    date: "2026-12-16",
+    content: `A new year is a good time to fix the room you stare at all day. If you work from home in Seattle, the best home office paint plan is simple: pick a calm color that still looks good in gray winter light, use a sheen that wipes clean without showing every bump, and paint in a way that keeps the air fresh while the windows stay shut. January is a smart month to do it, because interior work is not at the mercy of the rain.
+
+![A bright, freshly painted home office in a Seattle home on a gray January morning, with a wooden desk by a rain-speckled window, a desk lamp glowing and soft green-gray walls](/images/blog/home-office-painting-new-year-seattle-wa.webp)
+
+Our [interior painting](/services/interior-painting) crews work inside all winter, so a home office refresh fits well into the slower weeks after the holidays. Here is how to plan it so the room feels like a fresh start, not just a fresh coat.
+
+## Why a Home Office Is Worth Repainting in January
+
+Most people set big goals in January. Work better. Stress less. Get organized. The room you work in plays a part in all three.
+
+A tired office often has the same problems:
+
+- **Scuffs behind the chair.** Office chairs roll back and bump the wall all day.
+- **Marks around the desk.** Hands, cables and coffee cups leave smudges.
+- **A color that fights the light.** A shade that looked fine in July can look flat or muddy under a Seattle winter sky.
+- **Patched holes.** Moving shelves, screens and whiteboards leaves dents and nail holes behind.
+
+Fixing these in one project gives you a clean, calm room right when you are setting your plans for the year.
+
+### Why Winter Works for Interior Painting
+
+Exterior painting in the Pacific Northwest depends on dry, mild weather. Interior painting does not. That makes January a good month to book inside work, and it frees up your spring and summer for outdoor projects. We wrote more about this in our post on [the benefits of winter interior painting](/winter-interior-painting-benefits).
+
+## Pick a Color That Works in Gray Seattle Light
+
+Seattle winters are known for short days and cloudy skies. That soft, gray light changes how paint looks. Warm colors can look dull. Cool colors can look colder than you expect.
+
+One of the largest paint makers suggests choosing home office colors that make you feel calm and ready for the day. It also points out that green has long been a favorite for home offices because it feels restful. That lines up with what we see in Seattle homes. A soft green or green-gray tends to look balanced in both gray morning light and warm lamp light in the evening.
+
+### Simple Color Rules for a Home Office
+
+| Goal | Color direction | Why it helps |
+|---|---|---|
+| Calm focus | Soft greens and green-grays | Restful without feeling cold |
+| Bright and clear | Warm off-whites | Bounces light around a dim room |
+| Cozy and quiet | Deeper muted blues or greens | Feels like a den or library |
+| Video calls | Mid-tone, not too bright or dark | Looks even on camera behind you |
+
+**Think about the rooms next door.** The same paint maker also advises picking a color whose undertones match or work with the rooms that lead into your office. That way the house still feels connected when the door is open.
+
+**Watch out for very dark walls in small rooms.** A deep color can look great, but in a small office with one window it can make winter days feel even darker. If you love dark colors, try them on one wall first.
+
+If you want to know how the brightness of a color affects a room, our post on [2027's trending green paint colors](/paint-colors-of-the-year-2027-mill-creek-wa) explains Light Reflectance Value (LRV), which is a number from 0 to 100 that tells you how much light a color bounces back.
+
+### Test Before You Commit
+
+Do not choose from a tiny chip under store lights. Paint makers recommend painting a sample on a board and moving it around the room. For a home office, check it at three times:
+
+1. **Morning**, when you start work.
+2. **Early afternoon**, on a gray day.
+3. **Evening**, under your desk lamp and ceiling light.
+
+If you still cannot decide, our [color consultation](/services/color-consultation) service can help you narrow it down.
+
+## Choose the Right Sheen for an Office
+
+Sheen means how shiny the paint is. It affects how easy the wall is to clean and how much it shows flaws.
+
+Here is what a major paint maker's finish guide says about the common options:
+
+| Sheen | Best for | What to know |
+|---|---|---|
+| **Flat** | Ceilings, low-traffic walls | Hides flaws well, but is hard to wash |
+| **Matte** | Most walls | A bit tougher than flat and handles washing |
+| **Eggshell** | Busy walls and most rooms | Durable and easy to clean |
+| **Pearl / Satin** | Trim, doors, high-traffic walls | Very durable, but can show brush marks and flaws |
+| **Semi-gloss** | Trim, doors, built-ins | Smooth, furniture-like finish |
+
+**Our usual pick for office walls:** matte or eggshell. They wipe clean when a coffee cup leaves a mark, but they do not shine so much that every dent shows.
+
+**For built-in shelves, trim and doors:** a satin or semi-gloss finish holds up to hands and books.
+
+For more detail, see our [interior paint sheen guide](/interior-paint-sheen-guide).
+
+## Fix the Walls Before You Paint
+
+A fresh color will not hide dents and holes. It often makes them easier to see. Before painting, a home office usually needs:
+
+- **Filling nail and anchor holes** from old shelves, frames and screens.
+- **Repairing chair dings** where the chair hits the wall.
+- **Sanding and priming patches** so they do not show through the new paint.
+- **Cleaning the walls** around the desk and light switches so paint sticks well.
+
+If the damage is more than small holes, our [drywall repairs](/services/drywall-repairs) team can fix it as part of the same project.
+
+## Keep the Air Fresh When the Windows Are Shut
+
+In winter, most people keep the windows closed. That matters when you paint.
+
+The U.S. Environmental Protection Agency (EPA) lists paint as a common source of volatile organic compounds, or VOCs. These are chemicals that can evaporate into the air from paint and other products. The EPA's advice is to give a room as much fresh air as you can while painting and to follow the safety notes on the label.
+
+Here is how we keep things comfortable in winter:
+
+- **Choose low-VOC paint** when it suits the job.
+- **Use fans** to move air out of the room while we work.
+- **Crack a window** when the weather allows, even for short stretches.
+- **Close the office door** to keep the work area separate from the rest of the house.
+- **Take leftover open paint out of the living space** instead of storing it in a bedroom closet.
+
+The EPA also suggests buying only the paint you will use soon, so you are not storing half-empty cans indoors for years.
+
+## How to Plan Around Your Work Week
+
+The hardest part of painting a home office is that you need the room. A little planning helps.
+
+1. **Pick your days.** A small office is often a one- to two-day job, depending on repairs and the number of coats. Your painter should give you a clear timeline up front.
+2. **Set up a backup desk.** The kitchen table or a spare room works for a day or two.
+3. **Clear the room the night before.** Move small items, papers and electronics out. Your painter can help move heavy furniture to the center of the room.
+4. **Unplug and label cables.** This saves a headache when you move back in.
+5. **Give the paint time.** The walls may feel dry within hours, but wait to push furniture tight against them.
+
+If your office only needs touch-ups or a single wall, our [Painter for a Day](/services/painter-for-a-day) service can be a good fit.
+
+## Why Seattle Homeowners Choose Arclight
+
+Arclight Painting is a veteran-owned company headquartered in Bothell. We serve Seattle, Woodinville, Kenmore, Kirkland, Mill Creek, Redmond, Bellevue and nearby Eastside and north Seattle communities. We are licensed, bonded and insured.
+
+Every project starts with a TrueQuote™ fixed-price proposal, so you know the price before we begin. We finish with a PCA™ Quality Inspection and back our work with a 100% Satisfaction Guarantee and a 5-Year FreshStart™ Touch-Up Plan.
+
+Learn more about our work in [Seattle](/seattle), or [book your estimate](/schedule) to get your home office on the calendar for January.
+
+## External Resources
+
+We used a major paint manufacturer's own guides to home office paint colors, choosing a paint finish and testing color samples. For indoor air, we used the U.S. Environmental Protection Agency's page on volatile organic compounds and indoor air quality.
+
+## FAQ: Painting a Home Office in Seattle
+
+### What is the best paint color for a home office?
+
+There is no single best color. One of the largest paint makers suggests picking a color that helps you feel calm and ready to work, and it calls green a long-time favorite for offices. In Seattle's gray winter light, soft greens, green-grays and warm off-whites tend to look balanced.
+
+### What paint sheen should I use in a home office?
+
+For walls, matte or eggshell is a good choice. Both are easy to clean and do not show flaws as much as shinier finishes. Use satin or semi-gloss on trim, doors and built-in shelves.
+
+### Can I paint my home office in winter?
+
+Yes. Interior painting does not depend on outdoor weather the way exterior painting does. The main thing is fresh air. Use fans, crack a window when you can and choose low-VOC paint when it suits the job.
+
+### How long does it take to paint a home office?
+
+A small office is often done in one to two days. The time depends on how much wall repair is needed, the number of coats and whether trim, doors or shelves are included. Ask your painter for a clear schedule before work starts.
+
+### Should I paint the ceiling too?
+
+It is often worth it. A fresh white ceiling helps reflect light around the room, which matters in Seattle's darker months. Flat paint is the usual choice for ceilings because it hides flaws well.
+
+### Can I keep working while my office is painted?
+
+Most people move to another room for a day or two. Set up a temporary desk, clear the office the night before and plan your video calls away from the work area.
+
+Ready for a home office that feels like a fresh start? [Schedule your TrueQuote™](/schedule) and let's get your project on the January calendar.
+`,
+  },
+  {
     slug: "new-year-in-bothell-what-we-carry-into-2027",
     title: "New Year in Bothell: What We Are Carrying Into 2027",
     seoTitle: "New Year in Bothell: A Note From Shawn | Arclight Painting",
