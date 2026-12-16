@@ -182,6 +182,14 @@ const App = () => (
             <Route path="/about-us/" element={<Navigate to="/about" replace />} />
             <Route path="/careers" element={<Navigate to="/join-our-team" replace />} />
             <Route path="/careers/" element={<Navigate to="/join-our-team" replace />} />
+            <Route path="/painter-bellevue-wa" element={<Navigate to="/bellevue" replace />} />
+            <Route path="/painter-bellevue-wa/" element={<Navigate to="/bellevue" replace />} />
+            <Route path="/careers/benefits" element={<Navigate to="/join-our-team" replace />} />
+            <Route path="/careers/benefits/" element={<Navigate to="/join-our-team" replace />} />
+            <Route path="/services/exterior-" element={<Navigate to="/services/exterior-painting" replace />} />
+            <Route path="/services/exterior-/" element={<Navigate to="/services/exterior-painting" replace />} />
+            <Route path="/trade-" element={<Navigate to="/trade-alliance" replace />} />
+            <Route path="/trade-/" element={<Navigate to="/trade-alliance" replace />} />
             <Route path="/testimonials" element={<Navigate to="/reviews" replace />} />
             <Route path="/testimonials/" element={<Navigate to="/reviews" replace />} />
             <Route path="/painter-for-a-day" element={<Navigate to="/services/painter-for-a-day" replace />} />

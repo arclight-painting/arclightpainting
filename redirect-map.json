@@ -523,5 +523,45 @@
     "source": "/our-work/",
     "destination": "/about",
     "status": 301
+  },
+  {
+    "source": "/painter-bellevue-wa",
+    "destination": "/bellevue",
+    "status": 301
+  },
+  {
+    "source": "/painter-bellevue-wa/",
+    "destination": "/bellevue",
+    "status": 301
+  },
+  {
+    "source": "/careers/benefits",
+    "destination": "/join-our-team",
+    "status": 301
+  },
+  {
+    "source": "/careers/benefits/",
+    "destination": "/join-our-team",
+    "status": 301
+  },
+  {
+    "source": "/services/exterior-",
+    "destination": "/services/exterior-painting",
+    "status": 301
+  },
+  {
+    "source": "/services/exterior-/",
+    "destination": "/services/exterior-painting",
+    "status": 301
+  },
+  {
+    "source": "/trade-",
+    "destination": "/trade-alliance",
+    "status": 301
+  },
+  {
+    "source": "/trade-/",
+    "destination": "/trade-alliance",
+    "status": 301
   }
 ]
