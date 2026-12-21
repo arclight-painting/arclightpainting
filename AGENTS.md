@@ -14,3 +14,4 @@
 - Track phone calls through the single delegated listener in `src/lib/phoneClickTracking.ts` (started in `main.tsx`); never add per-link handlers, so new `tel:` links are covered automatically.
 - City blog links come from `localGuides` slugs in `src/data/serviceAreas.ts` rendered by `LocalGuidesSection`, which hides itself when empty and skips hidden posts, so the homepage and city pages share one source.
 - Add each legacy redirect to `redirect-map.json` (both slash variants) and regenerate `public/_redirects`; mirror it as a `Navigate` route in `App.tsx` so the Lovable-hosted copy behaves the same.
+- The Privacy Policy text lives in the master (`legal_documents` on the spine). Never edit `src/data/legal/*.json` by hand: change the master, run `node scripts/sync-legal.mjs privacy_policy <go-live date>`, and open a pull request.
