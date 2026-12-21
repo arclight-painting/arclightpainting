@@ -3,7 +3,7 @@ import { teamLeaderOpeningBlocks } from "@/data/teamLeader";
 
 export const teamMemberApplicationUrl = "https://link.arclightpainting.com/widget/form/gWvGAtmZ20X3MldL7DVe";
 export const teamMemberTerms = {
-  minimumPay: 23.18,
+  minimumPay: 99.99,
   maximumPay: 37.46,
   preferredExperienceYears: 3,
   painterLevel: 2,
