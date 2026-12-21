@@ -5,7 +5,7 @@ Source of arclightpainting.com.
 ## How a change reaches the live site
 
 1. A change is made on a working branch (`beth/…`, `cecil/…` or `site/…`) and a pull request is opened against `main`.
-2. `.github/workflows/deploy.yml` builds the site, pre-renders every page and runs the SEO audit on the pull request.
+2. `.github/workflows/deploy.yml` runs the unit tests, builds the site, pre-renders every page and runs the SEO audit on the pull request.
 3. When all three checks pass and a person approves publishing, the pull request is merged.
 4. The merge to `main` runs the same workflow again and deploys to Cloudflare Pages (project `arclightpainting`).
 
