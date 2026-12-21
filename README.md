@@ -11,6 +11,10 @@ Source of arclightpainting.com.
 
 Agents (Beth, Cecil) make changes through the Arclight Git adapter (build_plan 015c8acd). The adapter never writes to `main` directly and never merges without green checks and a named human's approval.
 
+## How to request a change
+
+Ask Beth (or Cecil) for the change in a Claude chat. No Claude Code session is needed. The agent opens the pull request and reports when the checks pass; the change goes live when the approver replies with the words "publish PR" and its number.
+
 ## History
 
 This project started in [Lovable](https://lovable.dev/projects/234bfa9b-e567-42e4-b3cb-36f1d8f0ee75). Lovable is being retired as an editor for this site; Git is the source of truth.
