@@ -1,10 +1,10 @@
 # Project rules
-- Keep city project photos, captions, alt text and intrinsic dimensions in optional `serviceAreas.localProjects`, rendered by `LocalProjectsSection` after the hero; resolve hosted pointers against the published asset origin so photos work on Cloudflare and cities without projects remain unchanged.
+- Keep city project photos, captions, alt text and intrinsic dimensions in optional `serviceAreas.localProjects`, rendered by `LocalProjectsSection` after the hero; import the photos as files from `src/assets/`; cities without projects remain unchanged.
 - Render the customer Referral Program form as the configured inline GHL iframe with the provider embed script so validation and delivery remain with that CRM form; retain the legacy submission function and service-only table without exposing existing referrals.
-- Keep accredited realtor records in the Realtor Referral data module and resolve hosted logo pointers against the published Lovable origin so logos also load on the custom domain.
+- Keep accredited realtor records in the Realtor Referral data module and import their logos as files from `src/assets/realtors/`.
 - Gate Trade Alliance through `src/lib/tradeAlliancePreview.ts` and the existing NotFound page so its launch flag and hostname rules stay independently testable without altering SEO discovery.
 - Keep the Trade Alliance company directory in a dedicated data module and renderer; verified official assets and links stay separate from layout, and unverified company details must never be guessed; a website is optional (link hidden), logo (or an approved name-in-place flag) and description are required to show.
-- Resolve Trade Alliance logo asset pointers against the published Lovable asset origin because Cloudflare Pages cannot serve the relative asset endpoint; SEO audits exempt only those published image sources, not page links or metadata.
+- Import Trade Alliance logos as files from `src/assets/trade-alliance/`. Never load any image from a Lovable address: the CI SEO audit rejects it.
 - Store blog post banner images as files under `public/images/blog/`, never hosted asset URLs, because the banner becomes og:image and article schema metadata, which the CI SEO audit rejects when it names a lovable.app host.
 - Keep subcontractor careers content and plain-text FAQ schema sourced from `src/data/subcontracting.ts` so displayed terms and search metadata stay aligned.
 - Extend the service FAQ component through optional careers-only grouped/rich-answer inputs to preserve existing service-page presentation.

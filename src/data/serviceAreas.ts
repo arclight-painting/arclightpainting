@@ -13,34 +13,32 @@ import redmondHero from "@/assets/redmond-wa-hero.webp";
 import clearviewHero from "@/assets/clearview-wa-hero.webp";
 import lakeForestParkHero from "@/assets/lake-forest-park-wa-hero.webp";
 import seattleHero from "@/assets/seattle-wa-hero.webp";
-import kenmoreExterior from "@/assets/kenmore-exterior-house-painting.webp.asset.json";
-import kenmoreTrim from "@/assets/kenmore-peeling-trim-before-repair.webp.asset.json";
-import kenmoreDoor from "@/assets/kenmore-red-front-door-painting.webp.asset.json";
-import kenmoreSign from "@/assets/kenmore-arclight-yard-sign-exterior.webp.asset.json";
-import kenmoreAccentWall from "@/assets/kenmore-navy-accent-wall-interior-painting.webp.asset.json";
-import kenmoreStairwell from "@/assets/kenmore-stairwell-interior-painting.webp.asset.json";
-import kenmoreHallway from "@/assets/kenmore-hallway-interior-painting.webp.asset.json";
-import kirklandDeckStairs from "@/assets/kirkland-deck-stairs-railing-painting.webp.asset.json";
-import kirklandWhiteRailings from "@/assets/kirkland-white-deck-railings-painting.webp.asset.json";
-import kirklandFinishedDeck from "@/assets/kirkland-finished-deck-painting.webp.asset.json";
-import kirklandRailingsBelow from "@/assets/kirkland-deck-railings-from-below.webp.asset.json";
-import everettSign from "@/assets/everett-arclight-yard-sign-home.webp.asset.json";
-import everettRedDeck from "@/assets/everett-red-deck-staining.webp.asset.json";
-import everettDeckFull from "@/assets/everett-stained-deck-full.webp.asset.json";
-import everettDeckRailing from "@/assets/everett-stained-deck-railing.webp.asset.json";
-import everettVanity from "@/assets/everett-bathroom-vanity-painting.webp.asset.json";
-import everettBathroom from "@/assets/everett-bathroom-painting.webp.asset.json";
-import bellevuePatioCover from "@/assets/bellevue-patio-cover-painting.webp.asset.json";
-import bellevueCoveredPatio from "@/assets/bellevue-covered-patio-yard.webp.asset.json";
-import bellevuePatioProgress from "@/assets/bellevue-patio-cover-in-progress.webp.asset.json";
-import woodinvilleWindowTrim from "@/assets/woodinville-window-trim-exterior-painting.webp.asset.json";
-import woodinvilleBayWindow from "@/assets/woodinville-bay-window-gable-trim.webp.asset.json";
-import woodinvilleTrimSiding from "@/assets/woodinville-window-trim-siding.webp.asset.json";
-import woodinvilleTrimBrick from "@/assets/woodinville-window-trim-brick.webp.asset.json";
-import woodinvilleCommercialOffice from "@/assets/woodinville-commercial-office-painting.webp.asset.json";
-import woodinvilleOfficeWall from "@/assets/woodinville-office-wall-painting.webp.asset.json";
-
-const hostedProjectImage = (url: string) => new URL(url, "https://arclightpainting.lovable.app").href;
+import kenmoreExterior from "@/assets/kenmore-exterior-house-painting.webp";
+import kenmoreTrim from "@/assets/kenmore-peeling-trim-before-repair.webp";
+import kenmoreDoor from "@/assets/kenmore-red-front-door-painting.webp";
+import kenmoreSign from "@/assets/kenmore-arclight-yard-sign-exterior.webp";
+import kenmoreAccentWall from "@/assets/kenmore-navy-accent-wall-interior-painting.webp";
+import kenmoreStairwell from "@/assets/kenmore-stairwell-interior-painting.webp";
+import kenmoreHallway from "@/assets/kenmore-hallway-interior-painting.webp";
+import kirklandDeckStairs from "@/assets/kirkland-deck-stairs-railing-painting.webp";
+import kirklandWhiteRailings from "@/assets/kirkland-white-deck-railings-painting.webp";
+import kirklandFinishedDeck from "@/assets/kirkland-finished-deck-painting.webp";
+import kirklandRailingsBelow from "@/assets/kirkland-deck-railings-from-below.webp";
+import everettSign from "@/assets/everett-arclight-yard-sign-home.webp";
+import everettRedDeck from "@/assets/everett-red-deck-staining.webp";
+import everettDeckFull from "@/assets/everett-stained-deck-full.webp";
+import everettDeckRailing from "@/assets/everett-stained-deck-railing.webp";
+import everettVanity from "@/assets/everett-bathroom-vanity-painting.webp";
+import everettBathroom from "@/assets/everett-bathroom-painting.webp";
+import bellevuePatioCover from "@/assets/bellevue-patio-cover-painting.webp";
+import bellevueCoveredPatio from "@/assets/bellevue-covered-patio-yard.webp";
+import bellevuePatioProgress from "@/assets/bellevue-patio-cover-in-progress.webp";
+import woodinvilleWindowTrim from "@/assets/woodinville-window-trim-exterior-painting.webp";
+import woodinvilleBayWindow from "@/assets/woodinville-bay-window-gable-trim.webp";
+import woodinvilleTrimSiding from "@/assets/woodinville-window-trim-siding.webp";
+import woodinvilleTrimBrick from "@/assets/woodinville-window-trim-brick.webp";
+import woodinvilleCommercialOffice from "@/assets/woodinville-commercial-office-painting.webp";
+import woodinvilleOfficeWall from "@/assets/woodinville-office-wall-painting.webp";
 
 export interface LocalProject {
   image: string;
@@ -141,44 +139,44 @@ export const serviceAreas: ServiceArea[] = [
     localGuides: ["clogged-gutters-peeling-paint-kenmore-wa", "check-painting-contractor-license-insurance-kenmore-wa"],
     localProjects: [
       {
-        image: hostedProjectImage(kenmoreExterior.url),
+        image: kenmoreExterior,
         caption: "Exterior house painting in Kenmore: fresh siding, trim and a bold front door",
         alt: "Two-story Kenmore WA home after exterior house painting by Arclight Painting",
         featured: true,
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(kenmoreTrim.url),
+        image: kenmoreTrim,
         caption: "Before: peeling trim, scraped, repaired and primed before new paint",
         alt: "Peeling exterior trim on a Kenmore WA home before repair and repainting",
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(kenmoreDoor.url),
+        image: kenmoreDoor,
         caption: "Front door and trim painted in a rich red",
         alt: "Red front door and trim painted on a Kenmore WA house",
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(kenmoreSign.url),
+        image: kenmoreSign,
         caption: "Another Kenmore exterior finished by the Arclight crew",
         alt: "Arclight Painting yard sign and van outside a freshly painted home in Kenmore WA",
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(kenmoreAccentWall.url),
+        image: kenmoreAccentWall,
         caption: "Interior painting in Kenmore: a navy accent wall with crisp white doors and trim",
         alt: "Navy blue accent wall with white doors and trim, interior painting in Kenmore WA",
         width: 1600, height: 1200,
       },
       {
-        image: hostedProjectImage(kenmoreStairwell.url),
+        image: kenmoreStairwell,
         caption: "Stairwell walls and trim painted, with clean lines all the way up",
         alt: "Freshly painted stairwell walls and trim in a Kenmore WA home",
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(kenmoreHallway.url),
+        image: kenmoreHallway,
         caption: "Warm, even color through the downstairs hallway",
         alt: "Painted hallway walls and white trim, interior painting project in Kenmore WA",
         width: 1600, height: 1200,
@@ -237,7 +235,7 @@ export const serviceAreas: ServiceArea[] = [
     localGuides: ["holiday-interior-painting-woodinville-wa"],
     localProjects: [
       {
-        image: hostedProjectImage(woodinvilleWindowTrim.url),
+        image: woodinvilleWindowTrim,
         caption: "Exterior trim painting in Woodinville: window trim and siding refreshed",
         alt: "Painted window trim and siding on a Woodinville WA home",
         featured: true,
@@ -245,35 +243,35 @@ export const serviceAreas: ServiceArea[] = [
         height: 1600,
       },
       {
-        image: hostedProjectImage(woodinvilleBayWindow.url),
+        image: woodinvilleBayWindow,
         caption: "Bay window and gable trim, painted to match",
         alt: "Bay window and gable trim after exterior painting in Woodinville WA",
         width: 758,
         height: 605,
       },
       {
-        image: hostedProjectImage(woodinvilleTrimSiding.url),
+        image: woodinvilleTrimSiding,
         caption: "Clean trim lines around every window",
         alt: "Freshly painted window trim on board-and-batten siding in Woodinville WA",
         width: 1200,
         height: 1600,
       },
       {
-        image: hostedProjectImage(woodinvilleTrimBrick.url),
+        image: woodinvilleTrimBrick,
         caption: "Window trim painted crisp against the brick",
         alt: "Painted window trim above brick on a Woodinville WA home",
         width: 1200,
         height: 1600,
       },
       {
-        image: hostedProjectImage(woodinvilleCommercialOffice.url),
+        image: woodinvilleCommercialOffice,
         caption: "Commercial painting in Woodinville: an office refreshed in a modern gray",
         alt: "Office walls painted gray, commercial painting in Woodinville WA",
         width: 1200,
         height: 1600,
       },
       {
-        image: hostedProjectImage(woodinvilleOfficeWall.url),
+        image: woodinvilleOfficeWall,
         caption: "Smooth, even walls and clean baseboard lines",
         alt: "Painted office wall and window trim, commercial painting project in Woodinville WA",
         width: 1200,
@@ -333,26 +331,26 @@ export const serviceAreas: ServiceArea[] = [
     localGuides: ["post-thanksgiving-wall-touch-ups-kirkland-wa", "cabinet-refinishing-timeline-kirkland-wa", "cabinet-refinishing-cost-kirkland-wa"],
     localProjects: [
       {
-        image: hostedProjectImage(kirklandDeckStairs.url),
+        image: kirklandDeckStairs,
         caption: "Deck and stair painting in Kirkland: red steps and bright white railings",
         alt: "Red painted steps and white railings after deck painting in Kirkland WA",
         featured: true,
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(kirklandWhiteRailings.url),
+        image: kirklandWhiteRailings,
         caption: "White railings repainted to stand up to Northwest rain",
         alt: "White deck railings freshly painted on a Kirkland WA home",
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(kirklandFinishedDeck.url),
+        image: kirklandFinishedDeck,
         caption: "A finished Kirkland deck, ready for summer",
         alt: "Finished deck with white railings, deck painting project in Kirkland WA",
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(kirklandRailingsBelow.url),
+        image: kirklandRailingsBelow,
         caption: "Deck railings and trim painted from top to bottom",
         alt: "Elevated deck with painted railings and trim on a Kirkland WA house",
         width: 1600, height: 1200,
@@ -462,38 +460,38 @@ export const serviceAreas: ServiceArea[] = [
     localGuides: ["ceiling-painting-everett-wa"],
     localProjects: [
       {
-        image: hostedProjectImage(everettSign.url),
+        image: everettSign,
         caption: "Arclight on the job in Everett",
         alt: "Arclight Painting yard sign and van outside a home in Everett WA",
         featured: true,
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(everettRedDeck.url),
+        image: everettRedDeck,
         caption: "Deck staining in Everett: rich red stain on boards and railings",
         alt: "Red stained deck boards and railings after deck staining in Everett WA",
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(everettDeckFull.url),
+        image: everettDeckFull,
         caption: "Every board stained evenly, built for wet winters",
         alt: "Full view of a freshly stained red deck at an Everett WA home",
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(everettDeckRailing.url),
+        image: everettDeckRailing,
         caption: "Railings stained to match the deck",
         alt: "Red stained deck railing, deck refinishing in Everett WA",
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(everettVanity.url),
+        image: everettVanity,
         caption: "Bathroom painting in Everett: clean walls and trim around a gray vanity",
         alt: "Freshly painted bathroom with gray vanity in Everett WA",
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(everettBathroom.url),
+        image: everettBathroom,
         caption: "A bright, clean bathroom finish with sharp edges",
         alt: "Painted bathroom walls and trim, interior painting in Everett WA",
         width: 1200, height: 1600,
@@ -602,20 +600,20 @@ export const serviceAreas: ServiceArea[] = [
     localGuides: ["rotted-siding-before-painting-bellevue-wa", "prevent-mildew-interior-walls-bellevue-wa"],
     localProjects: [
       {
-        image: hostedProjectImage(bellevuePatioCover.url),
+        image: bellevuePatioCover,
         caption: "Patio cover painting in Bellevue: beams and posts refreshed",
         alt: "Painted patio cover beams and posts at a Bellevue WA home",
         featured: true,
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(bellevueCoveredPatio.url),
+        image: bellevueCoveredPatio,
         caption: "A covered outdoor space, ready for year-round use",
         alt: "Covered patio with freshly painted wood frame in Bellevue WA",
         width: 1200, height: 1600,
       },
       {
-        image: hostedProjectImage(bellevuePatioProgress.url),
+        image: bellevuePatioProgress,
         caption: "Patio cover painted with furniture and plants protected",
         alt: "Patio cover painting project in progress in Bellevue WA, outdoor furniture protected",
         width: 1200, height: 1600,

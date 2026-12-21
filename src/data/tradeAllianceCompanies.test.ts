@@ -2,13 +2,12 @@ import { describe, expect, it } from "vitest";
 import { allianceCompanies, companyLinkLabel, directoryLetters, firstCompanyForLetter, hasCompleteCompanyData, visibleAllianceCompanies } from "./tradeAllianceCompanies";
 
 describe("Trade Alliance directory", () => {
-  it("loads each existing logo from the published asset host rather than the Cloudflare page origin", () => {
+  it("serves every logo from this site, never from Lovable", () => {
     const logos = allianceCompanies.filter(company => company.logo);
     expect(logos).toHaveLength(16);
     for (const company of logos) {
-      const url = new URL(company.logo ?? "");
-      expect(url.origin).toBe("https://arclightpainting.lovable.app");
-      expect(url.pathname.startsWith("/__l5e/assets-v1/")).toBe(true);
+      expect(company.logo).toMatch(/^(\/(?!\/)|data:image\/)/);
+      expect(company.logo).not.toMatch(/lovable|__l5e/);
     }
   });
   it("lists 17 current companies", () => {
