@@ -1,10 +1,10 @@
 import type { FAQItem } from "@/data/faqData";
-import madricLogo from "@/assets/realtors/madric-real-estate.webp.asset.json";
-import realogicsLogo from "@/assets/realtors/realogics-sothebys.webp.asset.json";
+import madricLogo from "@/assets/realtors/madric-real-estate.webp";
+import realogicsLogo from "@/assets/realtors/realogics-sothebys.webp";
 
 export const accreditedRealtors = [
-  { name: "MADRIC Real Estate", website: "https://www.madricre.com/", logo: new URL(madricLogo.url, "https://arclightpainting.lovable.app").href },
-  { name: "Realogics Sotheby's Int'l Rlty", website: "https://www.rsir.com/", logo: new URL(realogicsLogo.url, "https://arclightpainting.lovable.app").href },
+  { name: "MADRIC Real Estate", website: "https://www.madricre.com/", logo: madricLogo },
+  { name: "Realogics Sotheby's Int'l Rlty", website: "https://www.rsir.com/", logo: realogicsLogo },
 ];
 
 export const realtorReferralSeo = {

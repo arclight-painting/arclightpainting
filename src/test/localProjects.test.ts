@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { serviceAreas } from "@/data/serviceAreas";
 
 const projectsFor = (slug: string) => serviceAreas.find((area) => area.slug === slug)?.localProjects ?? [];
-const fileNames = (slug: string) => projectsFor(slug).map((project) => new URL(project.image).pathname.split("/").pop());
+const fileNames = (slug: string) => projectsFor(slug).map((project) => project.image.split("/").pop());
 const sizes = (slug: string) => projectsFor(slug).map(({ width, height }) => [width, height]);
 
 describe("local city projects", () => {
@@ -83,10 +83,11 @@ describe("local city projects", () => {
     ]);
   });
 
-  it("serves every photo from the published asset origin", () => {
+  it("serves every photo from this site, never from Lovable", () => {
     for (const slug of ["kenmore", "kirkland", "everett", "bellevue", "woodinville"]) {
       for (const project of projectsFor(slug)) {
-        expect(new URL(project.image).origin).toBe("https://arclightpainting.lovable.app");
+        expect(project.image).toMatch(/^\/(?!\/)/);
+        expect(project.image).not.toMatch(/lovable|__l5e/);
       }
     }
   });
