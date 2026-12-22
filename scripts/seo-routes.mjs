@@ -117,7 +117,7 @@ const serviceRoutes = [
   ["drywall-repairs", "Drywall Repair in Bothell | Arclight Painting", "Expert drywall repair in Bothell. Seamless patches, texture matching, and paint-ready finishes. Backed by a 100% Satisfaction Guarantee. Get a free TrueQuote™."],
   ["pressure-washing", "Pressure Washing in Bothell | Arclight Painting", "Professional pressure washing in Bothell. Safe, effective cleaning for siding, driveways, decks, and more. Get a free TrueQuote™."],
   ["commercial-painting", "Commercial Painting in Bothell | Arclight Painting", "Professional commercial painting in Bothell. Flexible scheduling, durable finishes, minimal disruption, and a 100% Satisfaction Guarantee. Get a free TrueQuote™."],
-  ["painter-for-a-day", "One-Day Painting Service in Bothell | Arclight Painting", "Book a skilled, background-checked painter for a full day in Bothell. Touch-ups, accent walls, trim, and more — no estimate needed. Just $689."],
+  ["painter-for-a-day", "One-Day Painting Service in Bothell | Arclight Painting", "Book a skilled, background-checked painter for a full day in Bothell. Touch-ups, accent walls, trim, and more — no estimate needed. Just $789 for new customers."],
   ["popcorn-ceiling-removal", "Popcorn Ceiling Removal in Bothell | Arclight Painting", "Professional popcorn ceiling removal in Bothell. Full removal, skim coating, and painting for smooth, modern ceilings. Get a free TrueQuote™."],
 ].map(([slug, title, description]) => ({
   path: `/services/${slug}`,
