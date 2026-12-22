@@ -17,12 +17,12 @@ const Eula = () => {
         <div className="container mx-auto px-4 max-w-4xl">
           <h1 className="text-4xl font-bold mb-8">End User License Agreement (EULA) — ADOS (Arclight Operating System)</h1>
 
-          <p className="text-sm text-muted-foreground mb-6"><strong>Last updated:</strong> June 25, 2026</p>
+          <p className="text-sm text-muted-foreground mb-6"><strong>Last updated:</strong> January 1, 2027</p>
 
           <p className="text-muted-foreground mb-6">For general use of JobTrack, see our <Link to="/terms" className="hover:underline">Terms &amp; Conditions</Link>.</p>
 
           <p className="text-muted-foreground mb-6">
-            This End User License Agreement ("Agreement") is a legal agreement between you ("User") and Arclight Services Co., doing business as Arclight Painting ("Arclight," "we," "us," or "our"), governing your access to and use of the ADOS (Arclight Operating System) application and its related software and integrations, including its connection to QuickBooks Online (collectively, the "Application"). By accessing or using the Application, you agree to be bound by this Agreement. If you do not agree, do not access or use the Application.
+            This End User License Agreement ("Agreement") is a legal agreement between you ("User") and Pro Painters Alliance LLC, doing business as Arclight Painting &amp; Property Services ("Arclight," "we," "us," or "our"), governing your access to and use of the ADOS (Arclight Operating System) application and its related software and integrations, including its connection to QuickBooks Online (collectively, the "Application"). By accessing or using the Application, you agree to be bound by this Agreement. If you do not agree, do not access or use the Application.
           </p>
 
           <hr className="my-6 border-border" />
@@ -64,7 +64,7 @@ const Eula = () => {
 
           <h2 className="text-xl font-bold mb-4">6. Intellectual Property</h2>
           <p className="text-muted-foreground mb-6">
-            The Application and all related intellectual property are and remain the property of Arclight. This Agreement grants no ownership rights in the Application.
+            The Application and all related intellectual property are and remain the property of Pro Painters Alliance LLC, doing business as JobTrack. This Agreement grants no ownership rights in the Application.
           </p>
 
           <hr className="my-6 border-border" />
@@ -105,7 +105,7 @@ const Eula = () => {
           <hr className="my-6 border-border" />
 
           <h2 className="text-xl font-bold mb-4">12. Contact</h2>
-          <p className="text-muted-foreground mb-1"><strong>Arclight Services Co.</strong> (dba Arclight Painting)</p>
+          <p className="text-muted-foreground mb-1"><strong>Pro Painters Alliance LLC</strong> (dba Arclight Painting &amp; Property Services)</p>
           <p className="text-muted-foreground mb-1">Email: shawn@arclightpainting.com</p>
           <p className="text-muted-foreground mb-6">Phone: (425) 757-1199</p>
         </div>
