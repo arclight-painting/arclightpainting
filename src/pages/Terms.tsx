@@ -8,7 +8,7 @@ const Terms = () => (
   <div className="min-h-screen bg-background">
     <SEOHead
       title="Terms & Conditions | Arclight Painting"
-      description="Terms & Conditions for JobTrack, the ADOS/JobTrack application operated by Pro Painters Alliance LLC (dba Arclight Painting & Property Services) for scheduling, job tracking, quoting, invoicing and payments."
+      description="Terms & Conditions for JobTrack, the scheduling, quoting and payments app operated by Pro Painters Alliance LLC, dba Arclight Painting & Property Services."
       canonical="/terms"
     />
     <Header />
