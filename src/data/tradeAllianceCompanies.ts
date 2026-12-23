@@ -13,7 +13,6 @@ import benjaminsLogo from "@/assets/trade-alliance/benjamins-drywall.png";
 import heroLogo from "@/assets/trade-alliance/hero-plumbing.svg";
 import asbestosLogo from "@/assets/trade-alliance/asbestos-removal-puget-sound.webp";
 import uisceLogo from "@/assets/trade-alliance/uisce-plumbing.jpg";
-import columbiaValleyLogo from "@/assets/trade-alliance/columbia-valley-electric.png";
 
 export interface AllianceCompany {
   id: string;
@@ -29,7 +28,6 @@ export interface AllianceCompany {
 
 // List current partners only; never substitute a similarly named business.
 const companies: AllianceCompany[] = [
-  { id: "columbia-valley-electric", name: "Columbia Valley Electric", trade: "Electrical", location: "Bellevue", website: "https://columbiavalleyelectric.generacdealers.com/", logo: columbiaValleyLogo, description: "An authorized Generac dealer serving King and Snohomish Counties with home standby generator sales, installation, repair and warranty service, plus residential electrical work." },
   { id: "do-it-right-roofing", name: "Do It Right Roofing", trade: "Roofing", location: "Tacoma", website: "https://dir-roofing.com/", logo: doItRightLogo, description: "A family-owned roofing company serving the greater South Sound with residential and commercial roof repairs, replacements, maintenance, and gutter installation." },
   { id: "hello-electric", name: "Hello Electric", trade: "Electrical", location: "Bothell", website: "https://helloelectricsolutions.com/", logo: helloLogo, description: "Hello Electric is a family-owned electrical company serving homes and businesses. Services include panel upgrades, electrical design, generators, EV charging, and emergency electrical support." },
   { id: "perdue-builders", name: "Perdue Builders", trade: "General Contracting & Remodeling", location: "Bothell", website: "https://www.perduebuilders.net/", logo: perdueLogo, description: "Perdue Builders specializes in siding replacement and window and door upgrades for homeowners across the greater Seattle area, with a focus on durable exterior renovations." },
