@@ -6,5 +6,5 @@ export const FAST_QUOTE_URL = "https://app.arclightpainting.com/estimate";
 /** Commercial work is never priced online, so every quote button on its page opens the booking page. */
 export const useQuoteLink = () =>
   /^\/services\/commercial-painting\/?$/.test(useLocation().pathname)
-    ? { href: "/schedule", label: "Schedule an Estimate" }
+    ? { href: "/schedule", label: "Schedule Online" }
     : { href: FAST_QUOTE_URL, label: "Get a TrueQuote" };

@@ -42,7 +42,7 @@ const CTASection = ({ cityName = "Bothell", serviceName = "Home Painting", footn
             <a href={buttonLink}>{buttonEl}</a>
             {offerSchedule && (
               <Button size="lg" variant="outline" className="font-bold text-lg px-10 py-6" asChild>
-                <Link to="/schedule">Schedule an Estimate →</Link>
+                <Link to="/schedule">Schedule Online →</Link>
               </Button>
             )}
           </div>
