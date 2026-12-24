@@ -244,7 +244,7 @@ const Mission = () => {
           </p>
           <a href={FAST_QUOTE_URL}>
             <Button className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-8 py-6 text-lg rounded-md shadow-lg">
-              Get a FastQuote →
+              Get a TrueQuote →
             </Button>
           </a>
         </div>

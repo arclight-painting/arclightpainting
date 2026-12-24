@@ -20,11 +20,15 @@ const linkedPhrases = [
     to: "/pricing",
   },
   {
-    phrase: "FastQuote",
+    phrase: "fast quote online",
     to: FAST_QUOTE_URL,
   },
   {
     phrase: "schedule an in-person estimate",
+    to: "/schedule",
+  },
+  {
+    phrase: "schedule a virtual or in-person estimate",
     to: "/schedule",
   },
   {

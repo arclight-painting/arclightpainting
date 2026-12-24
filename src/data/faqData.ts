@@ -42,7 +42,7 @@ export const generalFAQ: FAQItem[] = [
   },
   {
     question: "How much will painting my house cost?",
-    answer: "The cost depends on the size of your home, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is built around your specific project with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details, or get a FastQuote online for a preliminary price with labor hours and gallons.",
+    answer: "The cost depends on the size of your home, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is built around your specific project with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details, or get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
   },
 ];
 
@@ -78,7 +78,7 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
     },
     {
       question: "How much does interior house painting cost in Bothell?",
-      answer: "The cost of interior house painting depends on the number of rooms, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a FastQuote online for a preliminary price with labor hours and gallons.",
+      answer: "The cost of interior house painting depends on the number of rooms, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
     },
   ],
   "exterior-painting": [
@@ -112,7 +112,7 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
     },
     {
       question: "How much does exterior house painting cost in Bothell?",
-      answer: "The cost of exterior house painting depends on the size of your home, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a FastQuote online for a preliminary price with labor hours and gallons.",
+      answer: "The cost of exterior house painting depends on the size of your home, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
     },
   ],
   "cabinet-refinishing": [
@@ -154,7 +154,7 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
     },
     {
       question: "How much does cabinet refinishing cost in Bothell?",
-      answer: "The cost of cabinet refinishing depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a FastQuote online for a preliminary price with labor hours and gallons.",
+      answer: "The cost of cabinet refinishing depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
     },
   ],
   "drywall-repairs": [
@@ -188,7 +188,7 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
     },
     {
     question: "How much does drywall repair cost?",
-      answer: "The cost of drywall repair depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a FastQuote online for whole walls and ceilings. For small repairs, call us at (425) 757-1199.",
+      answer: "The cost of drywall repair depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a fast quote online for whole walls and ceilings. For small repairs, call us at (425) 757-1199.",
     },
   ],
   "pressure-washing": [
@@ -218,7 +218,7 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
     },
     {
     question: "How much does pressure washing cost?",
-      answer: "The cost of pressure washing depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a FastQuote online for a preliminary price with labor hours.",
+      answer: "The cost of pressure washing depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a fast quote online: a preliminary price with the labor hours behind it.",
     },
   ],
   "commercial-painting": [
@@ -308,7 +308,7 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
     },
     {
     question: "How much does popcorn ceiling removal cost?",
-      answer: "The cost of popcorn ceiling removal depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a FastQuote online for a preliminary price with labor hours and gallons.",
+      answer: "The cost of popcorn ceiling removal depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
     },
   ],
 };
@@ -320,23 +320,23 @@ export const pricingFAQ: FAQItem[] = [
   },
   {
     question: "Do you offer free painting estimates?",
-    answer: "Yes, every estimate is free. Start with a FastQuote online, call us at (425) 757-1199 for a virtual or in-person estimate, or schedule an in-person estimate online. Your TrueQuote™ then outlines the scope of work, preparation, materials, and pricing. Once you accept it, it becomes a fixed-price agreement.",
+    answer: "Yes, every estimate is free. Get a fast quote online, or schedule a virtual or in-person estimate online or by calling (425) 757-1199. All of them use our TrueQuote™ process. Your final quote outlines the scope of work, preparation, materials, and pricing. Once you accept it, it becomes a fixed-price agreement.",
   },
   {
-    question: "What is included in a TrueQuote™?",
-    answer: "A TrueQuote™ includes a surface analysis, labor forecasting, material specifications, and a detailed scope of work. Every line item is explained so you understand exactly what you are paying for and why.",
+    question: "What is a TrueQuote™?",
+    answer: "TrueQuote™ is our own estimating engine and quoting process. Every quote we give uses it, whether you get it online, virtually, or in person. Your price is based on a complete, detailed scope of work, the labor required for your specific project, premium paint and materials, all preparation, protection, and cleanup, and review by an expert estimator.",
   },
   {
     question: "Why do painting prices vary so much between companies?",
     answer: "Painting prices vary because not every company includes the same level of preparation, materials, insurance, or warranty coverage. A lower bid often means reduced scope — fewer coats, less prep, or no warranty — which can cost more in the long run.",
   },
   {
-    question: "What is a FastQuote?",
-    answer: "A FastQuote is a free online estimate. You enter the areas you want painted, their measurements, and the options you want, and you get one price with the labor hours and gallons behind it. It uses the same production rates and pricing as our TrueQuote™.",
+    question: "How do I get a fast quote online?",
+    answer: "Enter your areas, their measurements, and the options you want, and you get one price with the labor hours and gallons behind it. It is the online version of our TrueQuote™ process, so it uses the same production rates and pricing as every quote we give. Start your fast quote online.",
   },
   {
     question: "Is an online estimate a final price?",
-    answer: "No. It is a preliminary estimate based on what you entered. It is not binding, and there is nothing to sign or pay. Our estimator checks that your entries are correct and prepares your TrueQuote™, which you can accept. If the measurements, areas, options, or surface conditions are different from what you entered, the hours, gallons, and price change with them.",
+    answer: "No. It is a preliminary estimate based on what you entered. It is not binding, and there is nothing to sign or pay. Our estimator reviews your entries, then goes over them with you and prepares the final quote, which you can accept. If the measurements, areas, options, or surface conditions are different from what you entered, the hours, gallons, and price change with them.",
   },
   {
     question: "Which projects can I price online?",
@@ -344,7 +344,7 @@ export const pricingFAQ: FAQItem[] = [
   },
   {
     question: "Can I get a virtual or in-person estimate instead?",
-    answer: "Yes. Call us at (425) 757-1199 to set up a virtual or in-person estimate, or schedule an in-person estimate online.",
+    answer: "Yes. Call us at (425) 757-1199, or schedule a virtual or in-person estimate online.",
   },
   {
     question: "Do you also do commercial quotes?",

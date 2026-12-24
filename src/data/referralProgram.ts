@@ -39,7 +39,7 @@ export const friendExpectations = [
 export const referralProgramCta = {
   heading: "Ready to Refer Someone?",
   text: "Share this page with them, or have them call (425) 757-1199 or request a free TrueQuote™ online. Just make sure they mention your name.",
-  quoteLabel: "Get a FastQuote",
+  quoteLabel: "Get a TrueQuote",
   callLabel: "Call (425) 757-1199",
   phoneHref: "tel:+14257571199",
 };

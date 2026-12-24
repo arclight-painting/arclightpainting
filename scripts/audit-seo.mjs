@@ -18,7 +18,7 @@ const CANONICAL_HOSTNAME = "arclightpainting.com";
 const CANONICAL_PROTOCOL = "https:";
 
 const expectedBodyText = new Map([
-  ["/", ["House Painters", "Bothell", "Get a FastQuote"]],
+  ["/", ["House Painters", "Bothell", "Get a TrueQuote"]],
   ["/blog", ["Painting", "Blog"]],
   ["/services/interior-painting", ["Interior", "Painting", "Bothell"]],
   ["/services/exterior-painting", ["Exterior", "Painting", "Bothell"]],
@@ -114,14 +114,12 @@ function auditGeneratedHtml(route) {
   for (const match of html.matchAll(anchorRegex)) {
     const [, href, labelHtml] = match;
     const label = stripTags(labelHtml);
-    if (/get a truequote/i.test(label) && href !== "/schedule") {
-      errors.push(`${route.path}: Get a TrueQuote CTA points to ${href} instead of /schedule`);
+    // Blog posts keep their older links to /schedule; everywhere else the button opens the online quote.
+    if (/get a truequote/i.test(label) && href !== "https://app.arclightpainting.com/estimate" && !(route.type === "article" && href === "/schedule")) {
+      errors.push(`${route.path}: Get a TrueQuote CTA points to ${href} instead of the online quote`);
     }
-    if (/get a fastquote/i.test(label) && href !== "https://app.arclightpainting.com/estimate") {
-      errors.push(`${route.path}: Get a FastQuote CTA points to ${href} instead of the FastQuote app`);
-    }
-    if (route.path === "/services/commercial-painting" && /fastquote/i.test(label)) {
-      errors.push(`${route.path}: commercial work is not priced on FastQuote; its buttons go to /schedule`);
+    if (route.path === "/services/commercial-painting" && (/fast ?quote/i.test(label) || href.startsWith("https://app.arclightpainting.com/estimate"))) {
+      errors.push(`${route.path}: commercial work is not priced online; its buttons go to /schedule`);
     }
   }
 
