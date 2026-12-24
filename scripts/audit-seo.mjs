@@ -18,7 +18,7 @@ const CANONICAL_HOSTNAME = "arclightpainting.com";
 const CANONICAL_PROTOCOL = "https:";
 
 const expectedBodyText = new Map([
-  ["/", ["House Painters", "Bothell", "Get a TrueQuote"]],
+  ["/", ["House Painters", "Bothell", "Get a FastQuote"]],
   ["/blog", ["Painting", "Blog"]],
   ["/services/interior-painting", ["Interior", "Painting", "Bothell"]],
   ["/services/exterior-painting", ["Exterior", "Painting", "Bothell"]],
@@ -116,6 +116,9 @@ function auditGeneratedHtml(route) {
     const label = stripTags(labelHtml);
     if (/get a truequote/i.test(label) && href !== "/schedule") {
       errors.push(`${route.path}: Get a TrueQuote CTA points to ${href} instead of /schedule`);
+    }
+    if (/get a fastquote/i.test(label) && href !== "https://app.arclightpainting.com/estimate") {
+      errors.push(`${route.path}: Get a FastQuote CTA points to ${href} instead of the FastQuote app`);
     }
   }
 

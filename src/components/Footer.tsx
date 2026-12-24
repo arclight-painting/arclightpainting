@@ -1,3 +1,4 @@
+import { FAST_QUOTE_URL } from "@/lib/fastQuote";
 import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, MessageSquareQuote, Facebook, Instagram, Linkedin } from "lucide-react";
 import { FaYelp } from "react-icons/fa";
@@ -167,7 +168,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-2">
                 <MessageSquareQuote className="h-4 w-4 text-accent" />
-                <Link to="/schedule" className="hover:text-accent transition-colors">Get A Quote</Link>
+                <a href={FAST_QUOTE_URL} className="hover:text-accent transition-colors">Get a FastQuote</a>
               </li>
             </ul>
           </div>

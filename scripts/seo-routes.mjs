@@ -27,7 +27,7 @@ const coreRoutes = [
   {
     path: "/pricing",
     title: "House Painting Cost in Bothell | Transparent TrueQuote™ Pricing | Arclight Painting",
-    description: "How much does house painting cost in Bothell, WA? Get a free, itemized TrueQuote™ with no hidden fees. Use our instant pricing calculator or schedule a consultation with Arclight Painting.",
+    description: "How much does house painting cost in Bothell, WA? Get a free, itemized TrueQuote™ with no hidden fees. Get a FastQuote online or schedule an estimate with Arclight Painting.",
     priority: "0.8",
     changefreq: "monthly",
   },

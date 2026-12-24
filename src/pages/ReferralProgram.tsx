@@ -1,5 +1,5 @@
+import { FAST_QUOTE_URL } from "@/lib/fastQuote";
 import { Fragment } from "react";
-import { Link } from "react-router-dom";
 import { ArrowRight, CheckCircle2, Gift, Home, PaintRoller, Phone, Users } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -20,7 +20,7 @@ function withTrueQuote(text: string) {
 
 function CtaButtons({ banner = false }: { banner?: boolean }) {
   return <div className="flex flex-wrap gap-3">
-    <Button size="lg" className="gap-2 bg-accent text-accent-foreground hover:bg-accent/90" asChild>{banner ? <a href="#referral-form">Refer a Friend <ArrowRight className="h-4 w-4" /></a> : <Link to="/schedule">{referralProgramCta.quoteLabel} <ArrowRight className="h-4 w-4" /></Link>}</Button>
+    <Button size="lg" className="gap-2 bg-accent text-accent-foreground hover:bg-accent/90" asChild>{banner ? <a href="#referral-form">Refer a Friend <ArrowRight className="h-4 w-4" /></a> : <a href={FAST_QUOTE_URL}>{referralProgramCta.quoteLabel} <ArrowRight className="h-4 w-4" /></a>}</Button>
     <Button size="lg" variant="outline" className="gap-2 bg-background/90" asChild><a href={referralProgramCta.phoneHref}><Phone className="h-4 w-4" /> {referralProgramCta.callLabel}</a></Button>
   </div>;
 }

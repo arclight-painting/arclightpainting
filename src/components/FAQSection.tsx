@@ -1,3 +1,4 @@
+import { FAST_QUOTE_URL } from "@/lib/fastQuote";
 import { motion, useReducedMotion } from "framer-motion";
 import { Plus, Minus } from "lucide-react";
 import { type ReactNode, useId, useState } from "react";
@@ -19,8 +20,12 @@ const linkedPhrases = [
     to: "/pricing",
   },
   {
-    phrase: "Pricing Calculator",
-    to: "/pricing#pricing-calculator",
+    phrase: "FastQuote",
+    to: FAST_QUOTE_URL,
+  },
+  {
+    phrase: "schedule an in-person estimate",
+    to: "/schedule",
   },
   {
     phrase: "How Long After Painting Can I Sleep in the Room? 4 Expert Tips",
@@ -98,13 +103,23 @@ const renderAnswer = (answer: string) => {
 
         if (segmentIndex < segments.length - 1) {
           nodes.push(
-            <Link
-              key={`${phrase}-${partIndex}-${segmentIndex}-link`}
-              to={to}
-              className="text-accent font-semibold hover:underline"
-            >
-              {phrase}
-            </Link>
+            to.startsWith("https:") ? (
+              <a
+                key={`${phrase}-${partIndex}-${segmentIndex}-link`}
+                href={to}
+                className="text-accent font-semibold hover:underline"
+              >
+                {phrase}
+              </a>
+            ) : (
+              <Link
+                key={`${phrase}-${partIndex}-${segmentIndex}-link`}
+                to={to}
+                className="text-accent font-semibold hover:underline"
+              >
+                {phrase}
+              </Link>
+            )
           );
         }
 

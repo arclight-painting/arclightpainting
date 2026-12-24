@@ -1,3 +1,4 @@
+import { FAST_QUOTE_URL } from "@/lib/fastQuote";
 import { useEffect } from "react";
 import { useLocation, Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
@@ -312,11 +313,11 @@ const About = () => {
           <p className="text-muted-foreground mb-8 max-w-xl mx-auto">
             Experience the Arclight difference — purpose-driven service backed by real guarantees.
           </p>
-          <Link to="/schedule">
+          <a href={FAST_QUOTE_URL}>
             <Button className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-8 py-6 text-lg rounded-md shadow-lg">
-              Get a TrueQuote →
+              Get a FastQuote →
             </Button>
-          </Link>
+          </a>
         </div>
       </section>
 

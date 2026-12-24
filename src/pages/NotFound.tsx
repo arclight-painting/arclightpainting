@@ -1,3 +1,4 @@
+import { FAST_QUOTE_URL } from "@/lib/fastQuote";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Link } from "react-router-dom";
@@ -26,11 +27,11 @@ const NotFound = () => {
                 Go Home
               </Button>
             </Link>
-            <Link to="/schedule">
+            <a href={FAST_QUOTE_URL}>
               <Button variant="outline" className="font-bold px-8 py-5">
-                Get a TrueQuote →
+                Get a FastQuote →
               </Button>
-            </Link>
+            </a>
           </div>
         </div>
       </section>

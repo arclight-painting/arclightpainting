@@ -1,3 +1,4 @@
+import { FAST_QUOTE_URL } from "@/lib/fastQuote";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
@@ -5,14 +6,16 @@ interface CTASectionProps {
   cityName?: string;
   serviceName?: string;
   footnote?: React.ReactNode;
+  /** Pricing only: also offer the booking page. */
+  offerSchedule?: boolean;
 }
 
-const CTASection = ({ cityName = "Bothell", serviceName = "Home Painting", footnote }: CTASectionProps) => {
+const CTASection = ({ cityName = "Bothell", serviceName = "Home Painting", footnote, offerSchedule = false }: CTASectionProps) => {
   const isPFAD = serviceName === "One-Day Painting Service";
-  const buttonText = isPFAD ? "Book Now →" : "Get a TrueQuote →";
+  const buttonText = isPFAD ? "Book Now →" : "Get a FastQuote →";
   const buttonLink = isPFAD
     ? "https://link.arclightpainting.com/widget/form/ZLPniZseAFrjLPEcU2pc"
-    : "/schedule";
+    : FAST_QUOTE_URL;
 
   const buttonEl = (
     <Button
@@ -34,7 +37,14 @@ const CTASection = ({ cityName = "Bothell", serviceName = "Home Painting", footn
             {buttonEl}
           </a>
         ) : (
-          <Link to={buttonLink}>{buttonEl}</Link>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <a href={buttonLink}>{buttonEl}</a>
+            {offerSchedule && (
+              <Button size="lg" variant="outline" className="font-bold text-lg px-10 py-6" asChild>
+                <Link to="/schedule">Schedule an Estimate →</Link>
+              </Button>
+            )}
+          </div>
         )}
         {footnote}
       </div>

@@ -1,3 +1,4 @@
+import { FAST_QUOTE_URL } from "@/lib/fastQuote";
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
@@ -134,11 +135,11 @@ const Header = () => {
             >
               <Phone className="h-5 w-5" />
             </a>
-            <Link to="/schedule">
+            <a href={FAST_QUOTE_URL}>
               <Button className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-6 py-5 text-sm rounded-md shadow-lg">
-                Get a TrueQuote →
+                Get a FastQuote →
               </Button>
-            </Link>
+            </a>
           </div>
 
           {/* Mobile CTA + toggle */}
@@ -150,11 +151,11 @@ const Header = () => {
             >
               <Phone className="h-4 w-4" />
             </a>
-            <Link to="/schedule">
+            <a href={FAST_QUOTE_URL}>
               <Button className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-4 py-2 text-xs rounded-md shadow-lg">
-                Get a TrueQuote →
+                Get a FastQuote →
               </Button>
-            </Link>
+            </a>
             <button
               className="p-2"
               onClick={() => setMobileOpen(!mobileOpen)}
@@ -200,11 +201,11 @@ const Header = () => {
               </div>
             ))}
             <div className="px-6 pt-3">
-              <Link to="/schedule" onClick={() => setMobileOpen(false)}>
+              <a href={FAST_QUOTE_URL} onClick={() => setMobileOpen(false)}>
                 <Button className="w-full bg-accent hover:bg-accent/90 text-accent-foreground font-bold">
-                  Get a TrueQuote →
+                  Get a FastQuote →
                 </Button>
-              </Link>
+              </a>
             </div>
           </div>
         )}
