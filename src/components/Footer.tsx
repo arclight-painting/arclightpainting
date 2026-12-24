@@ -1,4 +1,4 @@
-import { FAST_QUOTE_URL } from "@/lib/fastQuote";
+import { useQuoteLink } from "@/lib/fastQuote";
 import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, MessageSquareQuote, Facebook, Instagram, Linkedin } from "lucide-react";
 import { FaYelp } from "react-icons/fa";
@@ -47,6 +47,7 @@ const priorityGuides = [
 ];
 
 const Footer = () => {
+  const quote = useQuoteLink();
   return (
     <footer className="bg-secondary text-foreground border-t border-border">
       {/* Service Areas Map */}
@@ -168,7 +169,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-2">
                 <MessageSquareQuote className="h-4 w-4 text-accent" />
-                <a href={FAST_QUOTE_URL} className="hover:text-accent transition-colors">Get a FastQuote</a>
+                <a href={quote.href} className="hover:text-accent transition-colors">{quote.label}</a>
               </li>
             </ul>
           </div>

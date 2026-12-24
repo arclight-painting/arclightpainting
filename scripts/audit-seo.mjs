@@ -120,6 +120,9 @@ function auditGeneratedHtml(route) {
     if (/get a fastquote/i.test(label) && href !== "https://app.arclightpainting.com/estimate") {
       errors.push(`${route.path}: Get a FastQuote CTA points to ${href} instead of the FastQuote app`);
     }
+    if (route.path === "/services/commercial-painting" && /fastquote/i.test(label)) {
+      errors.push(`${route.path}: commercial work is not priced on FastQuote; its buttons go to /schedule`);
+    }
   }
 
   for (const expected of expectedBodyText.get(route.path) || []) {

@@ -1,4 +1,4 @@
-import { FAST_QUOTE_URL } from "@/lib/fastQuote";
+import { useQuoteLink } from "@/lib/fastQuote";
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
@@ -60,6 +60,7 @@ const navItems = [
 ];
 
 const Header = () => {
+  const quote = useQuoteLink();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -135,9 +136,9 @@ const Header = () => {
             >
               <Phone className="h-5 w-5" />
             </a>
-            <a href={FAST_QUOTE_URL}>
+            <a href={quote.href}>
               <Button className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-6 py-5 text-sm rounded-md shadow-lg">
-                Get a FastQuote →
+                {quote.label} →
               </Button>
             </a>
           </div>
@@ -151,9 +152,9 @@ const Header = () => {
             >
               <Phone className="h-4 w-4" />
             </a>
-            <a href={FAST_QUOTE_URL}>
+            <a href={quote.href}>
               <Button className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-4 py-2 text-xs rounded-md shadow-lg">
-                Get a FastQuote →
+                {quote.label} →
               </Button>
             </a>
             <button
@@ -201,9 +202,9 @@ const Header = () => {
               </div>
             ))}
             <div className="px-6 pt-3">
-              <a href={FAST_QUOTE_URL} onClick={() => setMobileOpen(false)}>
+              <a href={quote.href} onClick={() => setMobileOpen(false)}>
                 <Button className="w-full bg-accent hover:bg-accent/90 text-accent-foreground font-bold">
-                  Get a FastQuote →
+                  {quote.label} →
                 </Button>
               </a>
             </div>

@@ -112,7 +112,7 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
     },
     {
       question: "How much does exterior house painting cost in Bothell?",
-      answer: "The cost of exterior house painting depends on the size of your home, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or schedule an in-person estimate.",
+      answer: "The cost of exterior house painting depends on the size of your home, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a FastQuote online for a preliminary price with labor hours and gallons.",
     },
   ],
   "cabinet-refinishing": [
@@ -188,7 +188,7 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
     },
     {
     question: "How much does drywall repair cost?",
-      answer: "The cost of drywall repair depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or schedule an in-person estimate.",
+      answer: "The cost of drywall repair depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a FastQuote online for whole walls and ceilings. For small repairs, call us at (425) 757-1199.",
     },
   ],
   "pressure-washing": [
@@ -218,7 +218,7 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
     },
     {
     question: "How much does pressure washing cost?",
-      answer: "The cost of pressure washing depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or schedule an in-person estimate.",
+      answer: "The cost of pressure washing depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a FastQuote online for a preliminary price with labor hours.",
     },
   ],
   "commercial-painting": [
@@ -340,7 +340,7 @@ export const pricingFAQ: FAQItem[] = [
   },
   {
     question: "Which projects can I price online?",
-    answer: "You can price interior painting, cabinet refinishing, and popcorn ceiling removal online. For exterior painting, drywall repair, pressure washing, and commercial projects, call us at (425) 757-1199 or schedule an in-person estimate.",
+    answer: "You can price interior painting, exterior painting, cabinet refinishing, popcorn ceiling removal, pressure washing, and drywall for whole walls and ceilings online. For small drywall repairs, call us at (425) 757-1199. For commercial projects, schedule an in-person estimate.",
   },
   {
     question: "Can I get a virtual or in-person estimate instead?",

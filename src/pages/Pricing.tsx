@@ -92,7 +92,7 @@ const Pricing = () => {
             <div className="bg-card p-8 rounded-xl shadow-sm border-2 border-accent flex flex-col">
               <h3 className="font-bold text-xl mb-3">Get a Fast<span className="text-accent">Quote</span> online</h3>
               <p className="text-muted-foreground mb-4">
-                Enter your areas and measurements and get one price, with the labor hours and gallons behind it. For interior painting, cabinet refinishing, and popcorn ceiling removal.
+                Enter your areas and measurements and get one price, with the labor hours and gallons behind it. For interior and exterior painting, cabinet refinishing, drywall, popcorn ceiling removal, and pressure washing.
               </p>
               <p className="text-muted-foreground mb-6">
                 It is a preliminary estimate and is not binding. Our estimator checks your entries, then prepares your True<span className="text-accent font-semibold">Quote</span>™.

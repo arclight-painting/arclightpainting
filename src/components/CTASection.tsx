@@ -1,4 +1,4 @@
-import { FAST_QUOTE_URL } from "@/lib/fastQuote";
+import { useQuoteLink } from "@/lib/fastQuote";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
@@ -11,11 +11,12 @@ interface CTASectionProps {
 }
 
 const CTASection = ({ cityName = "Bothell", serviceName = "Home Painting", footnote, offerSchedule = false }: CTASectionProps) => {
+  const quote = useQuoteLink();
   const isPFAD = serviceName === "One-Day Painting Service";
-  const buttonText = isPFAD ? "Book Now →" : "Get a FastQuote →";
+  const buttonText = isPFAD ? "Book Now →" : `${quote.label} →`;
   const buttonLink = isPFAD
     ? "https://link.arclightpainting.com/widget/form/ZLPniZseAFrjLPEcU2pc"
-    : FAST_QUOTE_URL;
+    : quote.href;
 
   const buttonEl = (
     <Button
