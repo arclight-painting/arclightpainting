@@ -51,7 +51,7 @@ const Index = () => {
     <div className="min-h-screen">
       <SEOHead
         title="House Painters in Bothell, WA | 4.9★ Rated | Arclight Painting"
-        description="Veteran-owned house painters in Bothell, WA. 4.9★ from 190+ Google reviews. Interior, exterior and cabinet painting with a clear, itemized TrueQuote™."
+        description="Veteran-owned house painters in Bothell, WA. 4.9★ from 200+ Google reviews. Interior, exterior and cabinet painting with a clear, itemized TrueQuote™."
         canonical="/"
         jsonLd={[localBusinessSchema, faqPageSchema(homepageFaqs), websiteSchema, organizationSchema]}
       />
