@@ -95,7 +95,7 @@ const Pricing = () => {
                 Enter your areas and measurements and get one price, with the labor hours and gallons behind it. For interior painting, cabinet refinishing, and popcorn ceiling removal.
               </p>
               <p className="text-muted-foreground mb-6">
-                It is a preliminary estimate and is not binding. Our estimator checks your entries, then prepares your <span className="text-accent font-semibold">True</span>Quote™.
+                It is a preliminary estimate and is not binding. Our estimator checks your entries, then prepares your True<span className="text-accent font-semibold">Quote</span>™.
               </p>
               <Button size="lg" className="mt-auto bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-6" asChild>
                 <a href={FAST_QUOTE_URL}>Get a FastQuote →</a>
