@@ -1,10 +1,10 @@
+import { FAST_QUOTE_URL } from "@/lib/fastQuote";
 import Header from "@/components/Header";
 import BlueprintSection from "@/components/BlueprintSection";
 import Footer from "@/components/Footer";
 import { motion } from "framer-motion";
 import SEOHead, { breadcrumbSchema } from "@/components/SEOHead";
 import { ShieldCheck, Heart, RefreshCw, Eye, Sparkles } from "lucide-react";
-import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import aboutHeroImg from "@/assets/about-us-arclight-painting-bothell-wa.webp";
 
@@ -242,11 +242,11 @@ const Mission = () => {
           <p className="text-muted-foreground mb-8 max-w-xl mx-auto">
             Experience the Arclight difference — purpose-driven service backed by real guarantees.
           </p>
-          <Link to="/schedule">
+          <a href={FAST_QUOTE_URL}>
             <Button className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-8 py-6 text-lg rounded-md shadow-lg">
-              Get a TrueQuote →
+              Get a FastQuote →
             </Button>
-          </Link>
+          </a>
         </div>
       </section>
 
