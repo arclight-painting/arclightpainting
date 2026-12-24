@@ -34,7 +34,7 @@ const coreRoutes = [
   {
     path: "/reviews",
     title: "Exceptional Results - 4.9★ Google Rating | Arclight Painting Bothell, WA",
-    description: "Read 190+ Google reviews (4.9★) from Arclight Painting customers in Bothell, Kenmore, Kirkland, and across the Eastside.",
+    description: "Read 200+ Google reviews (4.9★) from Arclight Painting customers in Bothell, Kenmore, Kirkland, and across the Eastside.",
     priority: "0.8",
     changefreq: "weekly",
   },
