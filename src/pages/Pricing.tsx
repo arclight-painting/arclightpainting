@@ -104,13 +104,13 @@ const Pricing = () => {
             <div className="bg-card p-8 rounded-xl shadow-sm border border-border flex flex-col">
               <h3 className="font-bold text-xl mb-3">Schedule an estimate</h3>
               <p className="text-muted-foreground mb-4">
-                Prefer to have us look at the project? Pick a time online for a virtual or in-person estimate.
+                Prefer to have us look at the project? Schedule a time for a virtual or in-person estimate.
               </p>
               <p className="text-muted-foreground mb-6">
                 Call us at <a href="tel:+14257571199" className="text-accent font-semibold hover:underline">(425) 757-1199</a> or <Link to="/schedule" className="text-accent font-semibold hover:underline">schedule online</Link>.
               </p>
               <Button size="lg" variant="outline" className="mt-auto font-bold px-6" asChild>
-                <Link to="/schedule">Schedule an Estimate →</Link>
+                <Link to="/schedule">Schedule Online →</Link>
               </Button>
             </div>
           </div>
