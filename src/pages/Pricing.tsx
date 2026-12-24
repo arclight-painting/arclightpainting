@@ -17,7 +17,7 @@ const Pricing = () => {
     <div className="min-h-screen bg-background">
       <SEOHead
         title="House Painting Cost in Bothell | Transparent TrueQuote™ Pricing | Arclight Painting"
-        description="How much does house painting cost in Bothell, WA? Get a free, itemized TrueQuote™ with no hidden fees. Get a FastQuote online or schedule an estimate with Arclight Painting."
+        description="How much does house painting cost in Bothell, WA? Get a free, itemized TrueQuote™ online, or schedule a virtual or in-person estimate with Arclight Painting."
         canonical="/pricing"
         jsonLd={[
           faqPageSchema(pricingFAQ),
@@ -60,17 +60,17 @@ const Pricing = () => {
             How Much Does House Painting <span className="text-accent">Cost?</span>
           </h2>
           <p className="text-muted-foreground leading-relaxed mb-6">
-            The cost of house painting in Bothell depends on the size of your home, the condition of the surfaces, and the scope of work involved. <span className="text-accent font-semibold">True</span>Quote™ is our transparent pricing process — built around the real scope of your project so you can move forward with confidence and know exactly what to expect.
+            The cost of house painting in Bothell depends on the size of your home, the condition of the surfaces, and the scope of work involved. True<span className="text-accent font-semibold">Quote</span>™ is our own estimating engine and quoting process. Every quote we give uses it, whether you get it online, virtually, or in person, so you know exactly what to expect.
           </p>
           <div className="bg-secondary rounded-xl p-8 mb-8">
-            <h3 className="font-bold text-lg mb-4">Your <span className="text-accent">True</span>Quote™ price is based on:</h3>
+            <h3 className="font-bold text-lg mb-4">Your True<span className="text-accent">Quote</span>™ price is based on:</h3>
             <ul className="space-y-3">
               {[
-                "Surface analysis and condition assessment",
+                "A complete, detailed scope of work",
                 "Labor required for your specific project",
                 "Premium paint and materials",
                 "All preparation, protection, and cleanup",
-                "The full, detailed scope of work",
+                "Review by an expert estimator",
               ].map((item) => (
                 <li key={item} className="flex items-center gap-3">
                   <Check className="h-5 w-5 text-accent flex-shrink-0" />
@@ -90,24 +90,24 @@ const Pricing = () => {
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-card p-8 rounded-xl shadow-sm border-2 border-accent flex flex-col">
-              <h3 className="font-bold text-xl mb-3">Get a Fast<span className="text-accent">Quote</span> online</h3>
+              <h3 className="font-bold text-xl mb-3">Get a True<span className="text-accent">Quote</span>™ online</h3>
               <p className="text-muted-foreground mb-4">
                 Enter your areas and measurements and get one price, with the labor hours and gallons behind it. For interior and exterior painting, cabinet refinishing, drywall, popcorn ceiling removal, and pressure washing.
               </p>
               <p className="text-muted-foreground mb-6">
-                It is a preliminary estimate and is not binding. Our estimator checks your entries, then prepares your True<span className="text-accent font-semibold">Quote</span>™.
+                It is a preliminary estimate and is not binding. Our estimator reviews your entries, then goes over them with you.
               </p>
               <Button size="lg" className="mt-auto bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-6" asChild>
-                <a href={FAST_QUOTE_URL}>Get a FastQuote →</a>
+                <a href={FAST_QUOTE_URL}>Get a TrueQuote →</a>
               </Button>
             </div>
             <div className="bg-card p-8 rounded-xl shadow-sm border border-border flex flex-col">
               <h3 className="font-bold text-xl mb-3">Schedule an estimate</h3>
               <p className="text-muted-foreground mb-4">
-                Prefer to have us look at the project? Pick a time online for an in-person estimate.
+                Prefer to have us look at the project? Pick a time online for a virtual or in-person estimate.
               </p>
               <p className="text-muted-foreground mb-6">
-                For a virtual estimate, call us at <a href="tel:+14257571199" className="text-accent font-semibold hover:underline">(425) 757-1199</a>.
+                Call us at <a href="tel:+14257571199" className="text-accent font-semibold hover:underline">(425) 757-1199</a> or <Link to="/schedule" className="text-accent font-semibold hover:underline">schedule online</Link>.
               </p>
               <Button size="lg" variant="outline" className="mt-auto font-bold px-6" asChild>
                 <Link to="/schedule">Schedule an Estimate →</Link>
@@ -137,11 +137,11 @@ const Pricing = () => {
             </div>
           </div>
           <p className="text-muted-foreground leading-relaxed">
-            <strong className="text-foreground">At Arclight Painting, our <span className="text-accent">True</span>Quote pricing is designed to be accurate, transparent, and aligned with the true scope of work, so the job gets done right the first time.</strong>
+            <strong className="text-foreground">At Arclight Painting, our True<span className="text-accent">Quote</span>™ pricing is designed to be accurate, transparent, and aligned with the true scope of work, so the job gets done right the first time.</strong>
           </p>
           <div className="text-center mt-8">
             <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-8" asChild>
-              <a href={FAST_QUOTE_URL}>Get a FastQuote →</a>
+              <a href={FAST_QUOTE_URL}>Get a TrueQuote →</a>
             </Button>
           </div>
         </div>

@@ -29,7 +29,7 @@ const NotFound = () => {
             </Link>
             <a href={FAST_QUOTE_URL}>
               <Button variant="outline" className="font-bold px-8 py-5">
-                Get a FastQuote →
+                Get a TrueQuote →
               </Button>
             </a>
           </div>

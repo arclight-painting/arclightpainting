@@ -111,7 +111,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "How much does house painting cost in Bothell?",
-        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a FastQuote online for a preliminary price with labor hours and gallons.",
+        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
       },
       {
         question: "Do you offer free estimates in Bothell?",
@@ -207,7 +207,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "How much does house painting cost in Kenmore?",
-        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a FastQuote online for a preliminary price with labor hours and gallons.",
+        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
       },
       {
         question: "Do you stand behind your work in Kenmore?",
@@ -303,7 +303,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "How much does house painting cost in Woodinville?",
-        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a FastQuote online for a preliminary price with labor hours and gallons.",
+        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
       },
       {
         question: "Do you offer cabinet refinishing in Woodinville?",
@@ -381,7 +381,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "How much does house painting cost in Kirkland?",
-        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a FastQuote online for a preliminary price with labor hours and gallons.",
+        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
       },
       {
         question: "Can you handle steep lots and multi-story homes in Kirkland?",
@@ -432,7 +432,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "How much does house painting cost in Mill Creek?",
-        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a FastQuote online for a preliminary price with labor hours and gallons.",
+        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
       },
       {
         question: "Do you stand behind your work?",
@@ -522,7 +522,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "How much does house painting cost in Everett?",
-        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a FastQuote online for a preliminary price with labor hours and gallons.",
+        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
       },
       {
         question: "How far is Everett from your home base?",
@@ -572,7 +572,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "How much does house painting cost in Cottage Lake?",
-        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a FastQuote online for a preliminary price with labor hours and gallons.",
+        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
       },
       {
         question: "Are you respectful of the rural property feel?",
@@ -644,7 +644,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "How much does house painting cost in Bellevue?",
-        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a FastQuote online for a preliminary price with labor hours and gallons.",
+        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
       },
       {
         question: "Do you offer cabinet refinishing in Bellevue?",
@@ -694,7 +694,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "How much does house painting cost in Union Hill-Novelty Hill?",
-        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a FastQuote online for a preliminary price with labor hours and gallons.",
+        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
       },
       {
         question: "Do you offer color consultation for these large open-floor-plan homes?",
@@ -745,7 +745,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "How much does house painting cost in Redmond?",
-        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a FastQuote online for a preliminary price with labor hours and gallons.",
+        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
       },
       {
         question: "Do you stand behind your work?",
@@ -795,7 +795,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "How much does house painting cost in Clearview?",
-        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a FastQuote online for a preliminary price with labor hours and gallons.",
+        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
       },
       {
         question: "Do you stand behind your work?",
@@ -846,7 +846,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "How much does house painting cost in Lake Forest Park?",
-        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a FastQuote online for a preliminary price with labor hours and gallons.",
+        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
       },
       {
         question: "How far is Lake Forest Park from your home base?",
@@ -897,7 +897,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "How much does house painting cost in Seattle?",
-        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a FastQuote online for a preliminary price with labor hours and gallons.",
+        answer: "Every TrueQuote™ is built around the true scope of your project, with clear, itemized pricing and no hidden fees. Visit our Pricing Page for more details. You can also get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
       },
       {
         question: "Do you offer commercial painting in Seattle?",
