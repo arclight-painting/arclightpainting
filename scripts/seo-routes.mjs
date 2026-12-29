@@ -13,7 +13,7 @@ const coreRoutes = [
   {
     path: "/",
     title: "House Painters in Bothell, WA | 4.9★ Rated | Arclight Painting",
-    description: "Veteran-owned house painters in Bothell, WA. 4.9★ from 190+ Google reviews. Interior, exterior and cabinet painting with a clear, itemized TrueQuote™.",
+    description: "Veteran-owned house painters in Bothell, WA. 4.9★ from 200+ Google reviews. Interior, exterior and cabinet painting with a clear, itemized TrueQuote™.",
     priority: "1.0",
     changefreq: "weekly",
   },
@@ -34,7 +34,7 @@ const coreRoutes = [
   {
     path: "/reviews",
     title: "Exceptional Results - 4.9★ Google Rating | Arclight Painting Bothell, WA",
-    description: "Read 190+ Google reviews (4.9★) from Arclight Painting customers in Bothell, Kenmore, Kirkland, and across the Eastside.",
+    description: "Read 200+ Google reviews (4.9★) from Arclight Painting customers in Bothell, Kenmore, Kirkland, and across the Eastside.",
     priority: "0.8",
     changefreq: "weekly",
   },
