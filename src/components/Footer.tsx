@@ -1,3 +1,4 @@
+import { useQuoteLink } from "@/lib/fastQuote";
 import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, MessageSquareQuote, Facebook, Instagram, Linkedin } from "lucide-react";
 import { FaYelp } from "react-icons/fa";
@@ -46,6 +47,7 @@ const priorityGuides = [
 ];
 
 const Footer = () => {
+  const quote = useQuoteLink();
   return (
     <footer className="bg-secondary text-foreground border-t border-border">
       {/* Service Areas Map */}
@@ -167,7 +169,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-2">
                 <MessageSquareQuote className="h-4 w-4 text-accent" />
-                <Link to="/schedule" className="hover:text-accent transition-colors">Get A Quote</Link>
+                <a href={quote.href} className="hover:text-accent transition-colors">{quote.label}</a>
               </li>
             </ul>
           </div>
@@ -191,7 +193,10 @@ const Footer = () => {
           </p>
         </div>
 
-        <div className="border-t border-border mt-6 pt-6 text-center text-sm opacity-50">
+        <div className="border-t border-border mt-6 pt-6 text-center text-sm opacity-70">
+          Arclight Services Co., dba Arclight Painting · ARCLIP*747DW
+        </div>
+        <div className="mt-2 text-center text-sm opacity-50">
           © {new Date().getFullYear()} Arclight Painting. All rights reserved. · <Link to="/privacy-policy" className="hover:underline">Privacy Policy</Link> · <Link to="/terms" className="hover:underline">Terms</Link> · <Link to="/eula" className="hover:underline">EULA</Link>
         </div>
       </div>

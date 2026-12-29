@@ -56,7 +56,7 @@ const getServices = (cityName?: string) => {
     },
     {
       title: "One Day Painting",
-      description: "One professional. One day. One fresh new look. Get a skilled painter for 8 full hours — no estimate needed. Just $689.",
+      description: "One professional. One day. One fresh new look. Get a skilled painter for 8 full hours — no estimate needed. Just $789 for new customers.",
       icon: Clock,
       image: painterForADayHero,
       link: "/services/painter-for-a-day",

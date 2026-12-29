@@ -1,3 +1,4 @@
+import { FAST_QUOTE_URL } from "@/lib/fastQuote";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -16,7 +17,7 @@ const Pricing = () => {
     <div className="min-h-screen bg-background">
       <SEOHead
         title="House Painting Cost in Bothell | Transparent TrueQuote™ Pricing | Arclight Painting"
-        description="How much does house painting cost in Bothell, WA? Get a free, itemized TrueQuote™ with no hidden fees. Use our instant pricing calculator or schedule a consultation with Arclight Painting."
+        description="How much does house painting cost in Bothell, WA? Get a free, itemized TrueQuote™ online, or schedule a virtual or in-person estimate with Arclight Painting."
         canonical="/pricing"
         jsonLd={[
           faqPageSchema(pricingFAQ),
@@ -59,17 +60,17 @@ const Pricing = () => {
             How Much Does House Painting <span className="text-accent">Cost?</span>
           </h2>
           <p className="text-muted-foreground leading-relaxed mb-6">
-            The cost of house painting in Bothell depends on the size of your home, the condition of the surfaces, and the scope of work involved. <span className="text-accent font-semibold">True</span>Quote™ is our transparent pricing process — built around the real scope of your project so you can move forward with confidence and know exactly what to expect.
+            The cost of house painting in Bothell depends on the size of your home, the condition of the surfaces, and the scope of work involved. True<span className="text-accent font-semibold">Quote</span>™ is our own estimating engine and quoting process. Every quote we give uses it, whether you get it online, virtually, or in person, so you know exactly what to expect.
           </p>
           <div className="bg-secondary rounded-xl p-8 mb-8">
-            <h3 className="font-bold text-lg mb-4">Your <span className="text-accent">True</span>Quote™ price is based on:</h3>
+            <h3 className="font-bold text-lg mb-4">Your True<span className="text-accent">Quote</span>™ price is based on:</h3>
             <ul className="space-y-3">
               {[
-                "Surface analysis and condition assessment",
+                "A complete, detailed scope of work",
                 "Labor required for your specific project",
                 "Premium paint and materials",
                 "All preparation, protection, and cleanup",
-                "The full, detailed scope of work",
+                "Review by an expert estimator",
               ].map((item) => (
                 <li key={item} className="flex items-center gap-3">
                   <Check className="h-5 w-5 text-accent flex-shrink-0" />
@@ -78,24 +79,42 @@ const Pricing = () => {
               ))}
             </ul>
           </div>
-           <h3 className="text-xl md:text-2xl font-bold text-center mt-6 mb-3">
-             Want a Ballpark Painting Estimate <span className="text-accent">Right Now?</span>
-           </h3>
-           <p className="text-foreground leading-relaxed text-center mb-2">
-             Use our <a href="#pricing-calculator" className="text-accent font-semibold hover:underline">Pricing Calculator</a> (below) to get a quick starting point and a clearer idea of what the cost will be to get your project done right.
-           </p>
         </div>
       </section>
 
-      {/* Pricing Calculator Embed */}
-      <section id="pricing-calculator">
-        <iframe
-          src="https://app.priceguide.ai/estimator/recacVReUcqWb1d6D"
-          width="100%"
-          style={{ width: "100%", height: "75vh", borderTop: "1px solid #999", borderBottom: "1px solid #999" }}
-          frameBorder="0"
-          title="Arclight Painting Price Estimator"
-        />
+      {/* Two ways to get a price */}
+      <section id="fastquote" className="pb-16 bg-background">
+        <div className="container mx-auto px-4 max-w-4xl">
+          <h2 className="text-3xl md:text-4xl font-bold mb-8 text-center">
+            Two Ways to Get <span className="text-accent">Your Price</span>
+          </h2>
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-card p-8 rounded-xl shadow-sm border-2 border-accent flex flex-col">
+              <h3 className="font-bold text-xl mb-3">Get a True<span className="text-accent">Quote</span>™ online</h3>
+              <p className="text-muted-foreground mb-4">
+                Enter your areas and measurements and get one price, with the labor hours and gallons behind it. For interior and exterior painting, cabinet refinishing, drywall, popcorn ceiling removal, and pressure washing.
+              </p>
+              <p className="text-muted-foreground mb-6">
+                It is a preliminary estimate and is not binding. Our estimator reviews your entries, then goes over them with you.
+              </p>
+              <Button size="lg" className="mt-auto bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-6" asChild>
+                <a href={FAST_QUOTE_URL}>Get a TrueQuote →</a>
+              </Button>
+            </div>
+            <div className="bg-card p-8 rounded-xl shadow-sm border border-border flex flex-col">
+              <h3 className="font-bold text-xl mb-3">Schedule an estimate</h3>
+              <p className="text-muted-foreground mb-4">
+                Prefer to have us look at the project? Schedule a time for a virtual or in-person estimate.
+              </p>
+              <p className="text-muted-foreground mb-6">
+                Call us at <a href="tel:+14257571199" className="text-accent font-semibold hover:underline">(425) 757-1199</a> or <Link to="/schedule" className="text-accent font-semibold hover:underline">schedule online</Link>.
+              </p>
+              <Button size="lg" variant="outline" className="mt-auto font-bold px-6" asChild>
+                <Link to="/schedule">Schedule Online →</Link>
+              </Button>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* Why Not Cheapest */}
@@ -118,14 +137,12 @@ const Pricing = () => {
             </div>
           </div>
           <p className="text-muted-foreground leading-relaxed">
-            <strong className="text-foreground">At Arclight Painting, our <span className="text-accent">True</span>Quote pricing is designed to be accurate, transparent, and aligned with the true scope of work, so the job gets done right the first time.</strong>
+            <strong className="text-foreground">At Arclight Painting, our True<span className="text-accent">Quote</span>™ pricing is designed to be accurate, transparent, and aligned with the true scope of work, so the job gets done right the first time.</strong>
           </p>
           <div className="text-center mt-8">
-            <Link to="/schedule">
-              <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-8">
-                Get a TrueQuote →
-              </Button>
-            </Link>
+            <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold px-8" asChild>
+              <a href={FAST_QUOTE_URL}>Get a TrueQuote →</a>
+            </Button>
           </div>
         </div>
       </section>
@@ -140,7 +157,7 @@ const Pricing = () => {
       <FAQSection faqs={pricingFAQ} heading="Additional Frequently Asked Questions" />
 
       {/* CTA */}
-      <CTASection />
+      <CTASection offerSchedule />
 
       <Footer />
     </div>

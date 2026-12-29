@@ -13,7 +13,7 @@ const coreRoutes = [
   {
     path: "/",
     title: "House Painters in Bothell, WA | 4.9★ Rated | Arclight Painting",
-    description: "Veteran-owned house painters in Bothell, WA. 4.9★ from 190+ Google reviews. Interior, exterior and cabinet painting with a clear, itemized TrueQuote™.",
+    description: "Veteran-owned house painters in Bothell, WA. 4.9★ from 200+ Google reviews. Interior, exterior and cabinet painting with a clear, itemized TrueQuote™.",
     priority: "1.0",
     changefreq: "weekly",
   },
@@ -27,14 +27,14 @@ const coreRoutes = [
   {
     path: "/pricing",
     title: "House Painting Cost in Bothell | Transparent TrueQuote™ Pricing | Arclight Painting",
-    description: "How much does house painting cost in Bothell, WA? Get a free, itemized TrueQuote™ with no hidden fees. Use our instant pricing calculator or schedule a consultation with Arclight Painting.",
+    description: "How much does house painting cost in Bothell, WA? Get a free, itemized TrueQuote™ online, or schedule a virtual or in-person estimate with Arclight Painting.",
     priority: "0.8",
     changefreq: "monthly",
   },
   {
     path: "/reviews",
     title: "Exceptional Results - 4.9★ Google Rating | Arclight Painting Bothell, WA",
-    description: "Read 190+ Google reviews (4.9★) from Arclight Painting customers in Bothell, Kenmore, Kirkland, and across the Eastside.",
+    description: "Read 200+ Google reviews (4.9★) from Arclight Painting customers in Bothell, Kenmore, Kirkland, and across the Eastside.",
     priority: "0.8",
     changefreq: "weekly",
   },
@@ -117,7 +117,7 @@ const serviceRoutes = [
   ["drywall-repairs", "Drywall Repair in Bothell | Arclight Painting", "Expert drywall repair in Bothell. Seamless patches, texture matching, and paint-ready finishes. Backed by a 100% Satisfaction Guarantee. Get a free TrueQuote™."],
   ["pressure-washing", "Pressure Washing in Bothell | Arclight Painting", "Professional pressure washing in Bothell. Safe, effective cleaning for siding, driveways, decks, and more. Get a free TrueQuote™."],
   ["commercial-painting", "Commercial Painting in Bothell | Arclight Painting", "Professional commercial painting in Bothell. Flexible scheduling, durable finishes, minimal disruption, and a 100% Satisfaction Guarantee. Get a free TrueQuote™."],
-  ["painter-for-a-day", "One-Day Painting Service in Bothell | Arclight Painting", "Book a skilled, background-checked painter for a full day in Bothell. Touch-ups, accent walls, trim, and more — no estimate needed. Just $689."],
+  ["painter-for-a-day", "One-Day Painting Service in Bothell | Arclight Painting", "Book a skilled, background-checked painter for a full day in Bothell. Touch-ups, accent walls, trim, and more — no estimate needed. Just $789 for new customers."],
   ["popcorn-ceiling-removal", "Popcorn Ceiling Removal in Bothell | Arclight Painting", "Professional popcorn ceiling removal in Bothell. Full removal, skim coating, and painting for smooth, modern ceilings. Get a free TrueQuote™."],
 ].map(([slug, title, description]) => ({
   path: `/services/${slug}`,

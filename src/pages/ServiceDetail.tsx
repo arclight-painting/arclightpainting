@@ -353,7 +353,7 @@ const serviceData: Record<string, ServiceData> = {
   "painter-for-a-day": {
     title: "One-Day Painting Service",
     metaTitle: "One-Day Painting Service in Bothell | Arclight Painting",
-    metaDescription: "Book a skilled, background-checked painter for a full day in Bothell. Touch-ups, accent walls, trim, and more — no estimate needed. Just $689.",
+    metaDescription: "Book a skilled, background-checked painter for a full day in Bothell. Touch-ups, accent walls, trim, and more — no estimate needed. Just $789 for new customers.",
     tagline: <>One Professional. One Day. One <span className="text-accent">Fresh New Look.</span></>,
     heroDescription: "A skilled, background-checked painter dedicated to your home for a full 8 hours. No estimate needed.",
     sectionHeadline: <>Your Checklist. Our Painter. <span className="text-accent">One Productive Day</span>.</>,
@@ -531,7 +531,7 @@ const ServiceDetail = () => {
               ))}
               {slug === "painter-for-a-day" && (
                 <p className="text-xl font-bold mt-2">
-                  ALL FOR JUST <span className="text-accent">$689</span> FOR THE DAY!
+                  ALL FOR JUST <span className="text-accent">$789</span> FOR THE DAY! (NEW CUSTOMERS)
                 </p>
               )}
             </motion.div>
