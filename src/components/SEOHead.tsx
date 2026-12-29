@@ -135,7 +135,7 @@ export const localBusinessSchema = {
     "@type": "EducationalOccupationalCredential",
     credentialCategory: "license",
     name: "Washington State Contractor License",
-    identifier: "ARCLIP*747DW",
+    identifier: "ARCLIPP742R9",
     recognizedBy: {
       "@type": "GovernmentOrganization",
       name: "Washington State Department of Labor & Industries",
