@@ -1,7 +1,7 @@
 import carouselData from "@/data/reviews/carousels.json";
 import stats from "@/data/reviews/stats.json";
 
-export type ReviewSource = "google" | "yelp" | "facebook" | "nicejob" | "bbb" | "walkthrough";
+export type ReviewSource = "google" | "yelp" | "facebook" | "nicejob" | "bbb" | "houzz" | "nextdoor" | "angi" | "walkthrough";
 
 export interface SiteReview {
   id: string;
@@ -11,7 +11,8 @@ export interface SiteReview {
   source: ReviewSource;
   url?: string;
   date?: string;
-  text: string;
+  /** Missing when the customer left stars only. */
+  text?: string;
 }
 
 export const reviewStats = stats;
@@ -23,9 +24,22 @@ export const sourceNames: Record<ReviewSource, string> = {
   facebook: "Facebook",
   nicejob: "NiceJob",
   bbb: "BBB",
+  houzz: "Houzz",
+  nextdoor: "Nextdoor",
+  angi: "Angi",
   walkthrough: "Final walkthrough form",
 };
 
-export function getCarousel(cityName?: string, serviceName?: string): SiteReview[] {
-  return (serviceName && carousels[serviceName]) || (cityName && carousels[cityName]) || carousels.homepage;
-}
+/** Where to send readers when a review has no link of its own yet. */
+const profiles: Partial<Record<ReviewSource, string>> = {
+  google: "https://maps.app.goo.gl/Q3E8cyNn3tbnnqkC9",
+  yelp: "https://www.yelp.com/biz/arclight-painting-bothell",
+  facebook: "https://www.facebook.com/arclightpainting/",
+  bbb: "https://www.bbb.org/us/wa/bothell/profile/painting-contractors/arclight-painting-llc-1296-1000057322",
+};
+export const reviewLink = (review: SiteReview) => review.url ?? profiles[review.source];
+
+export const getCarousel = (serviceName?: string): SiteReview[] => (serviceName && carousels[serviceName]) || carousels.homepage;
+
+/** One decimal, rounded down, so 4.95 never reads as 5.0. */
+export const formatAverage = (average: number) => (Math.floor(average * 10) / 10).toFixed(1);

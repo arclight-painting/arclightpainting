@@ -2,7 +2,8 @@ import { useState } from "react";
 import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import ReviewStars from "@/components/ReviewStars";
-import { getCarousel, sourceNames } from "@/lib/siteReviews";
+import { useReviewChanges } from "@/lib/liveReviews";
+import { getCarousel, reviewLink, sourceNames, type SiteReview } from "@/lib/siteReviews";
 
 function getHeading(cityName?: string, serviceName?: string): JSX.Element {
   if (serviceName === "Color Consultation") {
@@ -28,14 +29,20 @@ function getHeading(cityName?: string, serviceName?: string): JSX.Element {
 interface TestimonialsSectionProps {
   cityName?: string;
   serviceName?: string;
+  /** City pages pass every review from their city; other pages use the hand-picked list. */
+  reviews?: SiteReview[];
 }
 
-const TestimonialsSection = ({ cityName, serviceName }: TestimonialsSectionProps) => {
-  const testimonials = getCarousel(cityName, serviceName);
-  const [current, setCurrent] = useState(0);
+const TestimonialsSection = ({ cityName, serviceName, reviews }: TestimonialsSectionProps) => {
+  const changes = useReviewChanges();
+  const testimonials = (reviews?.length ? reviews : getCarousel(serviceName)).filter((review) => !changes?.hidden.includes(review.id));
+  const [selected, setCurrent] = useState(0);
+  const current = Math.min(selected, testimonials.length - 1);
 
-  const prev = () => setCurrent((c) => (c === 0 ? testimonials.length - 1 : c - 1));
-  const next = () => setCurrent((c) => (c === testimonials.length - 1 ? 0 : c + 1));
+  const prev = () => setCurrent(current === 0 ? testimonials.length - 1 : current - 1);
+  const next = () => setCurrent(current === testimonials.length - 1 ? 0 : current + 1);
+
+  if (!testimonials.length) return null;
 
   return (
     <section id="review" className="pt-20 pb-8 bg-secondary relative">
@@ -59,8 +66,8 @@ const TestimonialsSection = ({ cityName, serviceName }: TestimonialsSectionProps
                 <p className="text-muted-foreground leading-relaxed mb-6">{t.text}</p>
                 <p className="font-bold">{t.name}</p>
                 {t.town && <p className="text-sm text-muted-foreground">{t.town}</p>}
-                {t.url && (
-                  <a href={t.url} target="_blank" rel="noopener noreferrer" className="text-sm text-accent hover:underline">
+                {reviewLink(t) && (
+                  <a href={reviewLink(t)} target="_blank" rel="noopener noreferrer" className="text-sm text-accent hover:underline">
                     Read on {sourceNames[t.source]}
                   </a>
                 )}
@@ -73,18 +80,22 @@ const TestimonialsSection = ({ cityName, serviceName }: TestimonialsSectionProps
             <Button variant="outline" size="icon" onClick={prev} aria-label="Previous review">
               <ChevronLeft className="h-4 w-4" />
             </Button>
-            <div className="flex gap-2">
-              {testimonials.map((_, i) => (
-                <button
-                  key={i}
-                  onClick={() => setCurrent(i)}
-                  className={`w-2.5 h-2.5 rounded-full transition-colors ${
-                    i === current ? "bg-accent" : "bg-border"
-                  }`}
-                  aria-label={`Go to review ${i + 1}`}
-                />
-              ))}
-            </div>
+            {testimonials.length > 8 ? (
+              <span className="text-sm text-muted-foreground tabular-nums" aria-live="polite">{current + 1} of {testimonials.length}</span>
+            ) : (
+              <div className="flex gap-2">
+                {testimonials.map((_, i) => (
+                  <button
+                    key={i}
+                    onClick={() => setCurrent(i)}
+                    className={`w-2.5 h-2.5 rounded-full transition-colors ${
+                      i === current ? "bg-accent" : "bg-border"
+                    }`}
+                    aria-label={`Go to review ${i + 1}`}
+                  />
+                ))}
+              </div>
+            )}
             <Button variant="outline" size="icon" onClick={next} aria-label="Next review">
               <ChevronRight className="h-4 w-4" />
             </Button>

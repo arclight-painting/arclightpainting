@@ -2,37 +2,39 @@ import { useMemo, useState } from "react";
 import { Button } from "@/components/ui/button";
 import ReviewStars from "@/components/ReviewStars";
 import { allReviews } from "@/data/reviews/all";
-import { reviewStats, sourceNames, type ReviewSource, type SiteReview } from "@/lib/siteReviews";
+import { applyChanges, useReviewChanges } from "@/lib/liveReviews";
+import { formatAverage, reviewLink, reviewStats, sourceNames, type ReviewSource, type SiteReview } from "@/lib/siteReviews";
 
 const PAGE_SIZE = 24;
 const LONG_REVIEW = 420;
-const GOOGLE_PROFILE = "https://maps.app.goo.gl/Q3E8cyNn3tbnnqkC9";
 
-const countBy = (key: (review: SiteReview) => string | undefined) => {
+const countBy = (reviews: SiteReview[], key: (review: SiteReview) => string | undefined) => {
   const counts = new Map<string, number>();
-  allReviews.forEach((review) => {
+  reviews.forEach((review) => {
     const value = key(review);
     if (value) counts.set(value, (counts.get(value) || 0) + 1);
   });
   return [...counts.entries()];
 };
 
-const sources = countBy((review) => review.source).sort((a, b) => b[1] - a[1]);
-const towns = countBy((review) => review.town).sort((a, b) => a[0].localeCompare(b[0]));
-
 const formatDate = (date: string) =>
   new Date(`${date}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
 
 const ReviewCard = ({ review, hidden }: { review: SiteReview; hidden: boolean }) => {
   const [open, setOpen] = useState(false);
-  const isLong = review.text.length > LONG_REVIEW;
+  const isLong = (review.text?.length ?? 0) > LONG_REVIEW;
+  const link = reviewLink(review);
 
   return (
     <article hidden={hidden} className="bg-card rounded-xl p-6 border border-border/50 shadow-sm">
       <ReviewStars rating={review.rating} className="mb-3" />
-      <p className={`text-muted-foreground leading-relaxed whitespace-pre-line ${isLong && !open ? "line-clamp-[9]" : ""}`}>
-        {review.text}
-      </p>
+      {review.text ? (
+        <p className={`text-muted-foreground leading-relaxed whitespace-pre-line ${isLong && !open ? "line-clamp-[9]" : ""}`}>
+          {review.text}
+        </p>
+      ) : (
+        <p className="text-muted-foreground italic">Star rating only, no comment.</p>
+      )}
       {isLong && (
         <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} className="mt-2 text-sm font-semibold text-accent hover:underline">
           {open ? "Show less" : "Read more"}
@@ -42,8 +44,8 @@ const ReviewCard = ({ review, hidden }: { review: SiteReview; hidden: boolean })
       <p className="text-sm text-muted-foreground">
         {[review.town, review.date && formatDate(review.date)].filter(Boolean).join(" · ")}
       </p>
-      {review.url ? (
-        <a href={review.url} target="_blank" rel="noopener noreferrer" className="text-sm text-accent hover:underline">
+      {link ? (
+        <a href={link} target="_blank" rel="noopener noreferrer" className="text-sm text-accent hover:underline">
           Read on {sourceNames[review.source]}
         </a>
       ) : (
@@ -60,9 +62,15 @@ const ReviewsList = () => {
   const [town, setTown] = useState("");
   const [shown, setShown] = useState(PAGE_SIZE);
 
+  const changes = useReviewChanges();
+  const reviews = useMemo(() => applyChanges(allReviews, changes), [changes]);
+  const count = changes?.count ?? reviewStats.count;
+  const average = changes ? formatAverage(changes.average) : reviewStats.average;
+  const sources = useMemo(() => countBy(reviews, (review) => review.source).sort((a, b) => b[1] - a[1]), [reviews]);
+  const towns = useMemo(() => countBy(reviews, (review) => review.town).sort((a, b) => a[0].localeCompare(b[0])), [reviews]);
   const matching = useMemo(
-    () => allReviews.filter((review) => (!source || review.source === source) && (!town || review.town === town)),
-    [source, town],
+    () => reviews.filter((review) => (!source || review.source === source) && (!town || review.town === town)),
+    [reviews, source, town],
   );
   const choose = (set: (value: string) => void) => (event: React.ChangeEvent<HTMLSelectElement>) => {
     set(event.target.value);
@@ -74,17 +82,11 @@ const ReviewsList = () => {
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="text-center mb-10">
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            {reviewStats.googleRating} Stars on <span className="text-accent">Google</span>
+            {average} Stars from <span className="text-accent">{count} reviews</span>
           </h2>
-          <ReviewStars rating={Number(reviewStats.googleRating)} className="justify-center mb-3" />
+          <ReviewStars rating={Number(average)} className="justify-center mb-3" />
           <p className="text-lg text-muted-foreground">
-            Average of {reviewStats.googleReviewCount} Google reviews.{" "}
-            <a href={GOOGLE_PROFILE} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
-              See them all on Google
-            </a>
-          </p>
-          <p className="text-sm text-muted-foreground mt-2">
-            Below are {allReviews.length} customer reviews of 4 stars and up, from Google, Yelp, Facebook, NiceJob, BBB and our own final walkthrough forms.
+            Below are customer reviews from Google, Yelp, Facebook, NiceJob, BBB and our own final walkthrough forms.
           </p>
         </div>
 

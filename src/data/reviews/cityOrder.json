@@ -1,0 +1,18 @@
+{
+  "Bellevue": ["a8dd4b08","8cee5e7a","43f41429","4365794f","cb04eea0","2ecb585e"],
+  "Bothell": ["df0a9293","ebd70509","a949581d","f608c4f7","6e1b225d","f2610039"],
+  "Clearview": ["77c82d05","cf4c42c1","3e804990","0ecdcb64","12da07f9","6c9bc03b"],
+  "Cottage Lake": ["8ba1736b","9d6ad51a","4d1d3561","c9a50543","c7ccd000","3ae6953b"],
+  "Everett": ["4a0110c4","64b31045","4a1bad34","48c9204a","ec79a62e","5d12385f"],
+  "Juanita": ["3b940027","b6578cf5","61507836","0b0ed8cb","cf45d9d2","c3dd6a5e"],
+  "Kenmore": ["9c4aa265","7b6ddc21","c65a9323","c6a45bb4","ec09e350","06a0ba25"],
+  "Kingsgate": ["0e26eb80","4463852e","d95995ea","a76d5fd8","a489467f","29160206"],
+  "Kirkland": ["052e2e3e","df88d329","4929e5dd","30d0070c","5845c529","d3134206"],
+  "Lake Forest Park": ["77d47775","28f0e651","385e6e64","ab17a5bb","4f4a1027","a0465878"],
+  "Mill Creek": ["f7540506","aac7afca","414fa613","ffe742f3","ea3642c9","7c6f2bb9"],
+  "Redmond": ["cd34df0e","3e4bbfd1","57c68261","cb637243","2eb1a7d5","7c7b1714"],
+  "Seattle": ["f7ecf5ad","204505f5","a22b40fc","e238fba9","20022fae","c1235df5"],
+  "Totem Lake": ["3cfe6e42","70937891","41a2aebc","cae74d54","8800f2e4","2cb0dabe"],
+  "Union Hill-Novelty Hill": ["76be6135","05da3afd","8b027eed","756c48c7","166043c3","d89ab33a"],
+  "Woodinville": ["9e03f9b7","8a154d19","9d8a4e93","d04aa604","64053f86","7930eb27"]
+}

@@ -12,8 +12,8 @@ const Reviews = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
-        title={`Exceptional Results - ${reviewStats.googleRating}★ Google Rating | Arclight Painting Bothell, WA`}
-        description={`Read ${reviewStats.googleReviewCountLabel} Google reviews (${reviewStats.googleRating}★) from Arclight Painting customers in Bothell, Kenmore, Kirkland, and across the Eastside.`}
+        title={`Exceptional Results - ${reviewStats.average}★ from ${reviewStats.countLabel} Reviews | Arclight Painting Bothell, WA`}
+        description={`Read ${reviewStats.countLabel} reviews (${reviewStats.average}★) from Arclight Painting customers on Google, Yelp, Facebook and more, in Bothell, Kenmore, Kirkland and across the Eastside.`}
         canonical="/reviews"
         jsonLd={[
           localBusinessSchema,
