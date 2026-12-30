@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { describe, expect, it } from "vitest";
 import { allReviews } from "@/data/reviews/all";
+import latest from "@/data/reviews/latest.json";
 import cityOrder from "@/data/reviews/cityOrder.json";
 import { serviceAreas } from "@/data/serviceAreas";
 import { getCityReviews } from "@/lib/cityReviews";
@@ -58,6 +59,23 @@ describe("website reviews", () => {
     expect(result.some((r) => r.id === second.id)).toBe(false);
     expect(result).toHaveLength(allReviews.length);
     expect(applyChanges(allReviews, null)).toBe(allReviews);
+  });
+
+  it("names services the way the website does", () => {
+    const known = [
+      "Cabinet Refinishing", "Carpentry", "Color Consultation", "Commercial Painting", "Drywall Repair", "Exterior Painting",
+      "Interior Painting", "One-Day Painting Service", "Popcorn Ceiling Removal", "Pressure Washing", "Staining",
+    ];
+    for (const r of everything) for (const service of r.services ?? []) expect(known, r.name).toContain(service);
+    expect(allReviews.filter((r) => r.services?.length).length).toBeGreaterThan(250);
+  });
+
+  it("uses our own pop-up with recent reviews, and no GHL review widget anywhere", () => {
+    expect(latest).toHaveLength(10);
+    for (const r of latest) expect(allReviews.some((full) => full.id === r.id && full.rating >= 4), r.name).toBe(true);
+    for (const file of ["index.html", "src/App.tsx", "src/pages/Reviews.tsx"]) {
+      expect(fs.readFileSync(file, "utf8"), file).not.toMatch(/reputationhub|lc_reviews/);
+    }
   });
 
   it("credits the drywall review to Kate O and the pricing review to Jakub K", () => {

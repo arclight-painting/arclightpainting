@@ -66,6 +66,7 @@ const TestimonialsSection = ({ cityName, serviceName, reviews }: TestimonialsSec
                 <p className="text-muted-foreground leading-relaxed mb-6">{t.text}</p>
                 <p className="font-bold">{t.name}</p>
                 {t.town && <p className="text-sm text-muted-foreground">{t.town}</p>}
+                {!serviceName && t.services && <p className="text-sm text-muted-foreground">{t.services.join(" · ")}</p>}
                 {reviewLink(t) && (
                   <a href={reviewLink(t)} target="_blank" rel="noopener noreferrer" className="text-sm text-accent hover:underline">
                     Read on {sourceNames[t.source]}

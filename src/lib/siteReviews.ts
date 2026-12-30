@@ -11,6 +11,8 @@ export interface SiteReview {
   source: ReviewSource;
   url?: string;
   date?: string;
+  /** The services on the job, or named in the review. Missing when unknown. */
+  services?: string[];
   /** Missing when the customer left stars only. */
   text?: string;
 }
@@ -38,6 +40,9 @@ const profiles: Partial<Record<ReviewSource, string>> = {
   bbb: "https://www.bbb.org/us/wa/bothell/profile/painting-contractors/arclight-painting-llc-1296-1000057322",
 };
 export const reviewLink = (review: SiteReview) => review.url ?? profiles[review.source];
+
+/** Opens Google's own review form for Arclight Painting. */
+export const WRITE_REVIEW_URL = "https://search.google.com/local/writereview?placeid=ChIJz5SasNZgkFQRvpmtZQsHNjI";
 
 export const getCarousel = (serviceName?: string): SiteReview[] => (serviceName && carousels[serviceName]) || carousels.homepage;
 
