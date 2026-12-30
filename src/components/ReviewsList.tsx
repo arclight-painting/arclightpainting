@@ -3,16 +3,15 @@ import { Button } from "@/components/ui/button";
 import ReviewStars from "@/components/ReviewStars";
 import { allReviews } from "@/data/reviews/all";
 import { applyChanges, useReviewChanges } from "@/lib/liveReviews";
-import { formatAverage, reviewLink, reviewStats, sourceNames, type ReviewSource, type SiteReview } from "@/lib/siteReviews";
+import { formatAverage, reviewLink, reviewStats, sourceNames, WRITE_REVIEW_URL, type ReviewSource, type SiteReview } from "@/lib/siteReviews";
 
 const PAGE_SIZE = 24;
 const LONG_REVIEW = 420;
 
-const countBy = (reviews: SiteReview[], key: (review: SiteReview) => string | undefined) => {
+const countBy = (reviews: SiteReview[], keys: (review: SiteReview) => (string | undefined)[]) => {
   const counts = new Map<string, number>();
   reviews.forEach((review) => {
-    const value = key(review);
-    if (value) counts.set(value, (counts.get(value) || 0) + 1);
+    keys(review).forEach((value) => value && counts.set(value, (counts.get(value) || 0) + 1));
   });
   return [...counts.entries()];
 };
@@ -44,6 +43,7 @@ const ReviewCard = ({ review, hidden }: { review: SiteReview; hidden: boolean })
       <p className="text-sm text-muted-foreground">
         {[review.town, review.date && formatDate(review.date)].filter(Boolean).join(" · ")}
       </p>
+      {review.services && <p className="text-sm font-medium">{review.services.join(" · ")}</p>}
       {link ? (
         <a href={link} target="_blank" rel="noopener noreferrer" className="text-sm text-accent hover:underline">
           Read on {sourceNames[review.source]}
@@ -60,17 +60,19 @@ const selectClass = "h-11 w-full sm:w-auto rounded-md border border-border bg-ca
 const ReviewsList = () => {
   const [source, setSource] = useState("");
   const [town, setTown] = useState("");
+  const [service, setService] = useState("");
   const [shown, setShown] = useState(PAGE_SIZE);
 
   const changes = useReviewChanges();
   const reviews = useMemo(() => applyChanges(allReviews, changes), [changes]);
   const count = changes?.count ?? reviewStats.count;
   const average = changes ? formatAverage(changes.average) : reviewStats.average;
-  const sources = useMemo(() => countBy(reviews, (review) => review.source).sort((a, b) => b[1] - a[1]), [reviews]);
-  const towns = useMemo(() => countBy(reviews, (review) => review.town).sort((a, b) => a[0].localeCompare(b[0])), [reviews]);
+  const sources = useMemo(() => countBy(reviews, (review) => [review.source]).sort((a, b) => b[1] - a[1]), [reviews]);
+  const towns = useMemo(() => countBy(reviews, (review) => [review.town]).sort((a, b) => a[0].localeCompare(b[0])), [reviews]);
+  const services = useMemo(() => countBy(reviews, (review) => review.services ?? []).sort((a, b) => a[0].localeCompare(b[0])), [reviews]);
   const matching = useMemo(
-    () => reviews.filter((review) => (!source || review.source === source) && (!town || review.town === town)),
-    [reviews, source, town],
+    () => reviews.filter((review) => (!source || review.source === source) && (!town || review.town === town) && (!service || review.services?.includes(service))),
+    [reviews, source, town, service],
   );
   const choose = (set: (value: string) => void) => (event: React.ChangeEvent<HTMLSelectElement>) => {
     set(event.target.value);
@@ -88,12 +90,19 @@ const ReviewsList = () => {
           <p className="text-lg text-muted-foreground">
             Below are customer reviews from Google, Yelp, Facebook, NiceJob, BBB and our own final walkthrough forms.
           </p>
+          <Button asChild size="lg" className="mt-6">
+            <a href={WRITE_REVIEW_URL} target="_blank" rel="noopener noreferrer">Write a review</a>
+          </Button>
         </div>
 
         <div className="flex flex-col sm:flex-row sm:items-center justify-center gap-3 mb-8">
           <select aria-label="Filter by city" value={town} onChange={choose(setTown)} className={selectClass}>
             <option value="">All cities</option>
             {towns.map(([name, count]) => <option key={name} value={name}>{name} ({count})</option>)}
+          </select>
+          <select aria-label="Filter by service" value={service} onChange={choose(setService)} className={selectClass}>
+            <option value="">All services</option>
+            {services.map(([name, count]) => <option key={name} value={name}>{name} ({count})</option>)}
           </select>
           <select aria-label="Filter by source" value={source} onChange={choose(setSource)} className={selectClass}>
             <option value="">All sources</option>
@@ -108,7 +117,7 @@ const ReviewsList = () => {
 
         <div className="text-center mt-10" aria-live="polite">
           <p className="text-sm text-muted-foreground mb-4">
-            {matching.length ? `Showing ${Math.min(shown, matching.length)} of ${matching.length} reviews` : "No reviews match both choices."}
+            {matching.length ? `Showing ${Math.min(shown, matching.length)} of ${matching.length} reviews` : "No reviews match these choices."}
           </p>
           {shown < matching.length && (
             <Button variant="outline" size="lg" onClick={() => setShown(shown + PAGE_SIZE)}>Show more reviews</Button>

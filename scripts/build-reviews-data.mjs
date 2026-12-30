@@ -27,11 +27,15 @@ if (!response.ok) throw new Error(`Reviews table not readable: ${response.status
 const live = await response.json();
 if (!live.reviews?.length || live.reviews.length !== live.count) throw new Error("Reviews table returned an incomplete list");
 
-const order = ["id", "name", "town", "rating", "source", "url", "date", "text"];
+const order = ["id", "name", "town", "rating", "source", "url", "date", "services", "text"];
 const tidy = (review) => Object.fromEntries(order.filter((key) => review[key] != null).map((key) => [key, review[key]]));
 const parts = Array.from({ length: 6 }, () => []);
 live.reviews.forEach((review, i) => parts[Math.floor((i * parts.length) / live.reviews.length)].push(tidy(review)));
 parts.forEach((part, i) => write(`all-${i + 1}.json`, lines(part)));
+
+// The newest written reviews of 4 stars and up, for the small review pop-up on every page.
+write("latest.json", lines(live.reviews.filter((review) => review.date && review.text && review.rating >= 4).slice(0, 10)
+  .map(({ id, name, town, rating, source, date }) => ({ id, name, town, rating, source, date }))));
 
 const placements = after("--placements", 1);
 if (placements) {
