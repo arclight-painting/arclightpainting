@@ -7,13 +7,16 @@ export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image-2026.jpg`;
 const root = process.cwd();
 const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
 
+// Written by scripts/build-reviews-data.mjs, so the rating and count are stated in one place.
+const reviewStats = JSON.parse(read("src/data/reviews/stats.json"));
+
 const withBrand = (title) => (title.includes("Arclight") ? title : `${title} | Arclight Painting`);
 
 const coreRoutes = [
   {
     path: "/",
-    title: "House Painters in Bothell, WA | 4.9★ Rated | Arclight Painting",
-    description: "Veteran-owned house painters in Bothell, WA. 4.9★ from 200+ Google reviews. Interior, exterior and cabinet painting with a clear, itemized TrueQuote™.",
+    title: `House Painters in Bothell, WA | ${reviewStats.googleRating}★ Rated | Arclight Painting`,
+    description: `Veteran-owned house painters in Bothell, WA. ${reviewStats.googleRating}★ from ${reviewStats.googleReviewCountLabel} Google reviews. Interior, exterior and cabinet painting with a clear, itemized TrueQuote™.`,
     priority: "1.0",
     changefreq: "weekly",
   },
@@ -33,8 +36,8 @@ const coreRoutes = [
   },
   {
     path: "/reviews",
-    title: "Exceptional Results - 4.9★ Google Rating | Arclight Painting Bothell, WA",
-    description: "Read 200+ Google reviews (4.9★) from Arclight Painting customers in Bothell, Kenmore, Kirkland, and across the Eastside.",
+    title: `Exceptional Results - ${reviewStats.googleRating}★ Google Rating | Arclight Painting Bothell, WA`,
+    description: `Read ${reviewStats.googleReviewCountLabel} Google reviews (${reviewStats.googleRating}★) from Arclight Painting customers in Bothell, Kenmore, Kirkland, and across the Eastside.`,
     priority: "0.8",
     changefreq: "weekly",
   },

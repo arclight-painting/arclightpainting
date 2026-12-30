@@ -15,3 +15,4 @@
 - City blog links come from `localGuides` slugs in `src/data/serviceAreas.ts` rendered by `LocalGuidesSection`, which hides itself when empty and skips hidden posts, so the homepage and city pages share one source.
 - Add each legacy redirect to `redirect-map.json` (both slash variants) and regenerate `public/_redirects`; mirror it as a `Navigate` route in `App.tsx` so the Lovable-hosted copy behaves the same.
 - The Privacy Policy text lives in the master (`legal_documents` on the spine). Never edit `src/data/legal/*.json` by hand: change the master, run `node scripts/sync-legal.mjs privacy_policy <go-live date>`, and open a pull request.
+- Website reviews come from the reviews table (`site_reviews` on the spine). Never edit `src/data/reviews/*.json` by hand: change the table, export it, run `node scripts/build-reviews-data.mjs`, and open a pull request. Import `src/data/reviews/all.ts` only on `/reviews`; the Google rating and count come from `stats.json`.
