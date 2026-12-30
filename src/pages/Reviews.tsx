@@ -1,21 +1,19 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { Star } from "lucide-react";
 import SEOHead, { localBusinessSchema, breadcrumbSchema } from "@/components/SEOHead";
 import reviewsHero from "@/assets/customer-reviews-arclight-painting-bothell.webp";
 import BlueprintSection from "@/components/BlueprintSection";
 import CTASection from "@/components/CTASection";
-
-const overallRating = 4.9;
-const totalReviews = 200;
+import ReviewsList from "@/components/ReviewsList";
+import { reviewStats } from "@/lib/siteReviews";
 
 const Reviews = () => {
 
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
-        title="Exceptional Results - 4.9★ Google Rating | Arclight Painting Bothell, WA"
-        description="Read 200+ Google reviews (4.9★) from Arclight Painting customers in Bothell, Kenmore, Kirkland, and across the Eastside."
+        title={`Exceptional Results - ${reviewStats.average}★ from ${reviewStats.countLabel} Reviews | Arclight Painting Bothell, WA`}
+        description={`Read ${reviewStats.countLabel} reviews (${reviewStats.average}★) from Arclight Painting customers on Google, Yelp, Facebook and more, in Bothell, Kenmore, Kirkland and across the Eastside.`}
         canonical="/reviews"
         jsonLd={[
           localBusinessSchema,
@@ -46,19 +44,7 @@ const Reviews = () => {
         </div>
       </section>
 
-      {/* Reviews Widget */}
-      <section className="py-16 bg-[#f4fbfb]">
-        <div className="container mx-auto px-4 max-w-6xl">
-          <iframe
-            className="lc_reviews_widget"
-            src="https://reputationhub.site/reputation/widgets/review_widget/TGrxHZY8Y5wXqvLyDgYP?widgetId=69cc15ea2717b4bd6928b877"
-            frameBorder="0"
-            scrolling="no"
-            style={{ minWidth: "100%", width: "100%" }}
-            title="Customer Reviews Widget"
-          />
-        </div>
-      </section>
+      <ReviewsList />
 
       <BlueprintSection />
       <CTASection />

@@ -1,5 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { useEffect } from "react";
+import { carousels, reviewStats, sourceNames } from "@/lib/siteReviews";
 
 interface SEOHeadProps {
   title: string;
@@ -143,52 +144,19 @@ export const localBusinessSchema = {
   },
   aggregateRating: {
     "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "200",
+    ratingValue: reviewStats.googleRating,
+    reviewCount: String(reviewStats.googleReviewCount),
     bestRating: "5",
   },
-  review: [
-    {
-      "@type": "Review",
-      author: { "@type": "Person", name: "Lauren B" },
-      datePublished: "2025-05-01",
-      reviewBody: "Friends we trust recommended Arclight and we couldn't have been happier with the result. This is THE BEST experience we have had with having work done on our house in the 11 years we have lived here… we felt like Arclight was our partners in making our vision for our house become reality… Remarkable work all around!",
-      reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-      publisher: { "@type": "Organization", name: "Google" },
-    },
-    {
-      "@type": "Review",
-      author: { "@type": "Person", name: "Frank B" },
-      datePublished: "2024-02-01",
-      reviewBody: "From the initial quote appointment to the final walk through, this company… was a pleasure to work with. They were courteous and very communicative by texts and emails… Even when there were glitches, they made it right… So much more than just new paint!",
-      reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-      publisher: { "@type": "Organization", name: "Google" },
-    },
-    {
-      "@type": "Review",
-      author: { "@type": "Person", name: "Amruta M" },
-      datePublished: "2024-11-01",
-      reviewBody: "If you like me are wondering if all the positive reviews about Arclight Painting are legit, in my personal experience they are… their quote was pretty competitive – it was only 10% more than the other quotes I got, and honestly… that extra 10% was money well spent because their service and quality is A+.",
-      reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-      publisher: { "@type": "Organization", name: "Google" },
-    },
-    {
-      "@type": "Review",
-      author: { "@type": "Person", name: "Donna D" },
-      datePublished: "2021-05-01",
-      reviewBody: "This Company sets the standard for Customer Service, Quality and Craftmanship! From the initial contact to project completion Arclight Painting communicated the timeline and expectations. Daily they arrived on time, cleaned up job site and provided the details on what the next day would hold.",
-      reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-      publisher: { "@type": "Organization", name: "Google" },
-    },
-    {
-      "@type": "Review",
-      author: { "@type": "Person", name: "Jakub K" },
-      datePublished: "2024-11-01",
-      reviewBody: "We've had several drywall jobs done over the years and Arclight has been my favorite of all of them. They look super smooth and completely like the original wall… Arclight was SO communicative throughout the whole process… Daniel arrived promptly at 8 am… and texted updates on progress.",
-      reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-      publisher: { "@type": "Organization", name: "Google" },
-    },
-  ],
+  // The homepage carousel, so the reviews search engines read are the ones visitors see.
+  review: carousels.homepage.map((review) => ({
+    "@type": "Review",
+    author: { "@type": "Person", name: review.name },
+    datePublished: review.date,
+    reviewBody: review.text,
+    reviewRating: { "@type": "Rating", ratingValue: String(review.rating), bestRating: "5" },
+    publisher: { "@type": "Organization", name: sourceNames[review.source] },
+  })),
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
     dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],

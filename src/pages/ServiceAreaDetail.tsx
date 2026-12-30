@@ -3,6 +3,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import HeroSection from "@/components/HeroSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
+import { allReviews } from "@/data/reviews/all";
+import { getCityReviews } from "@/lib/cityReviews";
+import { applyChanges, useReviewChanges } from "@/lib/liveReviews";
 import OwnersSection from "@/components/OwnersSection";
 import ServicesSection from "@/components/ServicesSection";
 import ValuesSection from "@/components/ValuesSection";
@@ -21,6 +24,7 @@ import SEOHead, { serviceAreaSchema, breadcrumbSchema, faqPageSchema } from "@/c
 const ServiceAreaDetail = () => {
   const location = useLocation();
   const slug = location.pathname.replace("/", "");
+  const reviewChanges = useReviewChanges();
   const area = serviceAreas.find((a) => a.slug === slug);
 
   if (!area) return <Navigate to="/" replace />;
@@ -71,7 +75,7 @@ const ServiceAreaDetail = () => {
       </section>
 
       {/* 2. Testimonials */}
-      <TestimonialsSection cityName={area.name} />
+      <TestimonialsSection cityName={area.name} reviews={getCityReviews(area.name, applyChanges(allReviews, reviewChanges))} />
 
       {/* City-Specific Painting Insights */}
       {area.cityServiceHighlights && area.cityServiceHighlights.length > 0 && (
