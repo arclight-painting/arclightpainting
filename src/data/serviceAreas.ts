@@ -117,10 +117,6 @@ export const serviceAreas: ServiceArea[] = [
         question: "Do you offer free estimates in Bothell?",
         answer: "Yes. We provide free on-site estimates throughout Bothell and surrounding areas. Once you approve the scope, your estimate becomes a fixed-price agreement — no surprises.",
       },
-      {
-        question: "Do you stand behind your work in Bothell?",
-        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
-      },
     ],
   },
   {
