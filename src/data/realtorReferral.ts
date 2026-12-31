@@ -27,7 +27,7 @@ export const supportCards = [
 
 export const highlightBand = {
   heading: "FREE Painter-For-A-Day",
-  value: "$698 worth of painting service.",
+  value: "$789 worth of painting service.",
   text: "No strings attached. No minimums. No catch. We provide the labor; the client provides the paint.",
 };
 
