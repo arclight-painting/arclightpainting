@@ -133,7 +133,7 @@ export const serviceAreas: ServiceArea[] = [
       "Quick, professional service for Kenmore's growing community",
     ],
     metaDescription:
-      "Kenmore, WA house painters for lakeside and Northshore homes. Interior, exterior and cabinet painting, 4.9★ on Google, 5-year FreshStart™ touch-ups. Free TrueQuote™.",
+      "Kenmore, WA house painters for lakeside and Northshore homes. Interior, exterior and cabinet painting, 4.9★ on Google, workmanship warranty. Free TrueQuote™.",
     heroImage: kenmoreHero,
     heroDescription: "Looking for house painters in Kenmore, WA? Arclight is just minutes from our Bothell headquarters, and Kenmore homeowners trust us for lakeside-tough painting that lasts.",
     localGuides: ["clogged-gutters-peeling-paint-kenmore-wa", "check-painting-contractor-license-insurance-kenmore-wa"],
@@ -211,7 +211,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "Do you stand behind your work in Kenmore?",
-        answer: "Absolutely. Every project comes with our 100% Satisfaction Guarantee and a 5-Year FreshStart™ Touch-Up Plan. We verify results through a PCA™ Quality Inspection walkthrough before any job is considered complete.",
+        answer: "Absolutely. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan. We verify results through a PCA™ Quality Inspection walkthrough before any job is considered complete.",
       },
     ],
   },
@@ -436,7 +436,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "Do you stand behind your work?",
-        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a 5-Year FreshStart™ Touch-Up Plan. We inspect every job using PCA™ Quality Standards before it is considered complete.",
+        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan. We inspect every job using PCA™ Quality Standards before it is considered complete.",
       },
     ],
   },
@@ -749,7 +749,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "Do you stand behind your work?",
-        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a 5-Year FreshStart™ Touch-Up Plan, verified through a PCA™ Quality Inspection walkthrough.",
+        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface, and is verified through a PCA™ Quality Inspection walkthrough. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
       },
     ],
   },
@@ -799,7 +799,7 @@ export const serviceAreas: ServiceArea[] = [
       },
       {
         question: "Do you stand behind your work?",
-        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a 5-Year FreshStart™ Touch-Up Plan. We inspect every job to PCA™ Quality Standards before it is considered complete.",
+        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan. We inspect every job to PCA™ Quality Standards before it is considered complete.",
       },
     ],
   },

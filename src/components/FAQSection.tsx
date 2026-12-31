@@ -9,7 +9,7 @@ import type { FAQItem } from "@/data/faqData";
 const linkedPhrases = [
   {
     phrase: "FreshStart™ Touch-Up Plan",
-    to: "/mission#ongoing-service",
+    to: "/mission#freshstart",
   },
   {
     phrase: "100% Satisfaction Guarantee",
