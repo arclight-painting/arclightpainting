@@ -33,7 +33,8 @@ export const friendExpectations = [
   "A clear, fixed-price TrueQuote™ proposal",
   "Licensed, bonded and insured, veteran-owned painters",
   "Our 100% Satisfaction Guarantee",
-  "Our 5-Year FreshStart™ Touch-Up Plan",
+  "Our Workmanship Warranty of up to 10 years, depending on the surface",
+  "Our 5-Year FreshStart™ Touch-Up Plan on projects of 40 or more labor hours",
 ];
 
 export const referralProgramCta = {

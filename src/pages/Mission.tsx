@@ -51,10 +51,10 @@ const guarantees = [
       "You'll always know what to expect—before, during, and after the project. If you ever feel uncertain, unheard, or unsatisfied at any point, we encourage you to tell us. We're not just here to paint; we're here to serve.",
   },
   {
-    title: "Backed by our FreshStart™ Touch-Up Plan",
-    titleNode: <>Backed by our Fresh<span className="text-accent">Start</span>™ Touch-Up Plan</>,
+    title: "Backed by our Workmanship Warranty",
+    titleNode: <>Backed by our Workmanship <span className="text-accent">Warranty</span></>,
     description:
-      "Your 100% Satisfaction Guarantee doesn't expire when the project ends. With our FreshStart™ Touch-Up Plan, you're also covered by our five-year workmanship commitment—including touch-ups and repairs for peeling, blistering, or chipping paint.",
+      "Our commitment doesn't end when the project does. Every project is backed by a Workmanship Warranty of up to 10 years, depending on the surface. If paint peels, blisters, or chips because of our workmanship or the materials we provide, we'll repair it at no charge.",
   },
 ];
 
@@ -151,25 +151,25 @@ const Mission = () => {
 
             <div className="bg-card rounded-xl p-8 border border-border/50 max-w-3xl mx-auto">
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Every Arclight project is backed by our <span className="text-accent font-semibold">FreshStart™ Touch-Up Plan</span> — a free, five-year workmanship commitment that keeps your home looking its best long after we leave.
+                Every Arclight project is backed by our <span className="text-accent font-semibold">Workmanship Warranty</span>. Projects of 40 or more labor hours also include our <span className="text-accent font-semibold">FreshStart™ Touch-Up Plan</span>, which keeps your home looking its best long after we leave.
               </p>
               <div className="space-y-4">
                 <div className="flex items-start gap-3">
                   <Sparkles className="h-5 w-5 text-accent shrink-0 mt-1" />
                   <p className="text-muted-foreground">
-                    <span className="font-semibold text-foreground">5 Years of Coverage</span> — If paint peels, blisters, or chips due to workmanship within five years of project completion, we'll come back and fix it at no charge.
+                    <span className="font-semibold text-foreground">Workmanship Warranty</span> — If paint peels, blisters, or chips because of our workmanship or the materials we provide, we'll repair it at no charge. Coverage lasts 10 years on interior walls, ceilings, and trim; 5 years on cabinets and exterior siding and trim; and 2 years on decks, railings, exterior window sills, other exterior horizontal surfaces, and floors.
                   </p>
                 </div>
                 <div className="flex items-start gap-3">
                   <Sparkles className="h-5 w-5 text-accent shrink-0 mt-1" />
                   <p className="text-muted-foreground">
-                    <span className="font-semibold text-foreground">Scheduled Touch-Ups</span> — We proactively reach out to schedule touch-up visits, so your home stays protected without you having to track anything.
+                    <span className="font-semibold text-foreground">FreshStart™ Touch-Ups</span> — Use them for any touch-ups on surfaces we painted, even everyday wear. Projects of 40 or more labor hours include one visit of up to 4 labor hours. Projects of 80 or more include up to two visits of up to 4 labor hours each. Just ask us within five years of completion, while that surface is still under warranty.
                   </p>
                 </div>
                 <div className="flex items-start gap-3">
                   <Sparkles className="h-5 w-5 text-accent shrink-0 mt-1" />
                   <p className="text-muted-foreground">
-                    <span className="font-semibold text-foreground">No Fine Print</span> — Our FreshStart™ Plan is straightforward. If it's a workmanship issue, it's covered. Period.
+                    <span className="font-semibold text-foreground">In Writing</span> — The full warranty and FreshStart™ terms are in your quote, so you know what's covered before you sign. FreshStart™ is not included with Painter-for-a-Day.
                   </p>
                 </div>
                 <div className="flex items-start gap-3">

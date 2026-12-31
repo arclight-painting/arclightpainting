@@ -135,7 +135,7 @@ If your office only needs touch-ups or a single wall, our [Painter for a Day](/s
 
 Arclight Painting is a veteran-owned company headquartered in Bothell. We serve Seattle, Woodinville, Kenmore, Kirkland, Mill Creek, Redmond, Bellevue and nearby Eastside and north Seattle communities. We are licensed, bonded and insured.
 
-Every project starts with a TrueQuote™ fixed-price proposal, so you know the price before we begin. We finish with a PCA™ Quality Inspection and back our work with a 100% Satisfaction Guarantee and a 5-Year FreshStart™ Touch-Up Plan.
+Every project starts with a TrueQuote™ fixed-price proposal, so you know the price before we begin. We finish with a PCA™ Quality Inspection and back our work with a 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.
 
 Learn more about our work in [Seattle](/seattle), or [book your estimate](/schedule) to get your home office on the calendar for January.
 
@@ -426,7 +426,7 @@ If your home was built before 1978, the EPA requires firms that disturb paint in
 
 Arclight Painting is a veteran-owned painting company headquartered in Bothell, serving Mill Creek, Woodinville, Kenmore, Kirkland, Redmond, Bellevue and nearby Eastside and north Seattle communities. We are licensed, bonded and insured.
 
-Every project starts with a TrueQuote™ fixed-price proposal, so you know the cost before work begins. When we finish, our PCA™ Quality Inspection checks the details, and your project is backed by our 100% Satisfaction Guarantee and our 5-Year FreshStart™ Touch-Up Plan.
+Every project starts with a TrueQuote™ fixed-price proposal, so you know the cost before work begins. When we finish, our PCA™ Quality Inspection checks the details, and your project is backed by our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.
 
 Learn more about our work in [Mill Creek](/mill-creek), read our [fall exterior checklist for Mill Creek homes](/fall-exterior-checklist-mill-creek-wa), or [schedule your TrueQuote™](/schedule).
 
@@ -598,7 +598,7 @@ This is a guide, not a rule. Your painter will pick the actual start days based 
 
 Arclight Painting is veteran-owned and headquartered in Bothell, serving Woodinville, Kenmore, Kirkland, Mill Creek, Redmond, Bellevue and nearby Eastside and north Seattle communities. We are licensed, bonded and insured.
 
-Every project starts with a TrueQuote™ fixed-price proposal, so you know the cost up front. Our PCA™ Quality Inspection checks the work before we call it done, and our 100% Satisfaction Guarantee and 5-Year FreshStart™ Touch-Up Plan stand behind it. Learn more about our work on our [Woodinville painting page](/woodinville), or [schedule a visit](/schedule) and we'll walk the house with you.
+Every project starts with a TrueQuote™ fixed-price proposal, so you know the cost up front. Our PCA™ Quality Inspection checks the work before we call it done, and our 100% Satisfaction Guarantee and Workmanship Warranty (up to 10 years, depending on the surface) stand behind it. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan. Learn more about our work on our [Woodinville painting page](/woodinville), or [schedule a visit](/schedule) and we'll walk the house with you.
 
 ## External Resources
 
@@ -908,7 +908,7 @@ After a big storm, and especially around the holidays, some people go door to do
 
 Arclight Painting is a veteran-owned company headquartered in Bothell. We serve [Redmond](/redmond), Woodinville, Kenmore, Kirkland, Mill Creek, Bellevue and nearby Eastside and north Seattle communities. We are licensed, bonded and insured.
 
-Every project starts with a TrueQuote™ fixed-price proposal, so you know the price before work begins. When we finish, our PCA™ Quality Inspection checks the details. Your project is backed by our 100% Satisfaction Guarantee and our 5-Year FreshStart™ Touch-Up Plan.
+Every project starts with a TrueQuote™ fixed-price proposal, so you know the price before work begins. When we finish, our PCA™ Quality Inspection checks the details. Your project is backed by our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.
 
 Curious what a spring repaint might cost? Our [Redmond exterior painting cost guide](/exterior-painting-cost-redmond-wa) has realistic ranges. Or [schedule a visit](/schedule) and we will help you sort out what needs attention before Christmas and what can wait.
 
@@ -1090,7 +1090,7 @@ Interior painting also works well in our wet winters, since the work happens ins
 
 Arclight Painting is a veteran-owned company headquartered in Bothell. We serve [Kirkland](/kirkland), Woodinville, Kenmore, Mill Creek, Redmond, Bellevue and nearby Eastside and north Seattle communities. We are licensed, bonded and insured.
 
-Every project starts with a TrueQuote™ fixed-price proposal, so you know the price before work begins. When we finish, our PCA™ Quality Inspection checks the details. Your project is backed by our 100% Satisfaction Guarantee and our 5-Year FreshStart™ Touch-Up Plan, which helps keep your walls looking fresh long after the job is done.
+Every project starts with a TrueQuote™ fixed-price proposal, so you know the price before work begins. When we finish, our PCA™ Quality Inspection checks the details. Your project is backed by our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan, which helps keep your walls looking fresh long after the job is done.
 
 Ready to erase the holiday wear and tear? [Schedule a visit](/schedule) and we will help you decide between a quick touch-up and a full repaint.
 
@@ -1245,7 +1245,8 @@ Every project comes with:
 - **TrueQuote™ fixed-price proposal**, so the price you approve is the price you pay.
 - **PCA™ Quality Inspection** before we call the job done.
 - **100% Satisfaction Guarantee.**
-- **5-Year FreshStart™ Touch-Up Plan.**
+- **Workmanship Warranty** of up to 10 years, depending on the surface.
+- **5-Year FreshStart™ Touch-Up Plan** on projects of 40 or more labor hours.
 
 Ready to get your siding and paint done the right way? [Schedule your estimate](/schedule).
 
@@ -1401,7 +1402,8 @@ Every project comes with:
 - **TrueQuote™ fixed-price proposal**, so the price you approve is the price you pay.
 - **PCA™ Quality Inspection** before we call the job done.
 - **100% Satisfaction Guarantee.**
-- **5-Year FreshStart™ Touch-Up Plan.**
+- **Workmanship Warranty** of up to 10 years, depending on the surface.
+- **5-Year FreshStart™ Touch-Up Plan** on projects of 40 or more labor hours.
 
 Ready to fix that peeling wall the right way? [Schedule your estimate](/schedule).
 
@@ -1571,7 +1573,9 @@ Arclight Painting is a veteran-owned company headquartered in Bothell, serving S
 
 **100% Satisfaction Guarantee.** If something is not right, we make it right.
 
-**5-Year FreshStart™ Touch-Up Plan.** Help keeping your paint looking fresh after the job.
+**Workmanship Warranty.** Up to 10 years, depending on the surface.
+
+**5-Year FreshStart™ Touch-Up Plan.** Help keeping your paint looking fresh after the job, included with projects of 40 or more labor hours.
 
 Learn more about our work in [Seattle](/seattle), or [schedule your estimate](/schedule) and tell us if your project includes texture removal or older ceilings.
 
@@ -1762,7 +1766,9 @@ Arclight Painting is a veteran-owned company headquartered in Bothell, serving E
 
 **100% Satisfaction Guarantee.** If something is not right, we make it right.
 
-**5-Year FreshStart™ Touch-Up Plan.** Help keeping your paint looking fresh after the job.
+**Workmanship Warranty.** Up to 10 years, depending on the surface.
+
+**5-Year FreshStart™ Touch-Up Plan.** Help keeping your paint looking fresh after the job, included with projects of 40 or more labor hours.
 
 Learn more about our work in [Everett](/everett), or [schedule your estimate](/schedule) to get a ceiling, a room, or a whole home on the calendar.
 
@@ -2195,7 +2201,7 @@ Good winter projects inside include:
 
 Arclight Painting is a veteran-owned company headquartered in Bothell, serving Lake Forest Park, Woodinville, Kenmore, Kirkland, Mill Creek, Redmond, Bellevue, and nearby Eastside and north Seattle communities. We are licensed, bonded, and insured.
 
-Every project starts with a **TrueQuote™ fixed-price proposal**, so you know the cost before work begins. Our **PCA™ Quality Inspection** checks the work before we call it done, and every job is backed by our **100% Satisfaction Guarantee** and **5-Year FreshStart™ Touch-Up Plan**.
+Every project starts with a **TrueQuote™ fixed-price proposal**, so you know the cost before work begins. Our **PCA™ Quality Inspection** checks the work before we call it done, and every job is backed by our **100% Satisfaction Guarantee** and **Workmanship Warranty** of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our **5-Year FreshStart™ Touch-Up Plan**.
 
 Learn more about our work in [Lake Forest Park](/lake-forest-park), or [schedule a visit](/schedule) to plan your winter project.
 
@@ -2370,7 +2376,8 @@ Arclight Painting is veteran-owned and headquartered in Bothell, serving Woodinv
 - **TrueQuote™** fixed-price proposal
 - **PCA™ Quality Inspection**
 - **100% Satisfaction Guarantee**
-- **5-Year FreshStart™ Touch-Up Plan**
+- **Workmanship Warranty** of up to 10 years, depending on the surface
+- **5-Year FreshStart™ Touch-Up Plan** on projects of 40 or more labor hours
 
 Learn more about our work in [Bellevue](/bellevue), or [schedule a visit](/schedule) and we'll look at the rooms giving you trouble.
 
@@ -2513,7 +2520,7 @@ One more thing to know: L&I explains that the property owner is ultimately respo
 
 Arclight Painting is a veteran-owned painting company headquartered in Bothell, right next door to Kenmore. We also serve Woodinville, Kirkland, Mill Creek, Redmond, Bellevue, and nearby Eastside and north Seattle communities. The company is licensed, bonded, and insured.
 
-Every project starts with a TrueQuote™ evaluation. The team looks at your home in person, explains the prep work, and builds a fixed-price proposal with the scope written out clearly. Work is checked through a PCA™ Quality Inspection and backed by a 100% Satisfaction Guarantee and the 5-Year FreshStart™ Touch-Up Plan.
+Every project starts with a TrueQuote™ evaluation. The team looks at your home in person, explains the prep work, and builds a fixed-price proposal with the scope written out clearly. Work is checked through a PCA™ Quality Inspection and backed by a 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.
 
 Learn more about our work in [Kenmore](/kenmore), meet the team on our [About page](/about), or [schedule your TrueQuote™](/schedule).
 
@@ -2873,7 +2880,7 @@ It is worth calling a professional when:
 
 Arclight Painting is a veteran-owned painting company headquartered in Bothell and serving Mill Creek, Kenmore, Woodinville, Kirkland, Redmond, Bellevue, and nearby Eastside and north Seattle communities. The company is licensed, bonded, and insured.
 
-Every project starts with a TrueQuote™ evaluation. The team looks at the real condition of your siding, trim, and caulk, explains what should be handled before winter and what can wait for spring, and builds a fixed-price proposal with the scope clearly laid out. Work is checked through a PCA™ Quality Inspection and backed by a 100% Satisfaction Guarantee and the 5-Year FreshStart™ Touch-Up Plan.
+Every project starts with a TrueQuote™ evaluation. The team looks at the real condition of your siding, trim, and caulk, explains what should be handled before winter and what can wait for spring, and builds a fixed-price proposal with the scope clearly laid out. Work is checked through a PCA™ Quality Inspection and backed by a 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.
 
 Learn more about our work in [Mill Creek](/mill-creek), or [schedule your TrueQuote™](/schedule) to get an honest look at your exterior before the rain sets in.
 
@@ -3017,7 +3024,7 @@ A little preparation helps the work go faster and keeps your holiday plans on tr
 
 Arclight Painting is a veteran-owned painting company headquartered in Bothell and serving Woodinville, Kenmore, Kirkland, Mill Creek, Redmond, Bellevue, and nearby Eastside and north Seattle communities. The company is licensed, bonded, and insured.
 
-Every project starts with a TrueQuote™ evaluation. The team looks at your rooms, walks through prep and repair needs, and builds a fixed-price proposal with the scope clearly laid out, so you know what to expect before the work begins. Work is checked through a PCA™ Quality Inspection and backed by a 100% Satisfaction Guarantee and the 5-Year FreshStart™ Touch-Up Plan.
+Every project starts with a TrueQuote™ evaluation. The team looks at your rooms, walks through prep and repair needs, and builds a fixed-price proposal with the scope clearly laid out, so you know what to expect before the work begins. Work is checked through a PCA™ Quality Inspection and backed by a 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.
 
 Learn more about our work in [Woodinville](/woodinville), or [schedule your TrueQuote™](/schedule) to get your holiday project on the calendar.
 
@@ -3166,7 +3173,7 @@ That last point is the most important. The right painter will tell you honestly 
 
 Arclight Painting is a veteran-owned painting company headquartered in Bothell and serving Kenmore, Woodinville, Kirkland, Mill Creek, Redmond, Bellevue, and nearby Eastside and north Seattle communities. The company is licensed, bonded, and insured, with a 4.9-star rating from 190+ Google reviews.
 
-Every project starts with a TrueQuote™ evaluation. The team looks at the actual condition of your siding and trim, explains what should be handled now and what can wait, and builds a fixed-price proposal with the scope clearly laid out. Work is checked through a PCA™ Quality Inspection and backed by a 100% Satisfaction Guarantee and the 5-Year FreshStart™ Touch-Up Plan.
+Every project starts with a TrueQuote™ evaluation. The team looks at the actual condition of your siding and trim, explains what should be handled now and what can wait, and builds a fixed-price proposal with the scope clearly laid out. Work is checked through a PCA™ Quality Inspection and backed by a 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.
 
 If you are not sure whether your exterior can wait until spring, [schedule your TrueQuote™](/schedule). We will look at your home and give you an honest answer.
 
@@ -5101,7 +5108,7 @@ Arclight Painting is a veteran-owned painting company based in Bothell. We serve
 
 Our team brings the same approach to ceiling work that we bring to painting: clear pricing, careful prep, clean job sites, and no shortcuts. Every project starts with a detailed TrueQuote so you understand the scope before work begins.
 
-We are licensed, bonded, and insured in Washington State. Arclight is also backed by a 4.9-star rating with 190+ verified Google reviews, a 100% Satisfaction Guarantee, and a 5-Year FreshStart Touch-Up Plan.
+We are licensed, bonded, and insured in Washington State. Arclight is also backed by a 4.9-star rating with 190+ verified Google reviews, a 100% Satisfaction Guarantee, and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.
 
 If you want a smoother ceiling without guesswork, [Get a TrueQuote](/schedule). We will look at the rooms, explain what needs to happen, and give you a clear plan.
 
@@ -5772,7 +5779,7 @@ Arclight Painting is a veteran-owned painting company headquartered in Bothell. 
 
 Homeowners choose Arclight because the company brings structure to a process that can feel uncertain. The Above & Beyond Blueprint includes TrueQuote™ pricing, PowerFlex™ scheduling, ColorConfidence™ consultation, JobTrack™ project management, detailed surface prep, quality paint application, and a PCA™ Quality Inspection before the job closes.
 
-Arclight is licensed, bonded, and insured in Washington State. The company is also BBB A+ rated, a PCA Legacy Member, OMWBE certified, and backed by a 100% Satisfaction Guarantee and 5-Year FreshStart™ Touch-Up Plan.
+Arclight is licensed, bonded, and insured in Washington State. The company is also BBB A+ rated, a PCA Legacy Member, OMWBE certified, and backed by a 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.
 
 Ready for a clearer quote? [Get a TrueQuote](/schedule).
 
@@ -6066,7 +6073,7 @@ Ask: *"What warranty or touch-up coverage is included?"*
 
 Some painters offer vague promises. Others put coverage in writing. Ask what is covered, how long coverage lasts, and what is excluded.
 
-Arclight backs projects with a 100% Satisfaction Guarantee and a 5-Year FreshStart™ Touch-Up Plan that includes free workmanship coverage for touch-ups related to peeling, blistering, or chipping paint.
+Arclight backs every project with a 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. It covers peeling, blistering, or chipping caused by our workmanship or the materials we provide. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.
 
 ## 10. How Do You Inspect the Finished Work?
 
@@ -6185,7 +6192,7 @@ For extra flavor, season the chicken with garlic powder, smoked paprika, cumin, 
     date: "2026-05-21",
     content: `Looking for house painters in Bothell? See our [Bothell house painting services →](/)
 
-The best painting contractor in Bothell, WA should be licensed, bonded, insured, clear about prep, and willing to explain exactly what is included in your estimate. For Bothell homes, that also means understanding Pacific Northwest moisture, cedar siding, HOA color rules, and weather windows. Arclight Painting is a veteran-owned Bothell painting company that serves local homeowners with fixed-price TrueQuote™ estimates, detailed prep, and a 5-Year FreshStart™ Touch-Up Plan.
+The best painting contractor in Bothell, WA should be licensed, bonded, insured, clear about prep, and willing to explain exactly what is included in your estimate. For Bothell homes, that also means understanding Pacific Northwest moisture, cedar siding, HOA color rules, and weather windows. Arclight Painting is a veteran-owned Bothell painting company that serves local homeowners with fixed-price TrueQuote™ estimates, detailed prep, and a Workmanship Warranty of up to 10 years, depending on the surface.
 
 ![Arclight crew painting a Bothell home exterior with protected landscaping](/images/blog/house-painters-bothell-wa.webp)
 
@@ -6229,7 +6236,7 @@ Arclight's TrueQuote™ process is designed to answer that concern upfront. You 
 
 A good painter should explain their warranty, touch-up policy, inspection process, and cleanup standards.
 
-Arclight backs projects with a 100% Satisfaction Guarantee and a 5-Year FreshStart™ Touch-Up Plan. Each project also receives a PCA™ Quality Inspection before it is closed.
+Arclight backs every project with a 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan. Each project also receives a PCA™ Quality Inspection before it is closed.
 
 ## What to Look for in House Painters in Bothell WA
 
@@ -6392,7 +6399,7 @@ Before choosing a painter, ask clear questions. A trustworthy contractor should 
 | Do you offer a warranty or touch-up plan? | Clear written coverage, not vague promises |
 | How do you protect landscaping, furniture, and floors? | Specific protection steps before work starts |
 
-Arclight backs projects with a 100% Satisfaction Guarantee and a 5-Year FreshStart™ Touch-Up Plan for workmanship coverage on peeling, blistering, or chipping paint. Each project also receives a PCA™ Quality Inspection by a Quality Supervisor before it is closed.
+Arclight backs every project with a 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. It covers peeling, blistering, or chipping caused by our workmanship or the materials we provide. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan. Each project also receives a PCA™ Quality Inspection by a Quality Supervisor before it is closed.
 
 ## Red Flags When Comparing Painting Bids
 
@@ -6607,7 +6614,7 @@ In Bothell's damp climate, skipped prep can show up later as peeling, bubbling, 
 
 Arclight Painting is a veteran-owned residential repainting company based in Bothell and serving Bothell, [Kirkland](/kirkland), Redmond, Kenmore, Woodinville, and the greater Seattle area.
 
-Homeowners choose Arclight because the process is clear, the crew respects the home, and the work is built around doing the job right. The company is licensed, bonded, insured, BBB A+ rated, a PCA Legacy Member, OMWBE certified, and backed by a 100% Satisfaction Guarantee and 5-Year FreshStart™ Touch-Up Plan.
+Homeowners choose Arclight because the process is clear, the crew respects the home, and the work is built around doing the job right. The company is licensed, bonded, insured, BBB A+ rated, a PCA Legacy Member, OMWBE certified, and backed by a 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.
 
 From cedar siding in Bothell to humid Lake Washington-area homes in Kirkland, Arclight brings local experience, careful prep, and above-and-beyond care.
 
@@ -7211,7 +7218,7 @@ Liability for damage, procedure for reporting, protecting belongings.
 ### 9. Warranty, Guarantees & Corrective Work
 Workmanship warranty, duration, what's covered vs excluded.
 
-At [Arclight Painting](/about), we put everything in writing—because we stand behind our 100% Satisfaction Guarantee and 5-Year Touch-Ups.
+At [Arclight Painting](/about), we put everything in writing—because we stand behind our 100% Satisfaction Guarantee and our Workmanship Warranty.
 
 ### 10. Final Inspection, Punch List & Sign-off
 Walk-through inspection, punch list creation, deadline for completing fixes.

@@ -110,7 +110,7 @@ const serviceData: Record<string, ServiceData> = {
       "Wood rot repair and replacement",
       "Detailed trim and accent work",
       "PowerFlex™ scheduling around weather conditions",
-      "5-year workmanship warranty",
+      "5-year workmanship warranty on siding and trim",
     ],
     blueprintSteps: [
       { title: "TrueQuote™ Pricing", link: "/pricing", branded: true, description: "We measure every surface — siding, trim, fascia, soffits, and doors — and build a detailed, fixed-price proposal specific to your home's exterior." },
@@ -128,7 +128,7 @@ const serviceData: Record<string, ServiceData> = {
       },
       {
         concern: "How long will exterior paint really last?",
-        response: "That depends on substrate, exposure, and preparation quality. Our thorough prep process and top-quality paints — selected through independent testing — deliver finishes that hold up far longer than rushed jobs. We back it with a 5-year workmanship warranty.",
+        response: "That depends on substrate, exposure, and preparation quality. Our thorough prep process and top-quality paints — selected through independent testing — deliver finishes that hold up far longer than rushed jobs. We back siding and trim with a 5-year workmanship warranty, and decks, railings, window sills, and other horizontal surfaces with a 2-year warranty.",
       },
       {
         concern: "Is professional exterior painting worth the cost?",
