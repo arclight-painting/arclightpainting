@@ -77,6 +77,10 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
       answer: "We select paints based on independent lab testing, real-world durability data, and the specific needs of each surface — not brand partnerships. Factors like hiding performance, stain resistance, and finish quality determine which product goes on your walls.",
     },
     {
+      question: "Is interior painting covered by a warranty?",
+      answer: "Yes. Our Workmanship Warranty covers interior walls, ceilings, and trim for 10 years, and painted floors for 2 years. If the paint peels, blisters, or chips because of our workmanship or the materials we provide, we repair it at no charge. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
+    },
+    {
       question: "How much does interior house painting cost in Bothell?",
       answer: "The cost of interior house painting depends on the number of rooms, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
     },
@@ -109,6 +113,10 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
     {
       question: "How do you choose which paints to use for exterior projects?",
       answer: "We select exterior paints based on independent lab testing, real-world durability data, and the specific demands of each surface — not brand partnerships. UV resistance, moisture protection, and adhesion performance determine which product goes on your home.",
+    },
+    {
+      question: "Is exterior painting covered by a warranty?",
+      answer: "Yes. Our Workmanship Warranty covers exterior siding and trim for 5 years, and decks, railings, window sills, and other horizontal surfaces for 2 years. If the paint peels, blisters, or chips because of our workmanship or the materials we provide, we repair it at no charge. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
     },
     {
       question: "How much does exterior house painting cost in Bothell?",
@@ -153,6 +161,10 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
       answer: "We select cabinet-grade coatings based on independent testing, adhesion performance, and durability under daily kitchen use — not brand partnerships. The right product ensures a factory-smooth finish that holds up to moisture, grease, and wear.",
     },
     {
+      question: "Is cabinet refinishing covered by a warranty?",
+      answer: "Yes. Our Workmanship Warranty covers cabinets for 5 years. If the finish peels, blisters, or chips because of our workmanship or the materials we provide, we repair it at no charge. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
+    },
+    {
       question: "How much does cabinet refinishing cost in Bothell?",
       answer: "The cost of cabinet refinishing depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
     },
@@ -185,6 +197,10 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
     {
       question: "Is drywall repair messy?",
       answer: "It can create dust, but we take steps to contain and clean the work area as much as possible.",
+    },
+    {
+      question: "Is drywall repair covered by a warranty?",
+      answer: "Yes. Our Workmanship Warranty covers interior walls and ceilings for 10 years. If the finish peels, blisters, or chips because of our workmanship or the materials we provide, we repair it at no charge. New cracks caused by expansion or movement are not covered. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
     },
     {
     question: "How much does drywall repair cost?",
@@ -247,6 +263,10 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
       answer: "Yes. Maintenance painting can help commercial properties stay clean, consistent, and protected over time.",
     },
     {
+      question: "Is commercial painting covered by a warranty?",
+      answer: "Yes. Our Workmanship Warranty lasts up to 10 years, depending on the surface. If the paint peels, blisters, or chips because of our workmanship or the materials we provide, we repair it at no charge. Your quote lists the coverage for each surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
+    },
+    {
     question: "How much does commercial painting cost?",
       answer: "The cost of commercial painting depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or schedule an in-person estimate.",
     },
@@ -269,8 +289,12 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
       answer: "No. Quality depends on proper planning, realistic scope, surface preparation, and having the right crew for the job.",
     },
     {
+      question: "Is Painter-for-a-Day work covered by a warranty?",
+      answer: "Yes. Our Workmanship Warranty covers the tasks we finish, for up to 10 years depending on the surface. It does not cover unfinished tasks, or problems caused by prep or coats left out because of time. The FreshStart™ Touch-Up Plan is not included with Painter-for-a-Day.",
+    },
+    {
       question: "How much does one-day painting service cost?",
-      answer: "Our Painter-for-a-Day service is priced by the number of painters hired. One painter is $698, and two painters are $1,396. This service works best for smaller, well-defined projects that can be completed in a single day. If your project looks like it may need more than one day, visit our Pricing Page to learn more about full-project pricing or get a TrueQuote™.",
+      answer: "Our Painter-for-a-Day service is $789 for new customers: one painter for a full 8-hour day. Returning customers pay our regular labor rate for the day. This service works best for smaller, well-defined projects that can be completed in a single day. If your project looks like it may need more than one day, visit our Pricing Page to learn more about full-project pricing or get a TrueQuote™.",
     },
     {
       question: "How should I prepare for one-day service?",
@@ -307,6 +331,10 @@ export const serviceFAQs: Record<string, FAQItem[]> = {
       answer: "If the ceiling is older, testing for asbestos may be appropriate before disturbing the material. We can discuss that during the estimate process.",
     },
     {
+      question: "Is popcorn ceiling removal covered by a warranty?",
+      answer: "Yes. Our Workmanship Warranty covers interior ceilings for 10 years. If the finish peels, blisters, or chips because of our workmanship or the materials we provide, we repair it at no charge. New cracks caused by expansion or movement are not covered. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
+    },
+    {
     question: "How much does popcorn ceiling removal cost?",
       answer: "The cost of popcorn ceiling removal depends on the size of the project, the condition of the surfaces, and the scope of work involved. Every TrueQuote™ is itemized and scope-specific, so your price reflects exactly what is included — with no hidden fees. Visit our Pricing Page for more details, or get a fast quote online: a preliminary price with the labor hours and gallons behind it.",
     },
@@ -327,8 +355,16 @@ export const pricingFAQ: FAQItem[] = [
     answer: "TrueQuote™ is our own estimating engine and quoting process. Every quote we give uses it, whether you get it online, virtually, or in person. Your price is based on a complete, detailed scope of work, the labor required for your specific project, premium paint and materials, all preparation, protection, and cleanup, and review by an expert estimator.",
   },
   {
+    question: "Does my quote show the labor hours?",
+    answer: "Yes. Your quote shows the total labor hours next to the price, so you can see the work behind the number. If you accept an optional add-on, the hours and the price update together.",
+  },
+  {
     question: "Why do painting prices vary so much between companies?",
     answer: "Painting prices vary because not every company includes the same level of preparation, materials, insurance, or warranty coverage. A lower bid often means reduced scope — fewer coats, less prep, or no warranty — which can cost more in the long run.",
+  },
+  {
+    question: "Does the price include a warranty?",
+    answer: "Yes. Every project has a Workmanship Warranty of up to 10 years, depending on the surface, at no extra cost. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan. The full terms are in your quote.",
   },
   {
     question: "How do I get a fast quote online?",
