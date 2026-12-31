@@ -117,6 +117,10 @@ export const serviceAreas: ServiceArea[] = [
         question: "Do you offer free estimates in Bothell?",
         answer: "Yes. We provide free on-site estimates throughout Bothell and surrounding areas. Once you approve the scope, your estimate becomes a fixed-price agreement — no surprises.",
       },
+      {
+        question: "Do you stand behind your work in Bothell?",
+        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
+      },
     ],
   },
   {
@@ -309,6 +313,10 @@ export const serviceAreas: ServiceArea[] = [
         question: "Do you offer cabinet refinishing in Woodinville?",
         answer: "Yes. Cabinet refinishing is one of our most popular services in Woodinville. We deliver a factory-smooth finish that transforms dated cabinets for a fraction of the cost of replacement.",
       },
+      {
+        question: "Do you stand behind your work in Woodinville?",
+        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
+      },
     ],
   },
   {
@@ -386,6 +394,10 @@ export const serviceAreas: ServiceArea[] = [
       {
         question: "Can you handle steep lots and multi-story homes in Kirkland?",
         answer: "Yes. Many Kirkland homes sit on hillsides with challenging access. Our crew is experienced with tall ladders, staging, and the safety protocols needed for multi-story and steep-lot exteriors.",
+      },
+      {
+        question: "Do you stand behind your work in Kirkland?",
+        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
       },
     ],
   },
@@ -528,6 +540,10 @@ export const serviceAreas: ServiceArea[] = [
         question: "How far is Everett from your home base?",
         answer: "Everett is a short drive north from our Bothell headquarters. We are in Everett regularly and can schedule your estimate quickly.",
       },
+      {
+        question: "Do you stand behind your work in Everett?",
+        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
+      },
     ],
   },
   {
@@ -577,6 +593,10 @@ export const serviceAreas: ServiceArea[] = [
       {
         question: "Are you respectful of the rural property feel?",
         answer: "Absolutely. We keep job sites clean, protect landscaping, and treat your property with care. Our crew understands the character of the Cottage Lake area and works accordingly.",
+      },
+      {
+        question: "Do you stand behind your work in Cottage Lake?",
+        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
       },
     ],
   },
@@ -650,6 +670,10 @@ export const serviceAreas: ServiceArea[] = [
         question: "Do you offer cabinet refinishing in Bellevue?",
         answer: "Yes. Cabinet refinishing is popular in Bellevue, especially for homeowners updating kitchens without a full remodel. We deliver factory-smooth finishes that transform dated cabinets at a fraction of replacement cost.",
       },
+      {
+        question: "Do you stand behind your work in Bellevue?",
+        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
+      },
     ],
   },
   {
@@ -699,6 +723,10 @@ export const serviceAreas: ServiceArea[] = [
       {
         question: "Do you offer color consultation for these large open-floor-plan homes?",
         answer: "Yes. Open floor plans need careful color flow between spaces. Our ColorConfidence™ Consultation helps you choose a cohesive palette that works across connected rooms and under different lighting conditions.",
+      },
+      {
+        question: "Do you stand behind your work in Union Hill-Novelty Hill?",
+        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
       },
     ],
   },
@@ -852,6 +880,10 @@ export const serviceAreas: ServiceArea[] = [
         question: "How far is Lake Forest Park from your home base?",
         answer: "Lake Forest Park is just south of Kenmore and a short drive from our Bothell headquarters. We serve the area regularly and can schedule your estimate quickly.",
       },
+      {
+        question: "Do you stand behind your work in Lake Forest Park?",
+        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
+      },
     ],
   },
   {
@@ -902,6 +934,10 @@ export const serviceAreas: ServiceArea[] = [
       {
         question: "Do you offer commercial painting in Seattle?",
         answer: "Yes. We serve Seattle businesses including offices, restaurants, retail spaces, and tenant improvements. We schedule around business operations and can handle after-hours and weekend work.",
+      },
+      {
+        question: "Do you stand behind your work in Seattle?",
+        answer: "Yes. Every project comes with our 100% Satisfaction Guarantee and a Workmanship Warranty of up to 10 years, depending on the surface. Projects of 40 or more labor hours also include our 5-Year FreshStart™ Touch-Up Plan.",
       },
     ],
   },
